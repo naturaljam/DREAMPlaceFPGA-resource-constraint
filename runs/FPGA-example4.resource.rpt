@@ -1,0 +1,28 @@
+DREAMPlaceFPGA resource constraint validation report
+Placement: results/design/design.final.pl
+
+Resource-to-site policy:
+  BRAM -> BRAM
+  CARRY8 -> SLICE
+  DSP -> DSP
+  FF -> SLICE
+  IO -> IO
+  LUT -> SLICE
+  RAM -> BRAM
+
+Summary:
+  DSP: nodes=400, movable=400, legal_sites=768, resource_pressure=0.520833, occupied_sites=400, avg_nodes_per_occupied_site=1.000000, violations=0, compliance_rate=1.000000, expected_site=DSP
+  FF: nodes=361978, movable=361978, legal_sites=67200, resource_pressure=5.386577, occupied_sites=65606, avg_nodes_per_occupied_site=5.517453, violations=0, compliance_rate=1.000000, expected_site=SLICE
+  IO: nodes=606, movable=0, legal_sites=64, resource_pressure=9.468750, occupied_sites=27, avg_nodes_per_occupied_site=22.444444, violations=0, compliance_rate=1.000000, expected_site=IO
+  LUT: nodes=480000, movable=480000, legal_sites=67200, resource_pressure=7.142857, occupied_sites=65978, avg_nodes_per_occupied_site=7.275152, violations=0, compliance_rate=1.000000, expected_site=SLICE
+  RAM: nodes=1200, movable=1200, legal_sites=1728, resource_pressure=0.694444, occupied_sites=1200, avg_nodes_per_occupied_site=1.000000, violations=0, compliance_rate=1.000000, expected_site=BRAM
+
+Bottleneck resources by resource_pressure:
+  IO: resource_pressure=9.468750, nodes=606, legal_sites=64, status=OVER_UTILIZED
+
+Over-utilized resource warnings:
+  WARNING FF: resource_pressure exceeds 1.00; nodes=361978, legal_sites=67200, resource_pressure=5.386577
+  WARNING IO: resource_pressure exceeds 1.00; nodes=606, legal_sites=64, resource_pressure=9.468750
+  WARNING LUT: resource_pressure exceeds 1.00; nodes=480000, legal_sites=67200, resource_pressure=7.142857
+
+Violation examples: none

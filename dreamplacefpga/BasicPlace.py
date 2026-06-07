@@ -28,7 +28,10 @@ import dreamplacefpga.ops.precondTiming.precondTiming as precondTiming
 import dreamplacefpga.ops.demandMap.demandMap as demandMap
 import dreamplacefpga.ops.sortNode2Pin.sortNode2Pin as sortNode2Pin
 import dreamplacefpga.ops.lut_ff_legalization.lut_ff_legalization as lut_ff_legalization
-import dreamplacefpga.ops.timing.timing as timing
+try:
+    import dreamplacefpga.ops.timing.timing as timing
+except ImportError:
+    timing = None
 import pdb
 
 datatypes = {

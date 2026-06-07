@@ -1,0 +1,6 @@
+resource,expected_site,nodes,movable_nodes,legal_sites,resource_pressure,occupied_sites,avg_nodes_per_occupied_site,violations,compliance_rate,is_bottleneck,pressure_status,warning
+DSP,DSP,2,2,768,0.002604,2,1.000000,0,1.000000,no,OK,
+FF,SLICE,1260,1260,67200,0.018750,470,2.680851,0,1.000000,no,OK,
+IO,IO,72,0,64,1.125000,4,18.000000,0,1.000000,yes,OVER_UTILIZED,resource_pressure exceeds 1.00
+LUT,SLICE,2000,2000,67200,0.029762,399,5.012531,0,1.000000,no,OK,
+RAM,BRAM,2,2,1728,0.001157,2,1.000000,0,1.000000,no,OK,

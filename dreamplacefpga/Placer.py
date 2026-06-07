@@ -22,6 +22,7 @@ from PlaceDB import *
 from NonLinearPlace import *
 from IFWriter import * 
 from Timer import *
+from ResourceConstraintValidator import validate_resource_constraints
 import pdb 
 
 def placeFPGA(params):
@@ -60,6 +61,7 @@ def placeFPGA(params):
     if params.global_place_flag and params.legalize_flag == 0: ##Only global placement is run
         gp_out_file = os.path.join(path, "%s.gp.pl" % (params.design_name()))
         placedb.write(params, gp_out_file)
+        validate_resource_constraints(placedb, gp_out_file)
         
         ##Use elfPlace binary to run legalization and detatiled placement
         #elfPlace binary picks file named gp.pl in the current directory
@@ -78,6 +80,7 @@ def placeFPGA(params):
     elif params.legalize_flag: ## Run both global placement and detailed placement
         final_out_file = os.path.join(path, "%s.final.%s" % (params.design_name(), params.solution_file_suffix()))
         placedb.writeFinalSolution(params, final_out_file)
+        validate_resource_constraints(placedb, final_out_file)
         logging.info("Detailed Placement not run")
 
     if params.write_tcl_flag:

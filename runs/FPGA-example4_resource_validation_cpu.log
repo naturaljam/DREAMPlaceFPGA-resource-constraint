@@ -1,0 +1,1431 @@
+[INFO   ] DREAMPlaceFPGA - Parameters[1] = [{'scl_file': '', 'instance_file': '', 'pin_file': '', 'net_file': '', 'routing_file': '', 'util_file': '', 'pickle_file': '', 'load_pickle': 0, 'aux_input': 'benchmarks/sample_ispd2016_benchmarks/FPGA-example4/design.aux', 'gpu': 0, 'num_bins_x': 512, 'num_bins_y': 512, 'global_place_stages': [{'num_bins_x': 512, 'num_bins_y': 512, 'iteration': 2000, 'learning_rate': 0.01, 'wirelength': 'weighted_average', 'optimizer': 'nesterov'}], 'target_density': 1.0, 'density_weight': 8e-05, 'random_seed': 1000, 'result_dir': 'results', 'scale_factor': 1.0, 'ignore_net_degree': 3000, 'gp_noise_ratio': 0.025, 'enable_fillers': 1, 'global_place_flag': 1, 'legalize_flag': 1, 'stop_overflow': 0.1, 'dtype': 'float32', 'detailed_place_engine': '', 'detailed_place_command': '-nolegal -nodetail', 'plot_flag': 0, 'RePlAce_ref_hpwl': 350000, 'RePlAce_LOWER_PCOF': 0.95, 'RePlAce_UPPER_PCOF': 1.05, 'gamma': 5.0, 'random_center_init_flag': 1, 'sort_nets_by_degree': 0, 'num_threads': 1, 'dump_global_place_solution_flag': 0, 'dump_legalize_solution_flag': 0, 'routability_opt_flag': 1, 'route_num_bins_x': 512, 'route_num_bins_y': 512, 'node_area_adjust_overflow': 0.15, 'max_num_area_adjust': 3, 'adjust_resource_area_flag': 1, 'adjust_route_area_flag': 1, 'adjust_pin_area_flag': 1, 'area_adjust_stop_ratio': 0.01, 'route_area_adjust_stop_ratio': 0.01, 'pin_area_adjust_stop_ratio': 0.05, 'unit_horizontal_capacity': 209, 'unit_vertical_capacity': 239, 'unit_pin_capacity': 50, 'max_route_opt_adjust_rate': 2.0, 'route_opt_adjust_exponent': 2.0, 'pin_stretch_ratio': 1.414213562, 'max_pin_opt_adjust_rate': 1.5, 'ffPinWeight': 3.0, 'deterministic_flag': 0, 'enable_if': 0, 'enable_site_routing': 0, 'io_pl': '', 'timing_driven_flag': 0, 'timing_iteration_overflow': 0.15, 'max_num_timing_iteration': 20, 'timing_interval': 5, 'criticality_exponent': 9.0, 'beta_ratio': 1.1, 'inflation_ratio': 1.0, 'enableTimingPreclustering': 0, 'lg_alpha': 0.2, 'lg_beta': 0.1, 'write_tcl_flag': 0, 'write_io_placement_flag': 0, 'detailed_place_flag': 0}]
+[INFO   ] reading benchmarks/sample_ispd2016_benchmarks/FPGA-example4/design.aux
+Parsing File benchmarks/sample_ispd2016_benchmarks/FPGA-example4/design.lib
+Parsing File benchmarks/sample_ispd2016_benchmarks/FPGA-example4/design.scl
+Parsing File benchmarks/sample_ispd2016_benchmarks/FPGA-example4/design.nodes
+Parsing File benchmarks/sample_ispd2016_benchmarks/FPGA-example4/design.pl
+Parsing File benchmarks/sample_ispd2016_benchmarks/FPGA-example4/design.nets
+[INFO   ] DREAMPlaceFPGA - Region: 0 #movable_nodes =   480000 movable_node_area =   51000.0, placeable_area =   67200.0, filler_node_area =   16200.0, #fillers =  129599, filler sizes =0.3536x0.353553
+
+[INFO   ] DREAMPlaceFPGA - Region: 1 #movable_nodes =   361978 movable_node_area =   22623.6, placeable_area =   67200.0, filler_node_area =   44576.4, #fillers =  356610, filler sizes =0.3536x0.353553
+
+[INFO   ] DREAMPlaceFPGA - Region: 2 #movable_nodes =      400 movable_node_area =    1000.0, placeable_area =    1920.0, filler_node_area =     920.0, #fillers =     368, filler sizes = 1x2.5
+
+[INFO   ] DREAMPlaceFPGA - Region: 3 #movable_nodes =     1200 movable_node_area =    6000.0, placeable_area =    8640.0, filler_node_area =    2640.0, #fillers =     528, filler sizes = 1x5
+
+[INFO   ] DREAMPlaceFPGA - reading benchmark takes 26.0282 seconds
+[WARNING] DREAMPlaceFPGA - net weights are all the same, ignored
+[INFO   ] DREAMPlaceFPGA - use nesterov optimizer
+[INFO   ] DREAMPlaceFPGA - iter:    0, HPWL 5.650951E+05, Overflow [9.999E-01, 9.999E-01, 1.000E+00, 9.989E-01], time 173.872ms
+[INFO   ] DREAMPlaceFPGA - iter:    1, HPWL 2.352930E+05, Overflow [9.997E-01, 9.997E-01, 1.000E+00, 9.989E-01], time 173.382ms
+[INFO   ] DREAMPlaceFPGA - iter:    2, HPWL 1.764830E+05, Overflow [9.996E-01, 9.995E-01, 1.000E+00, 9.988E-01], time 156.669ms
+[INFO   ] DREAMPlaceFPGA - iter:    3, HPWL 1.669342E+05, Overflow [9.995E-01, 9.993E-01, 1.000E+00, 9.987E-01], time 158.561ms
+[INFO   ] DREAMPlaceFPGA - iter:    4, HPWL 1.559329E+05, Overflow [9.994E-01, 9.991E-01, 1.000E+00, 9.987E-01], time 167.295ms
+[INFO   ] DREAMPlaceFPGA - iter:    5, HPWL 1.520315E+05, Overflow [9.994E-01, 9.990E-01, 1.000E+00, 9.986E-01], time 154.516ms
+[INFO   ] DREAMPlaceFPGA - iter:    6, HPWL 1.518495E+05, Overflow [9.993E-01, 9.990E-01, 1.000E+00, 9.986E-01], time 152.518ms
+[INFO   ] DREAMPlaceFPGA - iter:    7, HPWL 1.508497E+05, Overflow [9.993E-01, 9.989E-01, 1.000E+00, 9.986E-01], time 169.742ms
+[INFO   ] DREAMPlaceFPGA - iter:    8, HPWL 1.484155E+05, Overflow [9.993E-01, 9.988E-01, 1.000E+00, 9.986E-01], time 180.125ms
+[INFO   ] DREAMPlaceFPGA - iter:    9, HPWL 1.469234E+05, Overflow [9.992E-01, 9.988E-01, 1.000E+00, 9.986E-01], time 160.892ms
+[INFO   ] DREAMPlaceFPGA - iter:   10, HPWL 1.469749E+05, Overflow [9.992E-01, 9.988E-01, 1.000E+00, 9.986E-01], time 158.765ms
+[INFO   ] DREAMPlaceFPGA - iter:   11, HPWL 1.479912E+05, Overflow [9.991E-01, 9.987E-01, 1.000E+00, 9.986E-01], time 163.092ms
+[INFO   ] DREAMPlaceFPGA - iter:   12, HPWL 1.483113E+05, Overflow [9.991E-01, 9.987E-01, 1.000E+00, 9.986E-01], time 150.720ms
+[INFO   ] DREAMPlaceFPGA - iter:   13, HPWL 1.476892E+05, Overflow [9.991E-01, 9.987E-01, 1.000E+00, 9.986E-01], time 183.046ms
+[INFO   ] DREAMPlaceFPGA - iter:   14, HPWL 1.469528E+05, Overflow [9.991E-01, 9.986E-01, 1.000E+00, 9.986E-01], time 174.473ms
+[INFO   ] DREAMPlaceFPGA - iter:   15, HPWL 1.469238E+05, Overflow [9.990E-01, 9.986E-01, 1.000E+00, 9.985E-01], time 157.449ms
+[INFO   ] DREAMPlaceFPGA - iter:   16, HPWL 1.473340E+05, Overflow [9.990E-01, 9.986E-01, 1.000E+00, 9.985E-01], time 165.137ms
+[INFO   ] DREAMPlaceFPGA - iter:   17, HPWL 1.476475E+05, Overflow [9.990E-01, 9.986E-01, 1.000E+00, 9.985E-01], time 159.113ms
+[INFO   ] DREAMPlaceFPGA - iter:   18, HPWL 1.475650E+05, Overflow [9.990E-01, 9.985E-01, 1.000E+00, 9.985E-01], time 149.947ms
+[INFO   ] DREAMPlaceFPGA - iter:   19, HPWL 1.474494E+05, Overflow [9.989E-01, 9.985E-01, 1.000E+00, 9.985E-01], time 162.899ms
+[INFO   ] DREAMPlaceFPGA - iter:   20, HPWL 1.475736E+05, Overflow [9.989E-01, 9.984E-01, 1.000E+00, 9.985E-01], time 147.987ms
+[INFO   ] DREAMPlaceFPGA - iter:   21, HPWL 1.479314E+05, Overflow [9.989E-01, 9.983E-01, 1.000E+00, 9.985E-01], time 177.892ms
+[INFO   ] DREAMPlaceFPGA - iter:   22, HPWL 1.482698E+05, Overflow [9.989E-01, 9.983E-01, 1.000E+00, 9.984E-01], time 154.584ms
+[INFO   ] DREAMPlaceFPGA - iter:   23, HPWL 1.484947E+05, Overflow [9.989E-01, 9.982E-01, 1.000E+00, 9.984E-01], time 164.355ms
+[INFO   ] DREAMPlaceFPGA - iter:   24, HPWL 1.486852E+05, Overflow [9.989E-01, 9.981E-01, 1.000E+00, 9.984E-01], time 167.168ms
+[INFO   ] DREAMPlaceFPGA - iter:   25, HPWL 1.489760E+05, Overflow [9.988E-01, 9.980E-01, 1.000E+00, 9.984E-01], time 166.657ms
+[INFO   ] DREAMPlaceFPGA - iter:   26, HPWL 1.493517E+05, Overflow [9.988E-01, 9.979E-01, 1.000E+00, 9.983E-01], time 163.576ms
+[INFO   ] DREAMPlaceFPGA - iter:   27, HPWL 1.497359E+05, Overflow [9.988E-01, 9.978E-01, 1.000E+00, 9.983E-01], time 149.504ms
+[INFO   ] DREAMPlaceFPGA - iter:   28, HPWL 1.500691E+05, Overflow [9.987E-01, 9.978E-01, 1.000E+00, 9.983E-01], time 199.665ms
+[INFO   ] DREAMPlaceFPGA - iter:   29, HPWL 1.503888E+05, Overflow [9.987E-01, 9.978E-01, 1.000E+00, 9.983E-01], time 156.495ms
+[INFO   ] DREAMPlaceFPGA - iter:   30, HPWL 1.507358E+05, Overflow [9.987E-01, 9.977E-01, 1.000E+00, 9.982E-01], time 154.149ms
+[INFO   ] DREAMPlaceFPGA - iter:   31, HPWL 1.511169E+05, Overflow [9.987E-01, 9.977E-01, 1.000E+00, 9.982E-01], time 176.472ms
+[INFO   ] DREAMPlaceFPGA - iter:   32, HPWL 1.514991E+05, Overflow [9.987E-01, 9.977E-01, 1.000E+00, 9.982E-01], time 169.952ms
+[INFO   ] DREAMPlaceFPGA - iter:   33, HPWL 1.518608E+05, Overflow [9.987E-01, 9.976E-01, 1.000E+00, 9.982E-01], time 167.049ms
+[INFO   ] DREAMPlaceFPGA - iter:   34, HPWL 1.522125E+05, Overflow [9.987E-01, 9.976E-01, 1.000E+00, 9.982E-01], time 170.482ms
+[INFO   ] DREAMPlaceFPGA - iter:   35, HPWL 1.525707E+05, Overflow [9.987E-01, 9.975E-01, 1.000E+00, 9.982E-01], time 175.808ms
+[INFO   ] DREAMPlaceFPGA - iter:   36, HPWL 1.529388E+05, Overflow [9.986E-01, 9.975E-01, 1.000E+00, 9.982E-01], time 154.190ms
+[INFO   ] DREAMPlaceFPGA - iter:   37, HPWL 1.532993E+05, Overflow [9.986E-01, 9.974E-01, 1.000E+00, 9.981E-01], time 163.614ms
+[INFO   ] DREAMPlaceFPGA - iter:   38, HPWL 1.536479E+05, Overflow [9.985E-01, 9.974E-01, 1.000E+00, 9.981E-01], time 153.745ms
+[INFO   ] DREAMPlaceFPGA - iter:   39, HPWL 1.539825E+05, Overflow [9.985E-01, 9.973E-01, 1.000E+00, 9.981E-01], time 165.795ms
+[INFO   ] DREAMPlaceFPGA - iter:   40, HPWL 1.543170E+05, Overflow [9.984E-01, 9.972E-01, 1.000E+00, 9.981E-01], time 166.543ms
+[INFO   ] DREAMPlaceFPGA - iter:   41, HPWL 1.546450E+05, Overflow [9.984E-01, 9.972E-01, 1.000E+00, 9.981E-01], time 154.649ms
+[INFO   ] DREAMPlaceFPGA - iter:   42, HPWL 1.549680E+05, Overflow [9.984E-01, 9.972E-01, 1.000E+00, 9.980E-01], time 189.216ms
+[INFO   ] DREAMPlaceFPGA - iter:   43, HPWL 1.552747E+05, Overflow [9.984E-01, 9.972E-01, 1.000E+00, 9.980E-01], time 171.862ms
+[INFO   ] DREAMPlaceFPGA - iter:   44, HPWL 1.555771E+05, Overflow [9.984E-01, 9.972E-01, 1.000E+00, 9.980E-01], time 166.693ms
+[INFO   ] DREAMPlaceFPGA - iter:   45, HPWL 1.558720E+05, Overflow [9.984E-01, 9.972E-01, 1.000E+00, 9.980E-01], time 207.700ms
+[INFO   ] DREAMPlaceFPGA - iter:   46, HPWL 1.561726E+05, Overflow [9.984E-01, 9.972E-01, 1.000E+00, 9.980E-01], time 178.265ms
+[INFO   ] DREAMPlaceFPGA - iter:   47, HPWL 1.564629E+05, Overflow [9.983E-01, 9.971E-01, 1.000E+00, 9.979E-01], time 158.708ms
+[INFO   ] DREAMPlaceFPGA - iter:   48, HPWL 1.567470E+05, Overflow [9.983E-01, 9.971E-01, 1.000E+00, 9.979E-01], time 196.772ms
+[INFO   ] DREAMPlaceFPGA - iter:   49, HPWL 1.570150E+05, Overflow [9.983E-01, 9.970E-01, 1.000E+00, 9.979E-01], time 182.356ms
+[INFO   ] DREAMPlaceFPGA - iter:   50, HPWL 1.572816E+05, Overflow [9.982E-01, 9.969E-01, 1.000E+00, 9.979E-01], time 170.611ms
+[INFO   ] DREAMPlaceFPGA - iter:   51, HPWL 1.575355E+05, Overflow [9.982E-01, 9.968E-01, 1.000E+00, 9.979E-01], time 197.315ms
+[INFO   ] DREAMPlaceFPGA - iter:   52, HPWL 1.577879E+05, Overflow [9.982E-01, 9.968E-01, 1.000E+00, 9.979E-01], time 158.785ms
+[INFO   ] DREAMPlaceFPGA - iter:   53, HPWL 1.580251E+05, Overflow [9.981E-01, 9.967E-01, 1.000E+00, 9.979E-01], time 169.105ms
+[INFO   ] DREAMPlaceFPGA - iter:   54, HPWL 1.582621E+05, Overflow [9.981E-01, 9.967E-01, 1.000E+00, 9.979E-01], time 197.194ms
+[INFO   ] DREAMPlaceFPGA - iter:   55, HPWL 1.584860E+05, Overflow [9.981E-01, 9.967E-01, 1.000E+00, 9.978E-01], time 157.111ms
+[INFO   ] DREAMPlaceFPGA - iter:   56, HPWL 1.587102E+05, Overflow [9.981E-01, 9.967E-01, 1.000E+00, 9.978E-01], time 178.541ms
+[INFO   ] DREAMPlaceFPGA - iter:   57, HPWL 1.589235E+05, Overflow [9.981E-01, 9.967E-01, 1.000E+00, 9.978E-01], time 200.221ms
+[INFO   ] DREAMPlaceFPGA - iter:   58, HPWL 1.591415E+05, Overflow [9.981E-01, 9.967E-01, 1.000E+00, 9.978E-01], time 175.019ms
+[INFO   ] DREAMPlaceFPGA - iter:   59, HPWL 1.593481E+05, Overflow [9.981E-01, 9.966E-01, 1.000E+00, 9.978E-01], time 160.761ms
+[INFO   ] DREAMPlaceFPGA - iter:   60, HPWL 1.595602E+05, Overflow [9.981E-01, 9.966E-01, 1.000E+00, 9.978E-01], time 193.000ms
+[INFO   ] DREAMPlaceFPGA - iter:   61, HPWL 1.597626E+05, Overflow [9.980E-01, 9.965E-01, 1.000E+00, 9.978E-01], time 180.597ms
+[INFO   ] DREAMPlaceFPGA - iter:   62, HPWL 1.599670E+05, Overflow [9.980E-01, 9.965E-01, 1.000E+00, 9.979E-01], time 192.025ms
+[INFO   ] DREAMPlaceFPGA - iter:   63, HPWL 1.601590E+05, Overflow [9.980E-01, 9.964E-01, 1.000E+00, 9.979E-01], time 178.313ms
+[INFO   ] DREAMPlaceFPGA - iter:   64, HPWL 1.603525E+05, Overflow [9.979E-01, 9.964E-01, 1.000E+00, 9.979E-01], time 175.150ms
+[INFO   ] DREAMPlaceFPGA - iter:   65, HPWL 1.605361E+05, Overflow [9.979E-01, 9.963E-01, 1.000E+00, 9.979E-01], time 159.938ms
+[INFO   ] DREAMPlaceFPGA - iter:   66, HPWL 1.607237E+05, Overflow [9.979E-01, 9.963E-01, 1.000E+00, 9.980E-01], time 175.825ms
+[INFO   ] DREAMPlaceFPGA - iter:   67, HPWL 1.609021E+05, Overflow [9.978E-01, 9.962E-01, 1.000E+00, 9.980E-01], time 165.036ms
+[INFO   ] DREAMPlaceFPGA - iter:   68, HPWL 1.610850E+05, Overflow [9.978E-01, 9.962E-01, 1.000E+00, 9.980E-01], time 178.734ms
+[INFO   ] DREAMPlaceFPGA - iter:   69, HPWL 1.612591E+05, Overflow [9.978E-01, 9.962E-01, 1.000E+00, 9.981E-01], time 173.588ms
+[INFO   ] DREAMPlaceFPGA - iter:   70, HPWL 1.614389E+05, Overflow [9.978E-01, 9.962E-01, 1.000E+00, 9.981E-01], time 163.090ms
+[INFO   ] DREAMPlaceFPGA - iter:   71, HPWL 1.616126E+05, Overflow [9.978E-01, 9.962E-01, 1.000E+00, 9.981E-01], time 175.229ms
+[INFO   ] DREAMPlaceFPGA - iter:   72, HPWL 1.617934E+05, Overflow [9.979E-01, 9.962E-01, 1.000E+00, 9.981E-01], time 186.058ms
+[INFO   ] DREAMPlaceFPGA - iter:   73, HPWL 1.619692E+05, Overflow [9.979E-01, 9.962E-01, 1.000E+00, 9.981E-01], time 174.114ms
+[INFO   ] DREAMPlaceFPGA - iter:   74, HPWL 1.621528E+05, Overflow [9.979E-01, 9.962E-01, 1.000E+00, 9.981E-01], time 163.918ms
+[INFO   ] DREAMPlaceFPGA - iter:   75, HPWL 1.623321E+05, Overflow [9.979E-01, 9.961E-01, 1.000E+00, 9.981E-01], time 194.472ms
+[INFO   ] DREAMPlaceFPGA - iter:   76, HPWL 1.625203E+05, Overflow [9.979E-01, 9.960E-01, 1.000E+00, 9.981E-01], time 164.802ms
+[INFO   ] DREAMPlaceFPGA - iter:   77, HPWL 1.627037E+05, Overflow [9.978E-01, 9.959E-01, 1.000E+00, 9.981E-01], time 173.466ms
+[INFO   ] DREAMPlaceFPGA - iter:   78, HPWL 1.628936E+05, Overflow [9.978E-01, 9.959E-01, 1.000E+00, 9.981E-01], time 175.308ms
+[INFO   ] DREAMPlaceFPGA - iter:   79, HPWL 1.630764E+05, Overflow [9.978E-01, 9.959E-01, 1.000E+00, 9.981E-01], time 181.037ms
+[INFO   ] DREAMPlaceFPGA - iter:   80, HPWL 1.632661E+05, Overflow [9.978E-01, 9.959E-01, 1.000E+00, 9.981E-01], time 178.186ms
+[INFO   ] DREAMPlaceFPGA - iter:   81, HPWL 1.634529E+05, Overflow [9.978E-01, 9.959E-01, 1.000E+00, 9.981E-01], time 161.272ms
+[INFO   ] DREAMPlaceFPGA - iter:   82, HPWL 1.636508E+05, Overflow [9.978E-01, 9.959E-01, 1.000E+00, 9.981E-01], time 173.809ms
+[INFO   ] DREAMPlaceFPGA - iter:   83, HPWL 1.638469E+05, Overflow [9.978E-01, 9.959E-01, 1.000E+00, 9.981E-01], time 210.821ms
+[INFO   ] DREAMPlaceFPGA - iter:   84, HPWL 1.640564E+05, Overflow [9.978E-01, 9.958E-01, 1.000E+00, 9.981E-01], time 175.659ms
+[INFO   ] DREAMPlaceFPGA - iter:   85, HPWL 1.642687E+05, Overflow [9.977E-01, 9.958E-01, 1.000E+00, 9.981E-01], time 163.771ms
+[INFO   ] DREAMPlaceFPGA - iter:   86, HPWL 1.644949E+05, Overflow [9.977E-01, 9.958E-01, 1.000E+00, 9.982E-01], time 186.009ms
+[INFO   ] DREAMPlaceFPGA - iter:   87, HPWL 1.647199E+05, Overflow [9.977E-01, 9.958E-01, 1.000E+00, 9.982E-01], time 181.169ms
+[INFO   ] DREAMPlaceFPGA - iter:   88, HPWL 1.649610E+05, Overflow [9.977E-01, 9.957E-01, 1.000E+00, 9.982E-01], time 176.971ms
+[INFO   ] DREAMPlaceFPGA - iter:   89, HPWL 1.652082E+05, Overflow [9.977E-01, 9.957E-01, 1.000E+00, 9.982E-01], time 199.883ms
+[INFO   ] DREAMPlaceFPGA - iter:   90, HPWL 1.654702E+05, Overflow [9.977E-01, 9.957E-01, 1.000E+00, 9.983E-01], time 171.246ms
+[INFO   ] DREAMPlaceFPGA - iter:   91, HPWL 1.657432E+05, Overflow [9.977E-01, 9.957E-01, 1.000E+00, 9.983E-01], time 159.986ms
+[INFO   ] DREAMPlaceFPGA - iter:   92, HPWL 1.660361E+05, Overflow [9.977E-01, 9.957E-01, 1.000E+00, 9.984E-01], time 180.386ms
+[INFO   ] DREAMPlaceFPGA - iter:   93, HPWL 1.663403E+05, Overflow [9.977E-01, 9.956E-01, 1.000E+00, 9.984E-01], time 166.758ms
+[INFO   ] DREAMPlaceFPGA - iter:   94, HPWL 1.666670E+05, Overflow [9.976E-01, 9.956E-01, 1.000E+00, 9.984E-01], time 156.296ms
+[INFO   ] DREAMPlaceFPGA - iter:   95, HPWL 1.670057E+05, Overflow [9.976E-01, 9.956E-01, 1.000E+00, 9.984E-01], time 177.939ms
+[INFO   ] DREAMPlaceFPGA - iter:   96, HPWL 1.673694E+05, Overflow [9.976E-01, 9.955E-01, 1.000E+00, 9.984E-01], time 180.578ms
+[INFO   ] DREAMPlaceFPGA - iter:   97, HPWL 1.677526E+05, Overflow [9.976E-01, 9.955E-01, 1.000E+00, 9.984E-01], time 157.941ms
+[INFO   ] DREAMPlaceFPGA - iter:   98, HPWL 1.681659E+05, Overflow [9.976E-01, 9.955E-01, 1.000E+00, 9.985E-01], time 159.003ms
+[INFO   ] DREAMPlaceFPGA - iter:   99, HPWL 1.686045E+05, Overflow [9.976E-01, 9.955E-01, 1.000E+00, 9.985E-01], time 198.042ms
+[INFO   ] DREAMPlaceFPGA - iter:  100, HPWL 1.690732E+05, Overflow [9.976E-01, 9.955E-01, 1.000E+00, 9.985E-01], time 154.880ms
+[INFO   ] DREAMPlaceFPGA - iter:  101, HPWL 1.695716E+05, Overflow [9.976E-01, 9.955E-01, 1.000E+00, 9.985E-01], time 173.091ms
+[INFO   ] DREAMPlaceFPGA - iter:  102, HPWL 1.700995E+05, Overflow [9.976E-01, 9.954E-01, 1.000E+00, 9.985E-01], time 164.161ms
+[INFO   ] DREAMPlaceFPGA - iter:  103, HPWL 1.706608E+05, Overflow [9.976E-01, 9.954E-01, 1.000E+00, 9.985E-01], time 184.054ms
+[INFO   ] DREAMPlaceFPGA - iter:  104, HPWL 1.712656E+05, Overflow [9.976E-01, 9.954E-01, 1.000E+00, 9.985E-01], time 175.761ms
+[INFO   ] DREAMPlaceFPGA - iter:  105, HPWL 1.719127E+05, Overflow [9.976E-01, 9.954E-01, 1.000E+00, 9.985E-01], time 167.958ms
+[INFO   ] DREAMPlaceFPGA - iter:  106, HPWL 1.726099E+05, Overflow [9.976E-01, 9.954E-01, 1.000E+00, 9.985E-01], time 179.836ms
+[INFO   ] DREAMPlaceFPGA - iter:  107, HPWL 1.733536E+05, Overflow [9.975E-01, 9.953E-01, 1.000E+00, 9.985E-01], time 158.359ms
+[INFO   ] DREAMPlaceFPGA - iter:  108, HPWL 1.741484E+05, Overflow [9.975E-01, 9.953E-01, 1.000E+00, 9.985E-01], time 170.080ms
+[INFO   ] DREAMPlaceFPGA - iter:  109, HPWL 1.749947E+05, Overflow [9.975E-01, 9.953E-01, 1.000E+00, 9.985E-01], time 178.569ms
+[INFO   ] DREAMPlaceFPGA - iter:  110, HPWL 1.758968E+05, Overflow [9.975E-01, 9.952E-01, 1.000E+00, 9.985E-01], time 171.566ms
+[INFO   ] DREAMPlaceFPGA - iter:  111, HPWL 1.768522E+05, Overflow [9.975E-01, 9.952E-01, 1.000E+00, 9.986E-01], time 184.117ms
+[INFO   ] DREAMPlaceFPGA - iter:  112, HPWL 1.778644E+05, Overflow [9.974E-01, 9.952E-01, 1.000E+00, 9.986E-01], time 160.527ms
+[INFO   ] DREAMPlaceFPGA - iter:  113, HPWL 1.789360E+05, Overflow [9.974E-01, 9.952E-01, 1.000E+00, 9.986E-01], time 173.650ms
+[INFO   ] DREAMPlaceFPGA - iter:  114, HPWL 1.800710E+05, Overflow [9.974E-01, 9.951E-01, 1.000E+00, 9.985E-01], time 163.064ms
+[INFO   ] DREAMPlaceFPGA - iter:  115, HPWL 1.812690E+05, Overflow [9.974E-01, 9.951E-01, 1.000E+00, 9.985E-01], time 168.467ms
+[INFO   ] DREAMPlaceFPGA - iter:  116, HPWL 1.825290E+05, Overflow [9.974E-01, 9.951E-01, 1.000E+00, 9.985E-01], time 165.433ms
+[INFO   ] DREAMPlaceFPGA - iter:  117, HPWL 1.838520E+05, Overflow [9.974E-01, 9.951E-01, 1.000E+00, 9.986E-01], time 173.899ms
+[INFO   ] DREAMPlaceFPGA - iter:  118, HPWL 1.852335E+05, Overflow [9.974E-01, 9.950E-01, 1.000E+00, 9.986E-01], time 162.791ms
+[INFO   ] DREAMPlaceFPGA - iter:  119, HPWL 1.866727E+05, Overflow [9.974E-01, 9.950E-01, 1.000E+00, 9.985E-01], time 179.027ms
+[INFO   ] DREAMPlaceFPGA - iter:  120, HPWL 1.881655E+05, Overflow [9.974E-01, 9.950E-01, 1.000E+00, 9.985E-01], time 185.647ms
+[INFO   ] DREAMPlaceFPGA - iter:  121, HPWL 1.896989E+05, Overflow [9.974E-01, 9.949E-01, 1.000E+00, 9.985E-01], time 179.476ms
+[INFO   ] DREAMPlaceFPGA - iter:  122, HPWL 1.912688E+05, Overflow [9.973E-01, 9.949E-01, 1.000E+00, 9.985E-01], time 162.394ms
+[INFO   ] DREAMPlaceFPGA - iter:  123, HPWL 1.928847E+05, Overflow [9.973E-01, 9.949E-01, 1.000E+00, 9.985E-01], time 204.378ms
+[INFO   ] DREAMPlaceFPGA - iter:  124, HPWL 1.945152E+05, Overflow [9.973E-01, 9.948E-01, 1.000E+00, 9.985E-01], time 161.939ms
+[INFO   ] DREAMPlaceFPGA - iter:  125, HPWL 1.961718E+05, Overflow [9.973E-01, 9.948E-01, 1.000E+00, 9.985E-01], time 157.304ms
+[INFO   ] DREAMPlaceFPGA - iter:  126, HPWL 1.978572E+05, Overflow [9.972E-01, 9.947E-01, 1.000E+00, 9.985E-01], time 187.991ms
+[INFO   ] DREAMPlaceFPGA - iter:  127, HPWL 1.995734E+05, Overflow [9.972E-01, 9.947E-01, 1.000E+00, 9.985E-01], time 159.351ms
+[INFO   ] DREAMPlaceFPGA - iter:  128, HPWL 2.013168E+05, Overflow [9.972E-01, 9.946E-01, 1.000E+00, 9.985E-01], time 173.053ms
+[INFO   ] DREAMPlaceFPGA - iter:  129, HPWL 2.030931E+05, Overflow [9.972E-01, 9.946E-01, 1.000E+00, 9.984E-01], time 177.791ms
+[INFO   ] DREAMPlaceFPGA - iter:  130, HPWL 2.048931E+05, Overflow [9.971E-01, 9.945E-01, 1.000E+00, 9.984E-01], time 185.908ms
+[INFO   ] DREAMPlaceFPGA - iter:  131, HPWL 2.067064E+05, Overflow [9.971E-01, 9.945E-01, 1.000E+00, 9.984E-01], time 179.062ms
+[INFO   ] DREAMPlaceFPGA - iter:  132, HPWL 2.085570E+05, Overflow [9.971E-01, 9.944E-01, 1.000E+00, 9.984E-01], time 174.992ms
+[INFO   ] DREAMPlaceFPGA - iter:  133, HPWL 2.104910E+05, Overflow [9.971E-01, 9.944E-01, 1.000E+00, 9.984E-01], time 201.506ms
+[INFO   ] DREAMPlaceFPGA - iter:  134, HPWL 2.125483E+05, Overflow [9.970E-01, 9.943E-01, 1.000E+00, 9.984E-01], time 165.041ms
+[INFO   ] DREAMPlaceFPGA - iter:  135, HPWL 2.147236E+05, Overflow [9.970E-01, 9.942E-01, 1.000E+00, 9.984E-01], time 176.438ms
+[INFO   ] DREAMPlaceFPGA - iter:  136, HPWL 2.169913E+05, Overflow [9.970E-01, 9.942E-01, 1.000E+00, 9.984E-01], time 177.091ms
+[INFO   ] DREAMPlaceFPGA - iter:  137, HPWL 2.193362E+05, Overflow [9.969E-01, 9.941E-01, 1.000E+00, 9.984E-01], time 180.857ms
+[INFO   ] DREAMPlaceFPGA - iter:  138, HPWL 2.217881E+05, Overflow [9.969E-01, 9.940E-01, 1.000E+00, 9.983E-01], time 172.916ms
+[INFO   ] DREAMPlaceFPGA - iter:  139, HPWL 2.243632E+05, Overflow [9.969E-01, 9.939E-01, 1.000E+00, 9.983E-01], time 178.837ms
+[INFO   ] DREAMPlaceFPGA - iter:  140, HPWL 2.270578E+05, Overflow [9.969E-01, 9.939E-01, 1.000E+00, 9.983E-01], time 179.428ms
+[INFO   ] DREAMPlaceFPGA - iter:  141, HPWL 2.298500E+05, Overflow [9.968E-01, 9.938E-01, 1.000E+00, 9.983E-01], time 180.164ms
+[INFO   ] DREAMPlaceFPGA - iter:  142, HPWL 2.327385E+05, Overflow [9.968E-01, 9.937E-01, 1.000E+00, 9.983E-01], time 178.133ms
+[INFO   ] DREAMPlaceFPGA - iter:  143, HPWL 2.357133E+05, Overflow [9.967E-01, 9.935E-01, 1.000E+00, 9.983E-01], time 170.676ms
+[INFO   ] DREAMPlaceFPGA - iter:  144, HPWL 2.387629E+05, Overflow [9.967E-01, 9.934E-01, 1.000E+00, 9.983E-01], time 180.485ms
+[INFO   ] DREAMPlaceFPGA - iter:  145, HPWL 2.418725E+05, Overflow [9.967E-01, 9.934E-01, 1.000E+00, 9.983E-01], time 166.955ms
+[INFO   ] DREAMPlaceFPGA - iter:  146, HPWL 2.450260E+05, Overflow [9.966E-01, 9.932E-01, 1.000E+00, 9.983E-01], time 202.029ms
+[INFO   ] DREAMPlaceFPGA - iter:  147, HPWL 2.482138E+05, Overflow [9.966E-01, 9.932E-01, 1.000E+00, 9.983E-01], time 176.892ms
+[INFO   ] DREAMPlaceFPGA - iter:  148, HPWL 2.514217E+05, Overflow [9.965E-01, 9.930E-01, 1.000E+00, 9.983E-01], time 169.778ms
+[INFO   ] DREAMPlaceFPGA - iter:  149, HPWL 2.546221E+05, Overflow [9.965E-01, 9.929E-01, 1.000E+00, 9.982E-01], time 178.947ms
+[INFO   ] DREAMPlaceFPGA - iter:  150, HPWL 2.578028E+05, Overflow [9.964E-01, 9.928E-01, 1.000E+00, 9.981E-01], time 179.511ms
+[INFO   ] DREAMPlaceFPGA - iter:  151, HPWL 2.609519E+05, Overflow [9.964E-01, 9.927E-01, 1.000E+00, 9.980E-01], time 180.423ms
+[INFO   ] DREAMPlaceFPGA - iter:  152, HPWL 2.640767E+05, Overflow [9.964E-01, 9.926E-01, 1.000E+00, 9.978E-01], time 164.574ms
+[INFO   ] DREAMPlaceFPGA - iter:  153, HPWL 2.671684E+05, Overflow [9.963E-01, 9.925E-01, 1.000E+00, 9.976E-01], time 167.562ms
+[INFO   ] DREAMPlaceFPGA - iter:  154, HPWL 2.702556E+05, Overflow [9.963E-01, 9.924E-01, 1.000E+00, 9.973E-01], time 172.083ms
+[INFO   ] DREAMPlaceFPGA - iter:  155, HPWL 2.733404E+05, Overflow [9.962E-01, 9.923E-01, 1.000E+00, 9.970E-01], time 170.205ms
+[INFO   ] DREAMPlaceFPGA - iter:  156, HPWL 2.764578E+05, Overflow [9.962E-01, 9.921E-01, 1.000E+00, 9.967E-01], time 170.453ms
+[INFO   ] DREAMPlaceFPGA - iter:  157, HPWL 2.796109E+05, Overflow [9.961E-01, 9.920E-01, 1.000E+00, 9.965E-01], time 168.231ms
+[INFO   ] DREAMPlaceFPGA - iter:  158, HPWL 2.828427E+05, Overflow [9.961E-01, 9.919E-01, 1.000E+00, 9.962E-01], time 166.286ms
+[INFO   ] DREAMPlaceFPGA - iter:  159, HPWL 2.861482E+05, Overflow [9.960E-01, 9.918E-01, 1.000E+00, 9.960E-01], time 176.441ms
+[INFO   ] DREAMPlaceFPGA - iter:  160, HPWL 2.895723E+05, Overflow [9.959E-01, 9.917E-01, 1.000E+00, 9.958E-01], time 169.885ms
+[INFO   ] DREAMPlaceFPGA - iter:  161, HPWL 2.931186E+05, Overflow [9.958E-01, 9.915E-01, 1.000E+00, 9.955E-01], time 168.760ms
+[INFO   ] DREAMPlaceFPGA - iter:  162, HPWL 2.968173E+05, Overflow [9.957E-01, 9.912E-01, 1.000E+00, 9.954E-01], time 168.886ms
+[INFO   ] DREAMPlaceFPGA - iter:  163, HPWL 3.006697E+05, Overflow [9.956E-01, 9.910E-01, 1.000E+00, 9.952E-01], time 184.645ms
+[INFO   ] DREAMPlaceFPGA - iter:  164, HPWL 3.046987E+05, Overflow [9.955E-01, 9.908E-01, 1.000E+00, 9.952E-01], time 166.445ms
+[INFO   ] DREAMPlaceFPGA - iter:  165, HPWL 3.089053E+05, Overflow [9.954E-01, 9.905E-01, 1.000E+00, 9.952E-01], time 171.413ms
+[INFO   ] DREAMPlaceFPGA - iter:  166, HPWL 3.132989E+05, Overflow [9.953E-01, 9.902E-01, 1.000E+00, 9.953E-01], time 169.380ms
+[INFO   ] DREAMPlaceFPGA - iter:  167, HPWL 3.178844E+05, Overflow [9.952E-01, 9.899E-01, 1.000E+00, 9.953E-01], time 190.324ms
+[INFO   ] DREAMPlaceFPGA - iter:  168, HPWL 3.226538E+05, Overflow [9.950E-01, 9.897E-01, 1.000E+00, 9.953E-01], time 165.338ms
+[INFO   ] DREAMPlaceFPGA - iter:  169, HPWL 3.276072E+05, Overflow [9.949E-01, 9.893E-01, 1.000E+00, 9.954E-01], time 168.750ms
+[INFO   ] DREAMPlaceFPGA - iter:  170, HPWL 3.327267E+05, Overflow [9.947E-01, 9.890E-01, 1.000E+00, 9.955E-01], time 169.132ms
+[INFO   ] DREAMPlaceFPGA - iter:  171, HPWL 3.380224E+05, Overflow [9.945E-01, 9.886E-01, 1.000E+00, 9.956E-01], time 184.114ms
+[INFO   ] DREAMPlaceFPGA - iter:  172, HPWL 3.434846E+05, Overflow [9.943E-01, 9.882E-01, 1.000E+00, 9.956E-01], time 171.351ms
+[INFO   ] DREAMPlaceFPGA - iter:  173, HPWL 3.491283E+05, Overflow [9.942E-01, 9.878E-01, 1.000E+00, 9.955E-01], time 166.995ms
+[INFO   ] DREAMPlaceFPGA - iter:  174, HPWL 3.549472E+05, Overflow [9.940E-01, 9.874E-01, 1.000E+00, 9.954E-01], time 174.008ms
+[INFO   ] DREAMPlaceFPGA - iter:  175, HPWL 3.609608E+05, Overflow [9.938E-01, 9.870E-01, 1.000E+00, 9.953E-01], time 173.066ms
+[INFO   ] DREAMPlaceFPGA - iter:  176, HPWL 3.671639E+05, Overflow [9.936E-01, 9.865E-01, 1.000E+00, 9.952E-01], time 170.686ms
+[INFO   ] DREAMPlaceFPGA - iter:  177, HPWL 3.735848E+05, Overflow [9.934E-01, 9.860E-01, 1.000E+00, 9.951E-01], time 168.694ms
+[INFO   ] DREAMPlaceFPGA - iter:  178, HPWL 3.802243E+05, Overflow [9.932E-01, 9.855E-01, 1.000E+00, 9.949E-01], time 175.811ms
+[INFO   ] DREAMPlaceFPGA - iter:  179, HPWL 3.871072E+05, Overflow [9.929E-01, 9.850E-01, 1.000E+00, 9.945E-01], time 174.827ms
+[INFO   ] DREAMPlaceFPGA - iter:  180, HPWL 3.942429E+05, Overflow [9.926E-01, 9.844E-01, 1.000E+00, 9.941E-01], time 169.266ms
+[INFO   ] DREAMPlaceFPGA - iter:  181, HPWL 4.016613E+05, Overflow [9.924E-01, 9.838E-01, 1.000E+00, 9.936E-01], time 170.690ms
+[INFO   ] DREAMPlaceFPGA - iter:  182, HPWL 4.093641E+05, Overflow [9.921E-01, 9.832E-01, 1.000E+00, 9.931E-01], time 164.799ms
+[INFO   ] DREAMPlaceFPGA - iter:  183, HPWL 4.173917E+05, Overflow [9.918E-01, 9.826E-01, 1.000E+00, 9.926E-01], time 191.226ms
+[INFO   ] DREAMPlaceFPGA - iter:  184, HPWL 4.257536E+05, Overflow [9.915E-01, 9.819E-01, 1.000E+00, 9.925E-01], time 170.429ms
+[INFO   ] DREAMPlaceFPGA - iter:  185, HPWL 4.344736E+05, Overflow [9.912E-01, 9.812E-01, 1.000E+00, 9.925E-01], time 168.786ms
+[INFO   ] DREAMPlaceFPGA - iter:  186, HPWL 4.435391E+05, Overflow [9.908E-01, 9.804E-01, 1.000E+00, 9.924E-01], time 168.078ms
+[INFO   ] DREAMPlaceFPGA - iter:  187, HPWL 4.529688E+05, Overflow [9.905E-01, 9.796E-01, 1.000E+00, 9.923E-01], time 165.633ms
+[INFO   ] DREAMPlaceFPGA - iter:  188, HPWL 4.628051E+05, Overflow [9.901E-01, 9.789E-01, 1.000E+00, 9.920E-01], time 170.799ms
+[INFO   ] DREAMPlaceFPGA - iter:  189, HPWL 4.730962E+05, Overflow [9.897E-01, 9.780E-01, 1.000E+00, 9.914E-01], time 166.666ms
+[INFO   ] DREAMPlaceFPGA - iter:  190, HPWL 4.839128E+05, Overflow [9.893E-01, 9.772E-01, 1.000E+00, 9.910E-01], time 168.359ms
+[INFO   ] DREAMPlaceFPGA - iter:  191, HPWL 4.953410E+05, Overflow [9.890E-01, 9.764E-01, 1.000E+00, 9.905E-01], time 172.220ms
+[INFO   ] DREAMPlaceFPGA - iter:  192, HPWL 5.075402E+05, Overflow [9.885E-01, 9.755E-01, 1.000E+00, 9.899E-01], time 167.361ms
+[INFO   ] DREAMPlaceFPGA - iter:  193, HPWL 5.206448E+05, Overflow [9.882E-01, 9.746E-01, 1.000E+00, 9.890E-01], time 170.739ms
+[INFO   ] DREAMPlaceFPGA - iter:  194, HPWL 5.333886E+05, Overflow [9.877E-01, 9.736E-01, 1.000E+00, 9.880E-01], time 166.468ms
+[INFO   ] DREAMPlaceFPGA - iter:  195, HPWL 5.470138E+05, Overflow [9.873E-01, 9.726E-01, 1.000E+00, 9.871E-01], time 169.180ms
+[INFO   ] DREAMPlaceFPGA - iter:  196, HPWL 5.599402E+05, Overflow [9.869E-01, 9.718E-01, 1.000E+00, 9.864E-01], time 172.831ms
+[INFO   ] DREAMPlaceFPGA - iter:  197, HPWL 5.737151E+05, Overflow [9.864E-01, 9.708E-01, 1.000E+00, 9.860E-01], time 167.190ms
+[INFO   ] DREAMPlaceFPGA - iter:  198, HPWL 5.881539E+05, Overflow [9.860E-01, 9.698E-01, 1.000E+00, 9.855E-01], time 166.938ms
+[INFO   ] DREAMPlaceFPGA - iter:  199, HPWL 6.031362E+05, Overflow [9.856E-01, 9.689E-01, 9.999E-01, 9.856E-01], time 179.689ms
+[INFO   ] DREAMPlaceFPGA - iter:  200, HPWL 6.190591E+05, Overflow [9.851E-01, 9.679E-01, 9.990E-01, 9.855E-01], time 164.566ms
+[INFO   ] DREAMPlaceFPGA - iter:  201, HPWL 6.350871E+05, Overflow [9.846E-01, 9.667E-01, 9.979E-01, 9.853E-01], time 175.706ms
+[INFO   ] DREAMPlaceFPGA - iter:  202, HPWL 6.510076E+05, Overflow [9.841E-01, 9.656E-01, 9.961E-01, 9.850E-01], time 216.969ms
+[INFO   ] DREAMPlaceFPGA - iter:  203, HPWL 6.672128E+05, Overflow [9.836E-01, 9.645E-01, 9.942E-01, 9.848E-01], time 163.435ms
+[INFO   ] DREAMPlaceFPGA - iter:  204, HPWL 6.843441E+05, Overflow [9.831E-01, 9.636E-01, 9.947E-01, 9.841E-01], time 169.454ms
+[INFO   ] DREAMPlaceFPGA - iter:  205, HPWL 7.019952E+05, Overflow [9.826E-01, 9.626E-01, 9.952E-01, 9.830E-01], time 170.916ms
+[INFO   ] DREAMPlaceFPGA - iter:  206, HPWL 7.197505E+05, Overflow [9.820E-01, 9.614E-01, 9.926E-01, 9.823E-01], time 178.340ms
+[INFO   ] DREAMPlaceFPGA - iter:  207, HPWL 7.376912E+05, Overflow [9.815E-01, 9.603E-01, 9.910E-01, 9.811E-01], time 167.175ms
+[INFO   ] DREAMPlaceFPGA - iter:  208, HPWL 7.568351E+05, Overflow [9.808E-01, 9.589E-01, 9.911E-01, 9.805E-01], time 165.554ms
+[INFO   ] DREAMPlaceFPGA - iter:  209, HPWL 7.763246E+05, Overflow [9.801E-01, 9.574E-01, 9.912E-01, 9.801E-01], time 192.279ms
+[INFO   ] DREAMPlaceFPGA - iter:  210, HPWL 7.970107E+05, Overflow [9.794E-01, 9.559E-01, 9.902E-01, 9.782E-01], time 170.464ms
+[INFO   ] DREAMPlaceFPGA - iter:  211, HPWL 8.186028E+05, Overflow [9.786E-01, 9.542E-01, 9.908E-01, 9.774E-01], time 162.998ms
+[INFO   ] DREAMPlaceFPGA - iter:  212, HPWL 8.416664E+05, Overflow [9.778E-01, 9.527E-01, 9.879E-01, 9.771E-01], time 163.261ms
+[INFO   ] DREAMPlaceFPGA - iter:  213, HPWL 8.665909E+05, Overflow [9.769E-01, 9.509E-01, 9.865E-01, 9.760E-01], time 169.997ms
+[INFO   ] DREAMPlaceFPGA - iter:  214, HPWL 8.937111E+05, Overflow [9.759E-01, 9.489E-01, 9.880E-01, 9.758E-01], time 162.352ms
+[INFO   ] DREAMPlaceFPGA - iter:  215, HPWL 9.177706E+05, Overflow [9.748E-01, 9.468E-01, 9.860E-01, 9.753E-01], time 177.843ms
+[INFO   ] DREAMPlaceFPGA - iter:  216, HPWL 9.461658E+05, Overflow [9.737E-01, 9.447E-01, 9.809E-01, 9.750E-01], time 170.136ms
+[INFO   ] DREAMPlaceFPGA - iter:  217, HPWL 9.689779E+05, Overflow [9.727E-01, 9.424E-01, 9.758E-01, 9.761E-01], time 167.872ms
+[INFO   ] DREAMPlaceFPGA - iter:  218, HPWL 9.955231E+05, Overflow [9.716E-01, 9.404E-01, 9.778E-01, 9.762E-01], time 172.892ms
+[INFO   ] DREAMPlaceFPGA - iter:  219, HPWL 1.021648E+06, Overflow [9.706E-01, 9.383E-01, 9.818E-01, 9.736E-01], time 166.885ms
+[INFO   ] DREAMPlaceFPGA - iter:  220, HPWL 1.031705E+06, Overflow [9.695E-01, 9.361E-01, 9.807E-01, 9.720E-01], time 167.339ms
+[INFO   ] DREAMPlaceFPGA - iter:  221, HPWL 1.055178E+06, Overflow [9.685E-01, 9.340E-01, 9.763E-01, 9.711E-01], time 162.032ms
+[INFO   ] DREAMPlaceFPGA - iter:  222, HPWL 1.080979E+06, Overflow [9.673E-01, 9.316E-01, 9.729E-01, 9.710E-01], time 167.133ms
+[INFO   ] DREAMPlaceFPGA - iter:  223, HPWL 1.106231E+06, Overflow [9.659E-01, 9.289E-01, 9.695E-01, 9.713E-01], time 163.073ms
+[INFO   ] DREAMPlaceFPGA - iter:  224, HPWL 1.139949E+06, Overflow [9.645E-01, 9.261E-01, 9.677E-01, 9.692E-01], time 164.251ms
+[INFO   ] DREAMPlaceFPGA - iter:  225, HPWL 1.160142E+06, Overflow [9.631E-01, 9.233E-01, 9.707E-01, 9.689E-01], time 162.683ms
+[INFO   ] DREAMPlaceFPGA - iter:  226, HPWL 1.193453E+06, Overflow [9.618E-01, 9.207E-01, 9.712E-01, 9.672E-01], time 166.173ms
+[INFO   ] DREAMPlaceFPGA - iter:  227, HPWL 1.220669E+06, Overflow [9.605E-01, 9.178E-01, 9.726E-01, 9.660E-01], time 165.046ms
+[INFO   ] DREAMPlaceFPGA - iter:  228, HPWL 1.242917E+06, Overflow [9.590E-01, 9.150E-01, 9.719E-01, 9.650E-01], time 163.863ms
+[INFO   ] DREAMPlaceFPGA - iter:  229, HPWL 1.268526E+06, Overflow [9.575E-01, 9.119E-01, 9.667E-01, 9.652E-01], time 162.703ms
+[INFO   ] DREAMPlaceFPGA - iter:  230, HPWL 1.296994E+06, Overflow [9.560E-01, 9.091E-01, 9.653E-01, 9.645E-01], time 160.778ms
+[INFO   ] DREAMPlaceFPGA - iter:  231, HPWL 1.317088E+06, Overflow [9.544E-01, 9.058E-01, 9.694E-01, 9.639E-01], time 160.536ms
+[INFO   ] DREAMPlaceFPGA - iter:  232, HPWL 1.339179E+06, Overflow [9.526E-01, 9.020E-01, 9.748E-01, 9.644E-01], time 167.708ms
+[INFO   ] DREAMPlaceFPGA - iter:  233, HPWL 1.375572E+06, Overflow [9.509E-01, 8.984E-01, 9.788E-01, 9.641E-01], time 162.321ms
+[INFO   ] DREAMPlaceFPGA - iter:  234, HPWL 1.401938E+06, Overflow [9.492E-01, 8.953E-01, 9.811E-01, 9.638E-01], time 163.863ms
+[INFO   ] DREAMPlaceFPGA - iter:  235, HPWL 1.422580E+06, Overflow [9.474E-01, 8.916E-01, 9.810E-01, 9.610E-01], time 160.815ms
+[INFO   ] DREAMPlaceFPGA - iter:  236, HPWL 1.460921E+06, Overflow [9.456E-01, 8.882E-01, 9.801E-01, 9.587E-01], time 163.545ms
+[INFO   ] DREAMPlaceFPGA - iter:  237, HPWL 1.478025E+06, Overflow [9.435E-01, 8.842E-01, 9.790E-01, 9.576E-01], time 162.653ms
+[INFO   ] DREAMPlaceFPGA - iter:  238, HPWL 1.512072E+06, Overflow [9.416E-01, 8.804E-01, 9.809E-01, 9.566E-01], time 158.360ms
+[INFO   ] DREAMPlaceFPGA - iter:  239, HPWL 1.534229E+06, Overflow [9.396E-01, 8.770E-01, 9.846E-01, 9.568E-01], time 160.953ms
+[INFO   ] DREAMPlaceFPGA - iter:  240, HPWL 1.553076E+06, Overflow [9.375E-01, 8.729E-01, 9.856E-01, 9.581E-01], time 162.796ms
+[INFO   ] DREAMPlaceFPGA - iter:  241, HPWL 1.573201E+06, Overflow [9.355E-01, 8.689E-01, 9.845E-01, 9.553E-01], time 161.277ms
+[INFO   ] DREAMPlaceFPGA - iter:  242, HPWL 1.609975E+06, Overflow [9.336E-01, 8.651E-01, 9.849E-01, 9.573E-01], time 162.711ms
+[INFO   ] DREAMPlaceFPGA - iter:  243, HPWL 1.615187E+06, Overflow [9.314E-01, 8.610E-01, 9.835E-01, 9.572E-01], time 159.006ms
+[INFO   ] DREAMPlaceFPGA - iter:  244, HPWL 1.648755E+06, Overflow [9.293E-01, 8.573E-01, 9.821E-01, 9.574E-01], time 161.947ms
+[INFO   ] DREAMPlaceFPGA - iter:  245, HPWL 1.664382E+06, Overflow [9.275E-01, 8.539E-01, 9.823E-01, 9.552E-01], time 163.407ms
+[INFO   ] DREAMPlaceFPGA - iter:  246, HPWL 1.697542E+06, Overflow [9.254E-01, 8.509E-01, 9.833E-01, 9.548E-01], time 180.736ms
+[INFO   ] DREAMPlaceFPGA - iter:  247, HPWL 1.712489E+06, Overflow [9.233E-01, 8.467E-01, 9.859E-01, 9.557E-01], time 162.938ms
+[INFO   ] DREAMPlaceFPGA - iter:  248, HPWL 1.743224E+06, Overflow [9.211E-01, 8.429E-01, 9.893E-01, 9.525E-01], time 162.274ms
+[INFO   ] DREAMPlaceFPGA - iter:  249, HPWL 1.757129E+06, Overflow [9.192E-01, 8.395E-01, 9.916E-01, 9.501E-01], time 164.536ms
+[INFO   ] DREAMPlaceFPGA - iter:  250, HPWL 1.788402E+06, Overflow [9.173E-01, 8.364E-01, 9.909E-01, 9.479E-01], time 161.643ms
+[INFO   ] DREAMPlaceFPGA - iter:  251, HPWL 1.803363E+06, Overflow [9.156E-01, 8.332E-01, 9.906E-01, 9.480E-01], time 164.155ms
+[INFO   ] DREAMPlaceFPGA - iter:  252, HPWL 1.836722E+06, Overflow [9.139E-01, 8.297E-01, 9.920E-01, 9.463E-01], time 162.897ms
+[INFO   ] DREAMPlaceFPGA - iter:  253, HPWL 1.850791E+06, Overflow [9.119E-01, 8.257E-01, 9.931E-01, 9.455E-01], time 174.762ms
+[INFO   ] DREAMPlaceFPGA - iter:  254, HPWL 1.875045E+06, Overflow [9.098E-01, 8.220E-01, 9.948E-01, 9.449E-01], time 172.669ms
+[INFO   ] DREAMPlaceFPGA - iter:  255, HPWL 1.903881E+06, Overflow [9.076E-01, 8.188E-01, 9.953E-01, 9.473E-01], time 167.765ms
+[INFO   ] DREAMPlaceFPGA - iter:  256, HPWL 1.933300E+06, Overflow [9.057E-01, 8.162E-01, 9.975E-01, 9.502E-01], time 161.532ms
+[INFO   ] DREAMPlaceFPGA - iter:  257, HPWL 1.962882E+06, Overflow [9.038E-01, 8.137E-01, 9.990E-01, 9.467E-01], time 162.410ms
+[INFO   ] DREAMPlaceFPGA - iter:  258, HPWL 1.978331E+06, Overflow [9.021E-01, 8.110E-01, 9.994E-01, 9.444E-01], time 161.078ms
+[INFO   ] DREAMPlaceFPGA - iter:  259, HPWL 2.007764E+06, Overflow [9.001E-01, 8.079E-01, 9.996E-01, 9.448E-01], time 161.748ms
+[INFO   ] DREAMPlaceFPGA - iter:  260, HPWL 2.033116E+06, Overflow [8.982E-01, 8.047E-01, 9.980E-01, 9.419E-01], time 167.519ms
+[INFO   ] DREAMPlaceFPGA - iter:  261, HPWL 2.065564E+06, Overflow [8.965E-01, 8.018E-01, 9.944E-01, 9.432E-01], time 165.529ms
+[INFO   ] DREAMPlaceFPGA - iter:  262, HPWL 2.094293E+06, Overflow [8.945E-01, 7.986E-01, 9.928E-01, 9.476E-01], time 162.401ms
+[INFO   ] DREAMPlaceFPGA - iter:  263, HPWL 2.118796E+06, Overflow [8.923E-01, 7.952E-01, 9.945E-01, 9.471E-01], time 162.759ms
+[INFO   ] DREAMPlaceFPGA - iter:  264, HPWL 2.149538E+06, Overflow [8.901E-01, 7.920E-01, 9.922E-01, 9.436E-01], time 160.704ms
+[INFO   ] DREAMPlaceFPGA - iter:  265, HPWL 2.181856E+06, Overflow [8.881E-01, 7.893E-01, 9.881E-01, 9.428E-01], time 165.674ms
+[INFO   ] DREAMPlaceFPGA - iter:  266, HPWL 2.209451E+06, Overflow [8.863E-01, 7.866E-01, 9.839E-01, 9.430E-01], time 159.817ms
+[INFO   ] DREAMPlaceFPGA - iter:  267, HPWL 2.235201E+06, Overflow [8.846E-01, 7.840E-01, 9.804E-01, 9.429E-01], time 165.835ms
+[INFO   ] DREAMPlaceFPGA - iter:  268, HPWL 2.263720E+06, Overflow [8.825E-01, 7.810E-01, 9.818E-01, 9.367E-01], time 163.778ms
+[INFO   ] DREAMPlaceFPGA - iter:  269, HPWL 2.292795E+06, Overflow [8.802E-01, 7.773E-01, 9.821E-01, 9.358E-01], time 157.368ms
+[INFO   ] DREAMPlaceFPGA - iter:  270, HPWL 2.330154E+06, Overflow [8.779E-01, 7.733E-01, 9.811E-01, 9.316E-01], time 165.394ms
+[INFO   ] DREAMPlaceFPGA - iter:  271, HPWL 2.359786E+06, Overflow [8.756E-01, 7.698E-01, 9.820E-01, 9.284E-01], time 157.625ms
+[INFO   ] DREAMPlaceFPGA - iter:  272, HPWL 2.380712E+06, Overflow [8.728E-01, 7.657E-01, 9.800E-01, 9.261E-01], time 163.115ms
+[INFO   ] DREAMPlaceFPGA - iter:  273, HPWL 2.409511E+06, Overflow [8.705E-01, 7.622E-01, 9.757E-01, 9.286E-01], time 157.252ms
+[INFO   ] DREAMPlaceFPGA - iter:  274, HPWL 2.446549E+06, Overflow [8.683E-01, 7.592E-01, 9.727E-01, 9.327E-01], time 163.383ms
+[INFO   ] DREAMPlaceFPGA - iter:  275, HPWL 2.476358E+06, Overflow [8.657E-01, 7.553E-01, 9.731E-01, 9.325E-01], time 164.883ms
+[INFO   ] DREAMPlaceFPGA - iter:  276, HPWL 2.508930E+06, Overflow [8.628E-01, 7.505E-01, 9.777E-01, 9.269E-01], time 165.029ms
+[INFO   ] DREAMPlaceFPGA - iter:  277, HPWL 2.532394E+06, Overflow [8.600E-01, 7.459E-01, 9.853E-01, 9.293E-01], time 155.906ms
+[INFO   ] DREAMPlaceFPGA - iter:  278, HPWL 2.566069E+06, Overflow [8.576E-01, 7.414E-01, 9.877E-01, 9.295E-01], time 157.676ms
+[INFO   ] DREAMPlaceFPGA - iter:  279, HPWL 2.602612E+06, Overflow [8.550E-01, 7.376E-01, 9.857E-01, 9.282E-01], time 162.762ms
+[INFO   ] DREAMPlaceFPGA - iter:  280, HPWL 2.642532E+06, Overflow [8.524E-01, 7.338E-01, 9.814E-01, 9.294E-01], time 159.694ms
+[INFO   ] DREAMPlaceFPGA - iter:  281, HPWL 2.666668E+06, Overflow [8.500E-01, 7.304E-01, 9.806E-01, 9.272E-01], time 165.313ms
+[INFO   ] DREAMPlaceFPGA - iter:  282, HPWL 2.706834E+06, Overflow [8.477E-01, 7.273E-01, 9.796E-01, 9.297E-01], time 154.854ms
+[INFO   ] DREAMPlaceFPGA - iter:  283, HPWL 2.741062E+06, Overflow [8.451E-01, 7.236E-01, 9.779E-01, 9.306E-01], time 160.246ms
+[INFO   ] DREAMPlaceFPGA - iter:  284, HPWL 2.785706E+06, Overflow [8.430E-01, 7.206E-01, 9.789E-01, 9.275E-01], time 163.465ms
+[INFO   ] DREAMPlaceFPGA - iter:  285, HPWL 2.814078E+06, Overflow [8.406E-01, 7.168E-01, 9.790E-01, 9.262E-01], time 156.973ms
+[INFO   ] DREAMPlaceFPGA - iter:  286, HPWL 2.857644E+06, Overflow [8.380E-01, 7.131E-01, 9.727E-01, 9.254E-01], time 157.212ms
+[INFO   ] DREAMPlaceFPGA - iter:  287, HPWL 2.895396E+06, Overflow [8.358E-01, 7.097E-01, 9.709E-01, 9.235E-01], time 164.372ms
+[INFO   ] DREAMPlaceFPGA - iter:  288, HPWL 2.936934E+06, Overflow [8.335E-01, 7.059E-01, 9.682E-01, 9.236E-01], time 158.071ms
+[INFO   ] DREAMPlaceFPGA - iter:  289, HPWL 2.971903E+06, Overflow [8.311E-01, 7.031E-01, 9.697E-01, 9.256E-01], time 158.179ms
+[INFO   ] DREAMPlaceFPGA - iter:  290, HPWL 3.018452E+06, Overflow [8.284E-01, 7.001E-01, 9.698E-01, 9.275E-01], time 158.453ms
+[INFO   ] DREAMPlaceFPGA - iter:  291, HPWL 3.057908E+06, Overflow [8.268E-01, 6.982E-01, 9.705E-01, 9.272E-01], time 158.510ms
+[INFO   ] DREAMPlaceFPGA - iter:  292, HPWL 3.095552E+06, Overflow [8.254E-01, 6.973E-01, 9.717E-01, 9.293E-01], time 166.348ms
+[INFO   ] DREAMPlaceFPGA - iter:  293, HPWL 3.131203E+06, Overflow [8.241E-01, 6.959E-01, 9.661E-01, 9.257E-01], time 159.122ms
+[INFO   ] DREAMPlaceFPGA - iter:  294, HPWL 3.171483E+06, Overflow [8.228E-01, 6.943E-01, 9.665E-01, 9.292E-01], time 159.177ms
+[INFO   ] DREAMPlaceFPGA - iter:  295, HPWL 3.203936E+06, Overflow [8.210E-01, 6.927E-01, 9.675E-01, 9.277E-01], time 162.632ms
+[INFO   ] DREAMPlaceFPGA - iter:  296, HPWL 3.237093E+06, Overflow [8.197E-01, 6.915E-01, 9.684E-01, 9.229E-01], time 160.729ms
+[INFO   ] DREAMPlaceFPGA - iter:  297, HPWL 3.267842E+06, Overflow [8.189E-01, 6.905E-01, 9.657E-01, 9.210E-01], time 164.663ms
+[INFO   ] DREAMPlaceFPGA - iter:  298, HPWL 3.295800E+06, Overflow [8.181E-01, 6.898E-01, 9.701E-01, 9.212E-01], time 160.453ms
+[INFO   ] DREAMPlaceFPGA - iter:  299, HPWL 3.323506E+06, Overflow [8.171E-01, 6.895E-01, 9.729E-01, 9.237E-01], time 163.029ms
+[INFO   ] DREAMPlaceFPGA - iter:  300, HPWL 3.338325E+06, Overflow [8.164E-01, 6.886E-01, 9.705E-01, 9.228E-01], time 159.709ms
+[INFO   ] DREAMPlaceFPGA - iter:  301, HPWL 3.356291E+06, Overflow [8.155E-01, 6.879E-01, 9.672E-01, 9.198E-01], time 164.142ms
+[INFO   ] DREAMPlaceFPGA - iter:  302, HPWL 3.375496E+06, Overflow [8.150E-01, 6.875E-01, 9.707E-01, 9.207E-01], time 162.977ms
+[INFO   ] DREAMPlaceFPGA - iter:  303, HPWL 3.386187E+06, Overflow [8.145E-01, 6.872E-01, 9.769E-01, 9.217E-01], time 160.288ms
+[INFO   ] DREAMPlaceFPGA - iter:  304, HPWL 3.400546E+06, Overflow [8.142E-01, 6.864E-01, 9.794E-01, 9.239E-01], time 160.851ms
+[INFO   ] DREAMPlaceFPGA - iter:  305, HPWL 3.413414E+06, Overflow [8.139E-01, 6.864E-01, 9.823E-01, 9.257E-01], time 158.276ms
+[INFO   ] DREAMPlaceFPGA - iter:  306, HPWL 3.419866E+06, Overflow [8.145E-01, 6.871E-01, 9.755E-01, 9.255E-01], time 167.414ms
+[INFO   ] DREAMPlaceFPGA - iter:  307, HPWL 3.420033E+06, Overflow [8.145E-01, 6.869E-01, 9.653E-01, 9.259E-01], time 161.780ms
+[INFO   ] DREAMPlaceFPGA - iter:  308, HPWL 3.421933E+06, Overflow [8.144E-01, 6.857E-01, 9.692E-01, 9.280E-01], time 163.766ms
+[INFO   ] DREAMPlaceFPGA - iter:  309, HPWL 3.421325E+06, Overflow [8.140E-01, 6.853E-01, 9.702E-01, 9.226E-01], time 161.026ms
+[INFO   ] DREAMPlaceFPGA - iter:  310, HPWL 3.428832E+06, Overflow [8.142E-01, 6.855E-01, 9.637E-01, 9.194E-01], time 161.847ms
+[INFO   ] DREAMPlaceFPGA - iter:  311, HPWL 3.435472E+06, Overflow [8.142E-01, 6.854E-01, 9.621E-01, 9.276E-01], time 161.487ms
+[INFO   ] DREAMPlaceFPGA - iter:  312, HPWL 3.440150E+06, Overflow [8.137E-01, 6.848E-01, 9.697E-01, 9.306E-01], time 158.004ms
+[INFO   ] DREAMPlaceFPGA - iter:  313, HPWL 3.450428E+06, Overflow [8.129E-01, 6.820E-01, 9.692E-01, 9.228E-01], time 159.554ms
+[INFO   ] DREAMPlaceFPGA - iter:  314, HPWL 3.466164E+06, Overflow [8.127E-01, 6.812E-01, 9.671E-01, 9.192E-01], time 159.846ms
+[INFO   ] DREAMPlaceFPGA - iter:  315, HPWL 3.486413E+06, Overflow [8.126E-01, 6.792E-01, 9.739E-01, 9.190E-01], time 163.054ms
+[INFO   ] DREAMPlaceFPGA - iter:  316, HPWL 3.513552E+06, Overflow [8.114E-01, 6.769E-01, 9.761E-01, 9.236E-01], time 163.205ms
+[INFO   ] DREAMPlaceFPGA - iter:  317, HPWL 3.542563E+06, Overflow [8.098E-01, 6.731E-01, 9.718E-01, 9.168E-01], time 162.376ms
+[INFO   ] DREAMPlaceFPGA - iter:  318, HPWL 3.578644E+06, Overflow [8.083E-01, 6.705E-01, 9.739E-01, 9.156E-01], time 161.685ms
+[INFO   ] DREAMPlaceFPGA - iter:  319, HPWL 3.619646E+06, Overflow [8.070E-01, 6.676E-01, 9.702E-01, 9.180E-01], time 161.833ms
+[INFO   ] DREAMPlaceFPGA - iter:  320, HPWL 3.658356E+06, Overflow [8.058E-01, 6.654E-01, 9.693E-01, 9.147E-01], time 159.872ms
+[INFO   ] DREAMPlaceFPGA - iter:  321, HPWL 3.704192E+06, Overflow [8.037E-01, 6.618E-01, 9.706E-01, 9.174E-01], time 167.556ms
+[INFO   ] DREAMPlaceFPGA - iter:  322, HPWL 3.745594E+06, Overflow [8.013E-01, 6.577E-01, 9.627E-01, 9.208E-01], time 161.979ms
+[INFO   ] DREAMPlaceFPGA - iter:  323, HPWL 3.792077E+06, Overflow [7.989E-01, 6.542E-01, 9.660E-01, 9.228E-01], time 163.247ms
+[INFO   ] DREAMPlaceFPGA - iter:  324, HPWL 3.835798E+06, Overflow [7.964E-01, 6.511E-01, 9.665E-01, 9.178E-01], time 161.994ms
+[INFO   ] DREAMPlaceFPGA - iter:  325, HPWL 3.879900E+06, Overflow [7.946E-01, 6.487E-01, 9.650E-01, 9.133E-01], time 162.818ms
+[INFO   ] DREAMPlaceFPGA - iter:  326, HPWL 3.914354E+06, Overflow [7.931E-01, 6.467E-01, 9.733E-01, 9.135E-01], time 162.289ms
+[INFO   ] DREAMPlaceFPGA - iter:  327, HPWL 3.944927E+06, Overflow [7.916E-01, 6.457E-01, 9.752E-01, 9.168E-01], time 159.766ms
+[INFO   ] DREAMPlaceFPGA - iter:  328, HPWL 3.961912E+06, Overflow [7.908E-01, 6.448E-01, 9.756E-01, 9.188E-01], time 162.401ms
+[INFO   ] DREAMPlaceFPGA - iter:  329, HPWL 3.968426E+06, Overflow [7.907E-01, 6.454E-01, 9.825E-01, 9.236E-01], time 165.908ms
+[INFO   ] DREAMPlaceFPGA - iter:  330, HPWL 3.966609E+06, Overflow [7.908E-01, 6.460E-01, 9.855E-01, 9.223E-01], time 163.865ms
+[INFO   ] DREAMPlaceFPGA - iter:  331, HPWL 3.962116E+06, Overflow [7.908E-01, 6.468E-01, 9.867E-01, 9.193E-01], time 165.779ms
+[INFO   ] DREAMPlaceFPGA - iter:  332, HPWL 3.951424E+06, Overflow [7.915E-01, 6.486E-01, 9.784E-01, 9.223E-01], time 161.806ms
+[INFO   ] DREAMPlaceFPGA - iter:  333, HPWL 3.939358E+06, Overflow [7.910E-01, 6.491E-01, 9.766E-01, 9.293E-01], time 164.173ms
+[INFO   ] DREAMPlaceFPGA - iter:  334, HPWL 3.931510E+06, Overflow [7.913E-01, 6.502E-01, 9.798E-01, 9.200E-01], time 164.585ms
+[INFO   ] DREAMPlaceFPGA - iter:  335, HPWL 3.919806E+06, Overflow [7.910E-01, 6.507E-01, 9.776E-01, 9.143E-01], time 165.343ms
+[INFO   ] DREAMPlaceFPGA - iter:  336, HPWL 3.914089E+06, Overflow [7.915E-01, 6.513E-01, 9.838E-01, 9.127E-01], time 160.220ms
+[INFO   ] DREAMPlaceFPGA - iter:  337, HPWL 3.903745E+06, Overflow [7.919E-01, 6.528E-01, 9.823E-01, 9.232E-01], time 168.591ms
+[INFO   ] DREAMPlaceFPGA - iter:  338, HPWL 3.899234E+06, Overflow [7.922E-01, 6.532E-01, 9.865E-01, 9.211E-01], time 162.908ms
+[INFO   ] DREAMPlaceFPGA - iter:  339, HPWL 3.895527E+06, Overflow [7.919E-01, 6.522E-01, 9.861E-01, 9.163E-01], time 166.369ms
+[INFO   ] DREAMPlaceFPGA - iter:  340, HPWL 3.891255E+06, Overflow [7.916E-01, 6.519E-01, 9.861E-01, 9.173E-01], time 163.707ms
+[INFO   ] DREAMPlaceFPGA - iter:  341, HPWL 3.896369E+06, Overflow [7.906E-01, 6.496E-01, 9.915E-01, 9.122E-01], time 164.751ms
+[INFO   ] DREAMPlaceFPGA - iter:  342, HPWL 3.909256E+06, Overflow [7.889E-01, 6.462E-01, 9.861E-01, 9.117E-01], time 161.599ms
+[INFO   ] DREAMPlaceFPGA - iter:  343, HPWL 3.915946E+06, Overflow [7.874E-01, 6.432E-01, 9.892E-01, 9.052E-01], time 162.509ms
+[INFO   ] DREAMPlaceFPGA - iter:  344, HPWL 3.934266E+06, Overflow [7.857E-01, 6.396E-01, 9.843E-01, 9.123E-01], time 166.168ms
+[INFO   ] DREAMPlaceFPGA - iter:  345, HPWL 3.959652E+06, Overflow [7.838E-01, 6.361E-01, 9.791E-01, 9.132E-01], time 162.840ms
+[INFO   ] DREAMPlaceFPGA - iter:  346, HPWL 3.978626E+06, Overflow [7.819E-01, 6.314E-01, 9.784E-01, 9.223E-01], time 162.173ms
+[INFO   ] DREAMPlaceFPGA - iter:  347, HPWL 4.005846E+06, Overflow [7.791E-01, 6.257E-01, 9.853E-01, 9.111E-01], time 163.892ms
+[INFO   ] DREAMPlaceFPGA - iter:  348, HPWL 4.037370E+06, Overflow [7.767E-01, 6.203E-01, 9.860E-01, 9.145E-01], time 169.296ms
+[INFO   ] DREAMPlaceFPGA - iter:  349, HPWL 4.070344E+06, Overflow [7.733E-01, 6.131E-01, 9.755E-01, 9.157E-01], time 159.452ms
+[INFO   ] DREAMPlaceFPGA - iter:  350, HPWL 4.108734E+06, Overflow [7.695E-01, 6.061E-01, 9.782E-01, 9.091E-01], time 155.700ms
+[INFO   ] DREAMPlaceFPGA - iter:  351, HPWL 4.146378E+06, Overflow [7.647E-01, 5.982E-01, 9.801E-01, 9.093E-01], time 160.225ms
+[INFO   ] DREAMPlaceFPGA - iter:  352, HPWL 4.187296E+06, Overflow [7.612E-01, 5.909E-01, 9.812E-01, 9.085E-01], time 161.800ms
+[INFO   ] DREAMPlaceFPGA - iter:  353, HPWL 4.226592E+06, Overflow [7.565E-01, 5.827E-01, 9.847E-01, 9.117E-01], time 157.967ms
+[INFO   ] DREAMPlaceFPGA - iter:  354, HPWL 4.266575E+06, Overflow [7.527E-01, 5.765E-01, 9.797E-01, 9.097E-01], time 166.842ms
+[INFO   ] DREAMPlaceFPGA - iter:  355, HPWL 4.302459E+06, Overflow [7.482E-01, 5.703E-01, 9.772E-01, 9.060E-01], time 161.067ms
+[INFO   ] DREAMPlaceFPGA - iter:  356, HPWL 4.337040E+06, Overflow [7.440E-01, 5.639E-01, 9.837E-01, 8.979E-01], time 166.546ms
+[INFO   ] DREAMPlaceFPGA - iter:  357, HPWL 4.370866E+06, Overflow [7.394E-01, 5.578E-01, 9.849E-01, 8.998E-01], time 166.289ms
+[INFO   ] DREAMPlaceFPGA - iter:  358, HPWL 4.401372E+06, Overflow [7.353E-01, 5.519E-01, 9.837E-01, 9.017E-01], time 161.320ms
+[INFO   ] DREAMPlaceFPGA - iter:  359, HPWL 4.421640E+06, Overflow [7.315E-01, 5.463E-01, 9.824E-01, 9.114E-01], time 158.936ms
+[INFO   ] DREAMPlaceFPGA - iter:  360, HPWL 4.435706E+06, Overflow [7.292E-01, 5.431E-01, 9.750E-01, 9.027E-01], time 167.585ms
+[INFO   ] DREAMPlaceFPGA - iter:  361, HPWL 4.452276E+06, Overflow [7.267E-01, 5.405E-01, 9.741E-01, 8.972E-01], time 160.356ms
+[INFO   ] DREAMPlaceFPGA - iter:  362, HPWL 4.470336E+06, Overflow [7.246E-01, 5.391E-01, 9.745E-01, 8.989E-01], time 162.225ms
+[INFO   ] DREAMPlaceFPGA - iter:  363, HPWL 4.487041E+06, Overflow [7.231E-01, 5.379E-01, 9.758E-01, 9.055E-01], time 165.385ms
+[INFO   ] DREAMPlaceFPGA - iter:  364, HPWL 4.504876E+06, Overflow [7.209E-01, 5.359E-01, 9.773E-01, 9.067E-01], time 165.931ms
+[INFO   ] DREAMPlaceFPGA - iter:  365, HPWL 4.522438E+06, Overflow [7.186E-01, 5.327E-01, 9.751E-01, 9.121E-01], time 162.905ms
+[INFO   ] DREAMPlaceFPGA - iter:  366, HPWL 4.538127E+06, Overflow [7.172E-01, 5.315E-01, 9.746E-01, 9.075E-01], time 161.828ms
+[INFO   ] DREAMPlaceFPGA - iter:  367, HPWL 4.554864E+06, Overflow [7.158E-01, 5.307E-01, 9.748E-01, 9.097E-01], time 161.420ms
+[INFO   ] DREAMPlaceFPGA - iter:  368, HPWL 4.571480E+06, Overflow [7.147E-01, 5.310E-01, 9.750E-01, 8.985E-01], time 158.675ms
+[INFO   ] DREAMPlaceFPGA - iter:  369, HPWL 4.581284E+06, Overflow [7.136E-01, 5.311E-01, 9.742E-01, 9.015E-01], time 163.255ms
+[INFO   ] DREAMPlaceFPGA - iter:  370, HPWL 4.587753E+06, Overflow [7.129E-01, 5.312E-01, 9.722E-01, 8.998E-01], time 161.550ms
+[INFO   ] DREAMPlaceFPGA - iter:  371, HPWL 4.594818E+06, Overflow [7.126E-01, 5.312E-01, 9.706E-01, 9.078E-01], time 163.588ms
+[INFO   ] DREAMPlaceFPGA - iter:  372, HPWL 4.600900E+06, Overflow [7.122E-01, 5.304E-01, 9.697E-01, 9.031E-01], time 165.197ms
+[INFO   ] DREAMPlaceFPGA - iter:  373, HPWL 4.605162E+06, Overflow [7.110E-01, 5.294E-01, 9.762E-01, 9.037E-01], time 160.189ms
+[INFO   ] DREAMPlaceFPGA - iter:  374, HPWL 4.606744E+06, Overflow [7.113E-01, 5.293E-01, 9.714E-01, 9.030E-01], time 162.522ms
+[INFO   ] DREAMPlaceFPGA - iter:  375, HPWL 4.609978E+06, Overflow [7.109E-01, 5.284E-01, 9.743E-01, 9.047E-01], time 159.151ms
+[INFO   ] DREAMPlaceFPGA - iter:  376, HPWL 4.613302E+06, Overflow [7.099E-01, 5.261E-01, 9.722E-01, 9.037E-01], time 168.194ms
+[INFO   ] DREAMPlaceFPGA - iter:  377, HPWL 4.614349E+06, Overflow [7.089E-01, 5.252E-01, 9.756E-01, 9.079E-01], time 158.585ms
+[INFO   ] DREAMPlaceFPGA - iter:  378, HPWL 4.614968E+06, Overflow [7.083E-01, 5.236E-01, 9.756E-01, 9.104E-01], time 160.263ms
+[INFO   ] DREAMPlaceFPGA - iter:  379, HPWL 4.619892E+06, Overflow [7.069E-01, 5.214E-01, 9.757E-01, 9.046E-01], time 164.629ms
+[INFO   ] DREAMPlaceFPGA - iter:  380, HPWL 4.622452E+06, Overflow [7.054E-01, 5.182E-01, 9.763E-01, 9.039E-01], time 159.198ms
+[INFO   ] DREAMPlaceFPGA - iter:  381, HPWL 4.624646E+06, Overflow [7.027E-01, 5.144E-01, 9.754E-01, 8.968E-01], time 170.878ms
+[INFO   ] DREAMPlaceFPGA - iter:  382, HPWL 4.627696E+06, Overflow [6.999E-01, 5.097E-01, 9.771E-01, 9.021E-01], time 161.015ms
+[INFO   ] DREAMPlaceFPGA - iter:  383, HPWL 4.633203E+06, Overflow [6.970E-01, 5.051E-01, 9.795E-01, 8.987E-01], time 166.859ms
+[INFO   ] DREAMPlaceFPGA - iter:  384, HPWL 4.638232E+06, Overflow [6.947E-01, 5.021E-01, 9.824E-01, 9.001E-01], time 160.220ms
+[INFO   ] DREAMPlaceFPGA - iter:  385, HPWL 4.643874E+06, Overflow [6.931E-01, 5.002E-01, 9.821E-01, 8.986E-01], time 176.796ms
+[INFO   ] DREAMPlaceFPGA - iter:  386, HPWL 4.647064E+06, Overflow [6.916E-01, 4.981E-01, 9.821E-01, 8.957E-01], time 166.626ms
+[INFO   ] DREAMPlaceFPGA - iter:  387, HPWL 4.652455E+06, Overflow [6.905E-01, 4.963E-01, 9.793E-01, 8.929E-01], time 167.424ms
+[INFO   ] DREAMPlaceFPGA - iter:  388, HPWL 4.658325E+06, Overflow [6.891E-01, 4.935E-01, 9.775E-01, 8.955E-01], time 167.872ms
+[INFO   ] DREAMPlaceFPGA - iter:  389, HPWL 4.669608E+06, Overflow [6.869E-01, 4.898E-01, 9.780E-01, 8.984E-01], time 168.169ms
+[INFO   ] DREAMPlaceFPGA - iter:  390, HPWL 4.682912E+06, Overflow [6.853E-01, 4.879E-01, 9.776E-01, 8.968E-01], time 163.539ms
+[INFO   ] DREAMPlaceFPGA - iter:  391, HPWL 4.700190E+06, Overflow [6.829E-01, 4.862E-01, 9.788E-01, 8.895E-01], time 161.397ms
+[INFO   ] DREAMPlaceFPGA - iter:  392, HPWL 4.718140E+06, Overflow [6.807E-01, 4.835E-01, 9.779E-01, 8.889E-01], time 159.148ms
+[INFO   ] DREAMPlaceFPGA - iter:  393, HPWL 4.737502E+06, Overflow [6.781E-01, 4.804E-01, 9.806E-01, 8.886E-01], time 167.396ms
+[INFO   ] DREAMPlaceFPGA - iter:  394, HPWL 4.756043E+06, Overflow [6.761E-01, 4.768E-01, 9.792E-01, 8.890E-01], time 165.351ms
+[INFO   ] DREAMPlaceFPGA - iter:  395, HPWL 4.777435E+06, Overflow [6.732E-01, 4.740E-01, 9.799E-01, 8.912E-01], time 168.720ms
+[INFO   ] DREAMPlaceFPGA - iter:  396, HPWL 4.796566E+06, Overflow [6.713E-01, 4.713E-01, 9.771E-01, 8.924E-01], time 159.782ms
+[INFO   ] DREAMPlaceFPGA - iter:  397, HPWL 4.816095E+06, Overflow [6.689E-01, 4.690E-01, 9.743E-01, 8.965E-01], time 162.045ms
+[INFO   ] DREAMPlaceFPGA - iter:  398, HPWL 4.834190E+06, Overflow [6.670E-01, 4.660E-01, 9.701E-01, 8.973E-01], time 160.261ms
+[INFO   ] DREAMPlaceFPGA - iter:  399, HPWL 4.851545E+06, Overflow [6.656E-01, 4.651E-01, 9.697E-01, 8.932E-01], time 156.900ms
+[INFO   ] DREAMPlaceFPGA - iter:  400, HPWL 4.867231E+06, Overflow [6.640E-01, 4.632E-01, 9.689E-01, 8.951E-01], time 168.702ms
+[INFO   ] DREAMPlaceFPGA - iter:  401, HPWL 4.883762E+06, Overflow [6.628E-01, 4.607E-01, 9.737E-01, 8.949E-01], time 156.413ms
+[INFO   ] DREAMPlaceFPGA - iter:  402, HPWL 4.898044E+06, Overflow [6.610E-01, 4.587E-01, 9.683E-01, 8.952E-01], time 157.074ms
+[INFO   ] DREAMPlaceFPGA - iter:  403, HPWL 4.914050E+06, Overflow [6.603E-01, 4.582E-01, 9.708E-01, 8.892E-01], time 164.365ms
+[INFO   ] DREAMPlaceFPGA - iter:  404, HPWL 4.929718E+06, Overflow [6.605E-01, 4.589E-01, 9.724E-01, 8.797E-01], time 162.248ms
+[INFO   ] DREAMPlaceFPGA - iter:  405, HPWL 4.947456E+06, Overflow [6.594E-01, 4.578E-01, 9.694E-01, 8.756E-01], time 166.371ms
+[INFO   ] DREAMPlaceFPGA - iter:  406, HPWL 4.963383E+06, Overflow [6.575E-01, 4.533E-01, 9.709E-01, 8.776E-01], time 162.800ms
+[INFO   ] DREAMPlaceFPGA - iter:  407, HPWL 4.979904E+06, Overflow [6.552E-01, 4.503E-01, 9.664E-01, 8.661E-01], time 164.023ms
+[INFO   ] DREAMPlaceFPGA - iter:  408, HPWL 5.000909E+06, Overflow [6.528E-01, 4.471E-01, 9.628E-01, 8.808E-01], time 165.991ms
+[INFO   ] DREAMPlaceFPGA - iter:  409, HPWL 5.024648E+06, Overflow [6.501E-01, 4.440E-01, 9.652E-01, 8.819E-01], time 168.990ms
+[INFO   ] DREAMPlaceFPGA - iter:  410, HPWL 5.044818E+06, Overflow [6.480E-01, 4.406E-01, 9.625E-01, 8.934E-01], time 164.428ms
+[INFO   ] DREAMPlaceFPGA - iter:  411, HPWL 5.063515E+06, Overflow [6.460E-01, 4.374E-01, 9.628E-01, 8.858E-01], time 163.872ms
+[INFO   ] DREAMPlaceFPGA - iter:  412, HPWL 5.079553E+06, Overflow [6.436E-01, 4.339E-01, 9.662E-01, 8.935E-01], time 166.336ms
+[INFO   ] DREAMPlaceFPGA - iter:  413, HPWL 5.095502E+06, Overflow [6.420E-01, 4.318E-01, 9.681E-01, 8.764E-01], time 165.457ms
+[INFO   ] DREAMPlaceFPGA - iter:  414, HPWL 5.109988E+06, Overflow [6.411E-01, 4.307E-01, 9.689E-01, 8.688E-01], time 169.043ms
+[INFO   ] DREAMPlaceFPGA - iter:  415, HPWL 5.125293E+06, Overflow [6.394E-01, 4.285E-01, 9.658E-01, 8.785E-01], time 159.666ms
+[INFO   ] DREAMPlaceFPGA - iter:  416, HPWL 5.137826E+06, Overflow [6.385E-01, 4.276E-01, 9.588E-01, 8.732E-01], time 171.052ms
+[INFO   ] DREAMPlaceFPGA - iter:  417, HPWL 5.148783E+06, Overflow [6.366E-01, 4.265E-01, 9.561E-01, 8.904E-01], time 166.773ms
+[INFO   ] DREAMPlaceFPGA - iter:  418, HPWL 5.160203E+06, Overflow [6.348E-01, 4.248E-01, 9.579E-01, 8.774E-01], time 174.387ms
+[INFO   ] DREAMPlaceFPGA - iter:  419, HPWL 5.172536E+06, Overflow [6.339E-01, 4.249E-01, 9.599E-01, 8.860E-01], time 162.501ms
+[INFO   ] DREAMPlaceFPGA - iter:  420, HPWL 5.182302E+06, Overflow [6.320E-01, 4.233E-01, 9.577E-01, 8.879E-01], time 160.991ms
+[INFO   ] DREAMPlaceFPGA - iter:  421, HPWL 5.192213E+06, Overflow [6.306E-01, 4.206E-01, 9.585E-01, 8.828E-01], time 170.366ms
+[INFO   ] DREAMPlaceFPGA - iter:  422, HPWL 5.199406E+06, Overflow [6.284E-01, 4.183E-01, 9.612E-01, 8.766E-01], time 163.260ms
+[INFO   ] DREAMPlaceFPGA - iter:  423, HPWL 5.209614E+06, Overflow [6.260E-01, 4.153E-01, 9.614E-01, 8.767E-01], time 164.129ms
+[INFO   ] DREAMPlaceFPGA - iter:  424, HPWL 5.219673E+06, Overflow [6.235E-01, 4.123E-01, 9.621E-01, 8.759E-01], time 160.070ms
+[INFO   ] DREAMPlaceFPGA - iter:  425, HPWL 5.229298E+06, Overflow [6.210E-01, 4.089E-01, 9.644E-01, 8.791E-01], time 163.082ms
+[INFO   ] DREAMPlaceFPGA - iter:  426, HPWL 5.238637E+06, Overflow [6.181E-01, 4.048E-01, 9.637E-01, 8.825E-01], time 161.473ms
+[INFO   ] DREAMPlaceFPGA - iter:  427, HPWL 5.248091E+06, Overflow [6.162E-01, 4.013E-01, 9.628E-01, 8.755E-01], time 164.430ms
+[INFO   ] DREAMPlaceFPGA - iter:  428, HPWL 5.256964E+06, Overflow [6.144E-01, 3.986E-01, 9.559E-01, 8.868E-01], time 181.577ms
+[INFO   ] DREAMPlaceFPGA - iter:  429, HPWL 5.267142E+06, Overflow [6.122E-01, 3.969E-01, 9.554E-01, 8.892E-01], time 165.405ms
+[INFO   ] DREAMPlaceFPGA - iter:  430, HPWL 5.275815E+06, Overflow [6.108E-01, 3.939E-01, 9.558E-01, 8.887E-01], time 163.822ms
+[INFO   ] DREAMPlaceFPGA - iter:  431, HPWL 5.285046E+06, Overflow [6.091E-01, 3.917E-01, 9.576E-01, 8.753E-01], time 170.110ms
+[INFO   ] DREAMPlaceFPGA - iter:  432, HPWL 5.294368E+06, Overflow [6.072E-01, 3.902E-01, 9.608E-01, 8.719E-01], time 167.717ms
+[INFO   ] DREAMPlaceFPGA - iter:  433, HPWL 5.303438E+06, Overflow [6.053E-01, 3.877E-01, 9.617E-01, 8.760E-01], time 172.537ms
+[INFO   ] DREAMPlaceFPGA - iter:  434, HPWL 5.311494E+06, Overflow [6.035E-01, 3.847E-01, 9.613E-01, 8.727E-01], time 159.568ms
+[INFO   ] DREAMPlaceFPGA - iter:  435, HPWL 5.319946E+06, Overflow [6.013E-01, 3.822E-01, 9.598E-01, 8.722E-01], time 160.689ms
+[INFO   ] DREAMPlaceFPGA - iter:  436, HPWL 5.327220E+06, Overflow [5.992E-01, 3.799E-01, 9.662E-01, 8.670E-01], time 171.219ms
+[INFO   ] DREAMPlaceFPGA - iter:  437, HPWL 5.334609E+06, Overflow [5.984E-01, 3.784E-01, 9.626E-01, 8.640E-01], time 170.872ms
+[INFO   ] DREAMPlaceFPGA - iter:  438, HPWL 5.340770E+06, Overflow [5.975E-01, 3.778E-01, 9.647E-01, 8.651E-01], time 162.663ms
+[INFO   ] DREAMPlaceFPGA - iter:  439, HPWL 5.345826E+06, Overflow [5.972E-01, 3.778E-01, 9.610E-01, 8.627E-01], time 182.046ms
+[INFO   ] DREAMPlaceFPGA - iter:  440, HPWL 5.350142E+06, Overflow [5.956E-01, 3.771E-01, 9.594E-01, 8.598E-01], time 167.384ms
+[INFO   ] DREAMPlaceFPGA - iter:  441, HPWL 5.355988E+06, Overflow [5.950E-01, 3.762E-01, 9.556E-01, 8.607E-01], time 171.876ms
+[INFO   ] DREAMPlaceFPGA - iter:  442, HPWL 5.363193E+06, Overflow [5.941E-01, 3.755E-01, 9.512E-01, 8.587E-01], time 158.111ms
+[INFO   ] DREAMPlaceFPGA - iter:  443, HPWL 5.373148E+06, Overflow [5.934E-01, 3.757E-01, 9.477E-01, 8.586E-01], time 161.216ms
+[INFO   ] DREAMPlaceFPGA - iter:  444, HPWL 5.383011E+06, Overflow [5.927E-01, 3.745E-01, 9.438E-01, 8.565E-01], time 164.272ms
+[INFO   ] DREAMPlaceFPGA - iter:  445, HPWL 5.392770E+06, Overflow [5.913E-01, 3.719E-01, 9.420E-01, 8.522E-01], time 159.653ms
+[INFO   ] DREAMPlaceFPGA - iter:  446, HPWL 5.403757E+06, Overflow [5.898E-01, 3.700E-01, 9.421E-01, 8.594E-01], time 165.686ms
+[INFO   ] DREAMPlaceFPGA - iter:  447, HPWL 5.415966E+06, Overflow [5.877E-01, 3.675E-01, 9.411E-01, 8.469E-01], time 164.230ms
+[INFO   ] DREAMPlaceFPGA - iter:  448, HPWL 5.428970E+06, Overflow [5.856E-01, 3.650E-01, 9.454E-01, 8.532E-01], time 160.334ms
+[INFO   ] DREAMPlaceFPGA - iter:  449, HPWL 5.440298E+06, Overflow [5.839E-01, 3.623E-01, 9.423E-01, 8.527E-01], time 158.762ms
+[INFO   ] DREAMPlaceFPGA - iter:  450, HPWL 5.451315E+06, Overflow [5.816E-01, 3.594E-01, 9.425E-01, 8.554E-01], time 167.306ms
+[INFO   ] DREAMPlaceFPGA - iter:  451, HPWL 5.460640E+06, Overflow [5.799E-01, 3.570E-01, 9.408E-01, 8.554E-01], time 165.899ms
+[INFO   ] DREAMPlaceFPGA - iter:  452, HPWL 5.468496E+06, Overflow [5.788E-01, 3.551E-01, 9.376E-01, 8.613E-01], time 163.613ms
+[INFO   ] DREAMPlaceFPGA - iter:  453, HPWL 5.476622E+06, Overflow [5.776E-01, 3.532E-01, 9.314E-01, 8.643E-01], time 171.719ms
+[INFO   ] DREAMPlaceFPGA - iter:  454, HPWL 5.482998E+06, Overflow [5.771E-01, 3.509E-01, 9.309E-01, 8.697E-01], time 162.711ms
+[INFO   ] DREAMPlaceFPGA - iter:  455, HPWL 5.487473E+06, Overflow [5.766E-01, 3.507E-01, 9.335E-01, 8.636E-01], time 168.232ms
+[INFO   ] DREAMPlaceFPGA - iter:  456, HPWL 5.492356E+06, Overflow [5.761E-01, 3.496E-01, 9.343E-01, 8.635E-01], time 166.304ms
+[INFO   ] DREAMPlaceFPGA - iter:  457, HPWL 5.496474E+06, Overflow [5.749E-01, 3.490E-01, 9.346E-01, 8.565E-01], time 172.167ms
+[INFO   ] DREAMPlaceFPGA - iter:  458, HPWL 5.499855E+06, Overflow [5.743E-01, 3.486E-01, 9.338E-01, 8.588E-01], time 164.937ms
+[INFO   ] DREAMPlaceFPGA - iter:  459, HPWL 5.504868E+06, Overflow [5.731E-01, 3.475E-01, 9.313E-01, 8.549E-01], time 167.370ms
+[INFO   ] DREAMPlaceFPGA - iter:  460, HPWL 5.510296E+06, Overflow [5.718E-01, 3.456E-01, 9.304E-01, 8.502E-01], time 173.263ms
+[INFO   ] DREAMPlaceFPGA - iter:  461, HPWL 5.514171E+06, Overflow [5.713E-01, 3.448E-01, 9.290E-01, 8.465E-01], time 159.130ms
+[INFO   ] DREAMPlaceFPGA - iter:  462, HPWL 5.518180E+06, Overflow [5.700E-01, 3.430E-01, 9.310E-01, 8.447E-01], time 162.827ms
+[INFO   ] DREAMPlaceFPGA - iter:  463, HPWL 5.522884E+06, Overflow [5.683E-01, 3.402E-01, 9.266E-01, 8.345E-01], time 164.769ms
+[INFO   ] DREAMPlaceFPGA - iter:  464, HPWL 5.526848E+06, Overflow [5.656E-01, 3.371E-01, 9.256E-01, 8.366E-01], time 161.214ms
+[INFO   ] DREAMPlaceFPGA - iter:  465, HPWL 5.531884E+06, Overflow [5.635E-01, 3.335E-01, 9.161E-01, 8.354E-01], time 165.058ms
+[INFO   ] DREAMPlaceFPGA - iter:  466, HPWL 5.538088E+06, Overflow [5.608E-01, 3.308E-01, 9.079E-01, 8.345E-01], time 162.799ms
+[INFO   ] DREAMPlaceFPGA - iter:  467, HPWL 5.544176E+06, Overflow [5.587E-01, 3.274E-01, 9.000E-01, 8.401E-01], time 163.103ms
+[INFO   ] DREAMPlaceFPGA - iter:  468, HPWL 5.548429E+06, Overflow [5.563E-01, 3.244E-01, 8.920E-01, 8.282E-01], time 160.033ms
+[INFO   ] DREAMPlaceFPGA - iter:  469, HPWL 5.552660E+06, Overflow [5.538E-01, 3.211E-01, 8.854E-01, 8.215E-01], time 158.154ms
+[INFO   ] DREAMPlaceFPGA - iter:  470, HPWL 5.556696E+06, Overflow [5.510E-01, 3.171E-01, 8.808E-01, 8.198E-01], time 163.655ms
+[INFO   ] DREAMPlaceFPGA - iter:  471, HPWL 5.561322E+06, Overflow [5.495E-01, 3.148E-01, 8.861E-01, 8.230E-01], time 170.250ms
+[INFO   ] DREAMPlaceFPGA - iter:  472, HPWL 5.566738E+06, Overflow [5.482E-01, 3.137E-01, 8.822E-01, 8.163E-01], time 160.524ms
+[INFO   ] DREAMPlaceFPGA - iter:  473, HPWL 5.571918E+06, Overflow [5.478E-01, 3.130E-01, 8.883E-01, 8.110E-01], time 165.540ms
+[INFO   ] DREAMPlaceFPGA - iter:  474, HPWL 5.575468E+06, Overflow [5.462E-01, 3.118E-01, 8.778E-01, 8.121E-01], time 160.352ms
+[INFO   ] DREAMPlaceFPGA - iter:  475, HPWL 5.581385E+06, Overflow [5.445E-01, 3.100E-01, 8.870E-01, 8.088E-01], time 158.744ms
+[INFO   ] DREAMPlaceFPGA - iter:  476, HPWL 5.589453E+06, Overflow [5.420E-01, 3.077E-01, 8.758E-01, 8.111E-01], time 159.974ms
+[INFO   ] DREAMPlaceFPGA - iter:  477, HPWL 5.599282E+06, Overflow [5.404E-01, 3.064E-01, 8.793E-01, 8.070E-01], time 161.817ms
+[INFO   ] DREAMPlaceFPGA - iter:  478, HPWL 5.608613E+06, Overflow [5.382E-01, 3.041E-01, 8.661E-01, 8.162E-01], time 164.463ms
+[INFO   ] DREAMPlaceFPGA - iter:  479, HPWL 5.617030E+06, Overflow [5.360E-01, 3.012E-01, 8.668E-01, 8.019E-01], time 158.948ms
+[INFO   ] DREAMPlaceFPGA - iter:  480, HPWL 5.624322E+06, Overflow [5.328E-01, 2.984E-01, 8.619E-01, 8.144E-01], time 162.479ms
+[INFO   ] DREAMPlaceFPGA - iter:  481, HPWL 5.631092E+06, Overflow [5.304E-01, 2.960E-01, 8.637E-01, 7.987E-01], time 161.376ms
+[INFO   ] DREAMPlaceFPGA - iter:  482, HPWL 5.638715E+06, Overflow [5.275E-01, 2.928E-01, 8.600E-01, 8.119E-01], time 164.375ms
+[INFO   ] DREAMPlaceFPGA - iter:  483, HPWL 5.645118E+06, Overflow [5.259E-01, 2.914E-01, 8.631E-01, 7.999E-01], time 159.852ms
+[INFO   ] DREAMPlaceFPGA - iter:  484, HPWL 5.651686E+06, Overflow [5.243E-01, 2.902E-01, 8.620E-01, 7.986E-01], time 160.280ms
+[INFO   ] DREAMPlaceFPGA - iter:  485, HPWL 5.657121E+06, Overflow [5.234E-01, 2.894E-01, 8.553E-01, 7.943E-01], time 170.802ms
+[INFO   ] DREAMPlaceFPGA - iter:  486, HPWL 5.662706E+06, Overflow [5.214E-01, 2.877E-01, 8.473E-01, 7.811E-01], time 160.655ms
+[INFO   ] DREAMPlaceFPGA - iter:  487, HPWL 5.668580E+06, Overflow [5.196E-01, 2.857E-01, 8.471E-01, 7.807E-01], time 160.401ms
+[INFO   ] DREAMPlaceFPGA - iter:  488, HPWL 5.676455E+06, Overflow [5.174E-01, 2.833E-01, 8.393E-01, 7.666E-01], time 163.553ms
+[INFO   ] DREAMPlaceFPGA - iter:  489, HPWL 5.684188E+06, Overflow [5.154E-01, 2.811E-01, 8.435E-01, 7.685E-01], time 158.049ms
+[INFO   ] DREAMPlaceFPGA - iter:  490, HPWL 5.691425E+06, Overflow [5.129E-01, 2.791E-01, 8.247E-01, 7.637E-01], time 161.674ms
+[INFO   ] DREAMPlaceFPGA - iter:  491, HPWL 5.697394E+06, Overflow [5.111E-01, 2.763E-01, 8.289E-01, 7.676E-01], time 159.956ms
+[INFO   ] DREAMPlaceFPGA - iter:  492, HPWL 5.703756E+06, Overflow [5.085E-01, 2.739E-01, 8.240E-01, 7.574E-01], time 160.376ms
+[INFO   ] DREAMPlaceFPGA - iter:  493, HPWL 5.709574E+06, Overflow [5.070E-01, 2.714E-01, 8.293E-01, 7.620E-01], time 163.736ms
+[INFO   ] DREAMPlaceFPGA - iter:  494, HPWL 5.715097E+06, Overflow [5.044E-01, 2.687E-01, 8.318E-01, 7.545E-01], time 158.706ms
+[INFO   ] DREAMPlaceFPGA - iter:  495, HPWL 5.720066E+06, Overflow [5.021E-01, 2.642E-01, 8.203E-01, 7.508E-01], time 164.418ms
+[INFO   ] DREAMPlaceFPGA - iter:  496, HPWL 5.725428E+06, Overflow [4.994E-01, 2.622E-01, 8.207E-01, 7.368E-01], time 163.210ms
+[INFO   ] DREAMPlaceFPGA - iter:  497, HPWL 5.730220E+06, Overflow [4.970E-01, 2.594E-01, 8.095E-01, 7.400E-01], time 158.359ms
+[INFO   ] DREAMPlaceFPGA - iter:  498, HPWL 5.736872E+06, Overflow [4.945E-01, 2.573E-01, 8.149E-01, 7.406E-01], time 159.841ms
+[INFO   ] DREAMPlaceFPGA - iter:  499, HPWL 5.741582E+06, Overflow [4.930E-01, 2.551E-01, 7.925E-01, 7.328E-01], time 163.177ms
+[INFO   ] DREAMPlaceFPGA - iter:  500, HPWL 5.745960E+06, Overflow [4.909E-01, 2.539E-01, 7.968E-01, 7.352E-01], time 157.217ms
+[INFO   ] DREAMPlaceFPGA - iter:  501, HPWL 5.749910E+06, Overflow [4.886E-01, 2.514E-01, 7.830E-01, 7.180E-01], time 164.625ms
+[INFO   ] DREAMPlaceFPGA - iter:  502, HPWL 5.754780E+06, Overflow [4.864E-01, 2.492E-01, 7.779E-01, 7.213E-01], time 166.337ms
+[INFO   ] DREAMPlaceFPGA - iter:  503, HPWL 5.760200E+06, Overflow [4.845E-01, 2.468E-01, 7.724E-01, 7.052E-01], time 158.114ms
+[INFO   ] DREAMPlaceFPGA - iter:  504, HPWL 5.766586E+06, Overflow [4.824E-01, 2.454E-01, 7.670E-01, 7.135E-01], time 161.602ms
+[INFO   ] DREAMPlaceFPGA - iter:  505, HPWL 5.772748E+06, Overflow [4.804E-01, 2.435E-01, 7.635E-01, 6.969E-01], time 165.297ms
+[INFO   ] DREAMPlaceFPGA - iter:  506, HPWL 5.778004E+06, Overflow [4.780E-01, 2.419E-01, 7.540E-01, 7.053E-01], time 161.504ms
+[INFO   ] DREAMPlaceFPGA - iter:  507, HPWL 5.783946E+06, Overflow [4.756E-01, 2.386E-01, 7.425E-01, 6.836E-01], time 159.781ms
+[INFO   ] DREAMPlaceFPGA - iter:  508, HPWL 5.790224E+06, Overflow [4.723E-01, 2.357E-01, 7.350E-01, 6.908E-01], time 161.662ms
+[INFO   ] DREAMPlaceFPGA - iter:  509, HPWL 5.796399E+06, Overflow [4.694E-01, 2.328E-01, 7.276E-01, 6.731E-01], time 161.585ms
+[INFO   ] DREAMPlaceFPGA - iter:  510, HPWL 5.802463E+06, Overflow [4.661E-01, 2.298E-01, 7.234E-01, 6.803E-01], time 162.395ms
+[INFO   ] DREAMPlaceFPGA - iter:  511, HPWL 5.808052E+06, Overflow [4.637E-01, 2.270E-01, 7.123E-01, 6.591E-01], time 161.832ms
+[INFO   ] DREAMPlaceFPGA - iter:  512, HPWL 5.813038E+06, Overflow [4.609E-01, 2.252E-01, 7.008E-01, 6.591E-01], time 163.082ms
+[INFO   ] DREAMPlaceFPGA - iter:  513, HPWL 5.817081E+06, Overflow [4.581E-01, 2.234E-01, 7.039E-01, 6.499E-01], time 160.452ms
+[INFO   ] DREAMPlaceFPGA - iter:  514, HPWL 5.821617E+06, Overflow [4.551E-01, 2.214E-01, 7.004E-01, 6.514E-01], time 162.256ms
+[INFO   ] DREAMPlaceFPGA - iter:  515, HPWL 5.826179E+06, Overflow [4.527E-01, 2.190E-01, 7.027E-01, 6.389E-01], time 157.423ms
+[INFO   ] DREAMPlaceFPGA - iter:  516, HPWL 5.831571E+06, Overflow [4.499E-01, 2.169E-01, 6.946E-01, 6.438E-01], time 163.702ms
+[INFO   ] DREAMPlaceFPGA - iter:  517, HPWL 5.835805E+06, Overflow [4.476E-01, 2.141E-01, 6.986E-01, 6.186E-01], time 157.569ms
+[INFO   ] DREAMPlaceFPGA - iter:  518, HPWL 5.840656E+06, Overflow [4.454E-01, 2.121E-01, 6.792E-01, 6.256E-01], time 164.593ms
+[INFO   ] DREAMPlaceFPGA - iter:  519, HPWL 5.845164E+06, Overflow [4.435E-01, 2.099E-01, 6.759E-01, 5.943E-01], time 155.832ms
+[INFO   ] DREAMPlaceFPGA - iter:  520, HPWL 5.850164E+06, Overflow [4.405E-01, 2.071E-01, 6.635E-01, 6.019E-01], time 165.110ms
+[INFO   ] DREAMPlaceFPGA - iter:  521, HPWL 5.854328E+06, Overflow [4.374E-01, 2.039E-01, 6.689E-01, 5.731E-01], time 162.129ms
+[INFO   ] DREAMPlaceFPGA - iter:  522, HPWL 5.859676E+06, Overflow [4.331E-01, 2.010E-01, 6.475E-01, 5.788E-01], time 160.622ms
+[INFO   ] DREAMPlaceFPGA - iter:  523, HPWL 5.865006E+06, Overflow [4.299E-01, 1.975E-01, 6.504E-01, 5.585E-01], time 160.147ms
+[INFO   ] DREAMPlaceFPGA - iter:  524, HPWL 5.870524E+06, Overflow [4.264E-01, 1.954E-01, 6.411E-01, 5.621E-01], time 159.469ms
+[INFO   ] DREAMPlaceFPGA - iter:  525, HPWL 5.875700E+06, Overflow [4.235E-01, 1.922E-01, 6.357E-01, 5.420E-01], time 172.543ms
+[INFO   ] DREAMPlaceFPGA - iter:  526, HPWL 5.879813E+06, Overflow [4.200E-01, 1.901E-01, 6.281E-01, 5.457E-01], time 158.727ms
+[INFO   ] DREAMPlaceFPGA - iter:  527, HPWL 5.883850E+06, Overflow [4.178E-01, 1.873E-01, 6.208E-01, 5.268E-01], time 159.072ms
+[INFO   ] DREAMPlaceFPGA - iter:  528, HPWL 5.888866E+06, Overflow [4.148E-01, 1.855E-01, 6.055E-01, 5.254E-01], time 158.709ms
+[INFO   ] DREAMPlaceFPGA - iter:  529, HPWL 5.894038E+06, Overflow [4.124E-01, 1.834E-01, 6.002E-01, 5.075E-01], time 158.700ms
+[INFO   ] DREAMPlaceFPGA - iter:  530, HPWL 5.899007E+06, Overflow [4.098E-01, 1.824E-01, 5.872E-01, 5.005E-01], time 160.902ms
+[INFO   ] DREAMPlaceFPGA - iter:  531, HPWL 5.904276E+06, Overflow [4.071E-01, 1.799E-01, 5.797E-01, 4.811E-01], time 158.010ms
+[INFO   ] DREAMPlaceFPGA - iter:  532, HPWL 5.910111E+06, Overflow [4.043E-01, 1.780E-01, 5.707E-01, 4.738E-01], time 161.707ms
+[INFO   ] DREAMPlaceFPGA - iter:  533, HPWL 5.915426E+06, Overflow [4.014E-01, 1.745E-01, 5.737E-01, 4.589E-01], time 157.362ms
+[INFO   ] DREAMPlaceFPGA - iter:  534, HPWL 5.921166E+06, Overflow [3.977E-01, 1.718E-01, 5.578E-01, 4.473E-01], time 160.897ms
+[INFO   ] DREAMPlaceFPGA - iter:  535, HPWL 5.926546E+06, Overflow [3.945E-01, 1.681E-01, 5.587E-01, 4.334E-01], time 167.730ms
+[INFO   ] DREAMPlaceFPGA - iter:  536, HPWL 5.931560E+06, Overflow [3.907E-01, 1.654E-01, 5.204E-01, 4.141E-01], time 166.392ms
+[INFO   ] DREAMPlaceFPGA - iter:  537, HPWL 5.936621E+06, Overflow [3.885E-01, 1.630E-01, 5.221E-01, 4.087E-01], time 155.609ms
+[INFO   ] DREAMPlaceFPGA - iter:  538, HPWL 5.940524E+06, Overflow [3.853E-01, 1.616E-01, 4.947E-01, 3.910E-01], time 161.883ms
+[INFO   ] DREAMPlaceFPGA - iter:  539, HPWL 5.944529E+06, Overflow [3.829E-01, 1.594E-01, 4.913E-01, 3.876E-01], time 162.016ms
+[INFO   ] DREAMPlaceFPGA - iter:  540, HPWL 5.947298E+06, Overflow [3.800E-01, 1.582E-01, 4.705E-01, 3.705E-01], time 160.612ms
+[INFO   ] DREAMPlaceFPGA - iter:  541, HPWL 5.950036E+06, Overflow [3.777E-01, 1.560E-01, 4.636E-01, 3.614E-01], time 163.768ms
+[INFO   ] DREAMPlaceFPGA - iter:  542, HPWL 5.953709E+06, Overflow [3.750E-01, 1.547E-01, 4.478E-01, 3.465E-01], time 158.123ms
+[INFO   ] DREAMPlaceFPGA - iter:  543, HPWL 5.957174E+06, Overflow [3.722E-01, 1.524E-01, 4.491E-01, 3.331E-01], time 163.886ms
+[INFO   ] DREAMPlaceFPGA - iter:  544, HPWL 5.960948E+06, Overflow [3.688E-01, 1.502E-01, 4.286E-01, 3.191E-01], time 159.606ms
+[INFO   ] DREAMPlaceFPGA - iter:  545, HPWL 5.964653E+06, Overflow [3.651E-01, 1.470E-01, 4.265E-01, 3.098E-01], time 157.323ms
+[INFO   ] DREAMPlaceFPGA - iter:  546, HPWL 5.968848E+06, Overflow [3.611E-01, 1.442E-01, 4.099E-01, 2.975E-01], time 157.971ms
+[INFO   ] DREAMPlaceFPGA - iter:  547, HPWL 5.972954E+06, Overflow [3.576E-01, 1.411E-01, 4.016E-01, 2.872E-01], time 159.717ms
+[INFO   ] DREAMPlaceFPGA - iter:  548, HPWL 5.976952E+06, Overflow [3.542E-01, 1.383E-01, 3.851E-01, 2.753E-01], time 165.948ms
+[INFO   ] DREAMPlaceFPGA - iter:  549, HPWL 5.980252E+06, Overflow [3.509E-01, 1.359E-01, 3.716E-01, 2.654E-01], time 158.861ms
+[INFO   ] DREAMPlaceFPGA - iter:  550, HPWL 5.983020E+06, Overflow [3.474E-01, 1.335E-01, 3.568E-01, 2.532E-01], time 156.977ms
+[INFO   ] DREAMPlaceFPGA - iter:  551, HPWL 5.985444E+06, Overflow [3.446E-01, 1.311E-01, 3.525E-01, 2.410E-01], time 159.477ms
+[INFO   ] DREAMPlaceFPGA - iter:  552, HPWL 5.988279E+06, Overflow [3.413E-01, 1.291E-01, 3.378E-01, 2.285E-01], time 163.173ms
+[INFO   ] DREAMPlaceFPGA - iter:  553, HPWL 5.991518E+06, Overflow [3.386E-01, 1.268E-01, 3.285E-01, 2.182E-01], time 157.881ms
+[INFO   ] DREAMPlaceFPGA - iter:  554, HPWL 5.994411E+06, Overflow [3.348E-01, 1.243E-01, 3.205E-01, 2.099E-01], time 158.557ms
+[INFO   ] DREAMPlaceFPGA - iter:  555, HPWL 5.997393E+06, Overflow [3.315E-01, 1.218E-01, 3.131E-01, 1.995E-01], time 158.162ms
+[INFO   ] DREAMPlaceFPGA - iter:  556, HPWL 6.000840E+06, Overflow [3.276E-01, 1.193E-01, 3.003E-01, 1.876E-01], time 161.052ms
+[INFO   ] DREAMPlaceFPGA - iter:  557, HPWL 6.004267E+06, Overflow [3.242E-01, 1.167E-01, 2.977E-01, 1.807E-01], time 155.739ms
+[INFO   ] DREAMPlaceFPGA - iter:  558, HPWL 6.007932E+06, Overflow [3.203E-01, 1.141E-01, 2.880E-01, 1.711E-01], time 157.103ms
+[INFO   ] DREAMPlaceFPGA - iter:  559, HPWL 6.010877E+06, Overflow [3.170E-01, 1.120E-01, 2.829E-01, 1.642E-01], time 165.232ms
+[INFO   ] DREAMPlaceFPGA - iter:  560, HPWL 6.013680E+06, Overflow [3.134E-01, 1.098E-01, 2.740E-01, 1.560E-01], time 168.493ms
+[INFO   ] DREAMPlaceFPGA - iter:  561, HPWL 6.016096E+06, Overflow [3.100E-01, 1.075E-01, 2.654E-01, 1.522E-01], time 158.837ms
+[INFO   ] DREAMPlaceFPGA - iter:  562, HPWL 6.019012E+06, Overflow [3.069E-01, 1.054E-01, 2.560E-01, 1.457E-01], time 157.084ms
+[INFO   ] DREAMPlaceFPGA - iter:  563, HPWL 6.020988E+06, Overflow [3.037E-01, 1.028E-01, 2.592E-01, 1.412E-01], time 160.575ms
+[INFO   ] DREAMPlaceFPGA - iter:  564, HPWL 6.022957E+06, Overflow [3.008E-01, 1.005E-01, 2.503E-01, 1.363E-01], time 169.918ms
+[INFO   ] DREAMPlaceFPGA - iter:  565, HPWL 6.024141E+06, Overflow [2.977E-01, 9.795E-02, 2.411E-01, 1.326E-01], time 160.376ms
+[INFO   ] DREAMPlaceFPGA - iter:  566, HPWL 6.025860E+06, Overflow [2.947E-01, 9.575E-02, 2.393E-01, 1.274E-01], time 159.905ms
+[INFO   ] DREAMPlaceFPGA - iter:  567, HPWL 6.027069E+06, Overflow [2.917E-01, 9.391E-02, 2.341E-01, 1.249E-01], time 161.412ms
+[INFO   ] DREAMPlaceFPGA - iter:  568, HPWL 6.028336E+06, Overflow [2.891E-01, 9.208E-02, 2.348E-01, 1.210E-01], time 162.136ms
+[INFO   ] DREAMPlaceFPGA - iter:  569, HPWL 6.029175E+06, Overflow [2.863E-01, 9.022E-02, 2.288E-01, 1.167E-01], time 161.271ms
+[INFO   ] DREAMPlaceFPGA - iter:  570, HPWL 6.030162E+06, Overflow [2.837E-01, 8.824E-02, 2.257E-01, 1.125E-01], time 164.011ms
+[INFO   ] DREAMPlaceFPGA - iter:  571, HPWL 6.030754E+06, Overflow [2.807E-01, 8.616E-02, 2.238E-01, 1.081E-01], time 163.880ms
+[INFO   ] DREAMPlaceFPGA - iter:  572, HPWL 6.031773E+06, Overflow [2.777E-01, 8.424E-02, 2.188E-01, 1.052E-01], time 167.254ms
+[INFO   ] DREAMPlaceFPGA - iter:  573, HPWL 6.032694E+06, Overflow [2.746E-01, 8.208E-02, 2.122E-01, 1.022E-01], time 161.697ms
+[INFO   ] DREAMPlaceFPGA - iter:  574, HPWL 6.033870E+06, Overflow [2.716E-01, 8.025E-02, 2.083E-01, 9.969E-02], time 160.455ms
+[INFO   ] DREAMPlaceFPGA - iter:  575, HPWL 6.034568E+06, Overflow [2.688E-01, 7.848E-02, 2.056E-01, 9.634E-02], time 164.023ms
+[INFO   ] DREAMPlaceFPGA - iter:  576, HPWL 6.035024E+06, Overflow [2.659E-01, 7.685E-02, 2.008E-01, 9.274E-02], time 161.152ms
+[INFO   ] DREAMPlaceFPGA - iter:  577, HPWL 6.035132E+06, Overflow [2.635E-01, 7.533E-02, 1.986E-01, 9.079E-02], time 163.295ms
+[INFO   ] DREAMPlaceFPGA - iter:  578, HPWL 6.035178E+06, Overflow [2.607E-01, 7.379E-02, 1.941E-01, 8.968E-02], time 166.468ms
+[INFO   ] DREAMPlaceFPGA - iter:  579, HPWL 6.035422E+06, Overflow [2.581E-01, 7.224E-02, 1.887E-01, 8.711E-02], time 164.126ms
+[INFO   ] DREAMPlaceFPGA - iter:  580, HPWL 6.035508E+06, Overflow [2.549E-01, 7.019E-02, 1.879E-01, 8.420E-02], time 164.352ms
+[INFO   ] DREAMPlaceFPGA - iter:  581, HPWL 6.036041E+06, Overflow [2.522E-01, 6.864E-02, 1.833E-01, 8.235E-02], time 163.165ms
+[INFO   ] DREAMPlaceFPGA - iter:  582, HPWL 6.036129E+06, Overflow [2.495E-01, 6.699E-02, 1.786E-01, 8.076E-02], time 169.502ms
+[INFO   ] DREAMPlaceFPGA - iter:  583, HPWL 6.036672E+06, Overflow [2.470E-01, 6.555E-02, 1.750E-01, 7.895E-02], time 166.943ms
+[INFO   ] DREAMPlaceFPGA - iter:  584, HPWL 6.036282E+06, Overflow [2.442E-01, 6.368E-02, 1.716E-01, 7.737E-02], time 176.594ms
+[INFO   ] DREAMPlaceFPGA - iter:  585, HPWL 6.035764E+06, Overflow [2.412E-01, 6.207E-02, 1.711E-01, 7.524E-02], time 164.930ms
+[INFO   ] DREAMPlaceFPGA - iter:  586, HPWL 6.035519E+06, Overflow [2.385E-01, 6.034E-02, 1.654E-01, 7.370E-02], time 170.587ms
+[INFO   ] DREAMPlaceFPGA - iter:  587, HPWL 6.035587E+06, Overflow [2.358E-01, 5.901E-02, 1.559E-01, 7.267E-02], time 161.895ms
+[INFO   ] DREAMPlaceFPGA - iter:  588, HPWL 6.035464E+06, Overflow [2.334E-01, 5.758E-02, 1.492E-01, 7.118E-02], time 166.415ms
+[INFO   ] DREAMPlaceFPGA - iter:  589, HPWL 6.034230E+06, Overflow [2.306E-01, 5.618E-02, 1.477E-01, 6.935E-02], time 168.278ms
+[INFO   ] DREAMPlaceFPGA - iter:  590, HPWL 6.033343E+06, Overflow [2.280E-01, 5.481E-02, 1.441E-01, 6.803E-02], time 167.302ms
+[INFO   ] DREAMPlaceFPGA - iter:  591, HPWL 6.032430E+06, Overflow [2.254E-01, 5.362E-02, 1.440E-01, 6.671E-02], time 162.673ms
+[INFO   ] DREAMPlaceFPGA - iter:  592, HPWL 6.032200E+06, Overflow [2.223E-01, 5.229E-02, 1.361E-01, 6.533E-02], time 175.549ms
+[INFO   ] DREAMPlaceFPGA - iter:  593, HPWL 6.031362E+06, Overflow [2.195E-01, 5.111E-02, 1.321E-01, 6.418E-02], time 163.081ms
+[INFO   ] DREAMPlaceFPGA - iter:  594, HPWL 6.030460E+06, Overflow [2.164E-01, 4.966E-02, 1.289E-01, 6.309E-02], time 167.691ms
+[INFO   ] DREAMPlaceFPGA - iter:  595, HPWL 6.029291E+06, Overflow [2.138E-01, 4.867E-02, 1.302E-01, 6.158E-02], time 161.877ms
+[INFO   ] DREAMPlaceFPGA - iter:  596, HPWL 6.028287E+06, Overflow [2.111E-01, 4.752E-02, 1.262E-01, 6.091E-02], time 172.270ms
+[INFO   ] DREAMPlaceFPGA - iter:  597, HPWL 6.026774E+06, Overflow [2.088E-01, 4.641E-02, 1.218E-01, 6.027E-02], time 169.218ms
+[INFO   ] DREAMPlaceFPGA - iter:  598, HPWL 6.025392E+06, Overflow [2.060E-01, 4.545E-02, 1.187E-01, 5.906E-02], time 163.685ms
+[INFO   ] DREAMPlaceFPGA - iter:  599, HPWL 6.023832E+06, Overflow [2.040E-01, 4.428E-02, 1.152E-01, 5.807E-02], time 163.467ms
+[INFO   ] DREAMPlaceFPGA - iter:  600, HPWL 6.022497E+06, Overflow [2.008E-01, 4.340E-02, 1.099E-01, 5.712E-02], time 174.045ms
+[INFO   ] DREAMPlaceFPGA - iter:  601, HPWL 6.021215E+06, Overflow [1.987E-01, 4.234E-02, 1.033E-01, 5.625E-02], time 162.256ms
+[INFO   ] DREAMPlaceFPGA - iter:  602, HPWL 6.019674E+06, Overflow [1.953E-01, 4.158E-02, 1.061E-01, 5.541E-02], time 166.546ms
+[INFO   ] DREAMPlaceFPGA - iter:  603, HPWL 6.018053E+06, Overflow [1.928E-01, 4.045E-02, 1.006E-01, 5.468E-02], time 165.000ms
+[INFO   ] DREAMPlaceFPGA - iter:  604, HPWL 6.016424E+06, Overflow [1.896E-01, 3.961E-02, 9.762E-02, 5.394E-02], time 173.414ms
+[INFO   ] DREAMPlaceFPGA - iter:  605, HPWL 6.014491E+06, Overflow [1.873E-01, 3.854E-02, 9.553E-02, 5.321E-02], time 160.172ms
+[INFO   ] DREAMPlaceFPGA - iter:  606, HPWL 6.012910E+06, Overflow [1.842E-01, 3.766E-02, 9.667E-02, 5.245E-02], time 168.905ms
+[INFO   ] DREAMPlaceFPGA - iter:  607, HPWL 6.010491E+06, Overflow [1.820E-01, 3.660E-02, 9.473E-02, 5.175E-02], time 164.826ms
+[INFO   ] DREAMPlaceFPGA - iter:  608, HPWL 6.008374E+06, Overflow [1.792E-01, 3.536E-02, 9.013E-02, 5.106E-02], time 160.425ms
+[INFO   ] DREAMPlaceFPGA - iter:  609, HPWL 6.005653E+06, Overflow [1.769E-01, 3.440E-02, 8.692E-02, 5.041E-02], time 166.711ms
+[INFO   ] DREAMPlaceFPGA - iter:  610, HPWL 6.003105E+06, Overflow [1.745E-01, 3.337E-02, 8.186E-02, 4.973E-02], time 168.925ms
+[INFO   ] DREAMPlaceFPGA - iter:  611, HPWL 6.000156E+06, Overflow [1.720E-01, 3.251E-02, 7.821E-02, 4.905E-02], time 190.504ms
+[INFO   ] DREAMPlaceFPGA - iter:  612, HPWL 5.997813E+06, Overflow [1.696E-01, 3.138E-02, 7.512E-02, 4.840E-02], time 163.736ms
+[INFO   ] DREAMPlaceFPGA - iter:  613, HPWL 5.995632E+06, Overflow [1.669E-01, 3.072E-02, 7.474E-02, 4.778E-02], time 163.337ms
+[INFO   ] DREAMPlaceFPGA - iter:  614, HPWL 5.994588E+06, Overflow [1.643E-01, 2.929E-02, 7.463E-02, 4.720E-02], time 161.493ms
+[INFO   ] DREAMPlaceFPGA - iter:  615, HPWL 5.993995E+06, Overflow [1.617E-01, 2.852E-02, 7.368E-02, 4.664E-02], time 163.527ms
+[INFO   ] DREAMPlaceFPGA - iter:  616, HPWL 5.994456E+06, Overflow [1.594E-01, 2.706E-02, 7.033E-02, 4.609E-02], time 167.137ms
+[INFO   ] DREAMPlaceFPGA - iter:  617, HPWL 5.994326E+06, Overflow [1.571E-01, 2.614E-02, 6.454E-02, 4.555E-02], time 165.803ms
+[INFO   ] DREAMPlaceFPGA - iter:  618, HPWL 5.994538E+06, Overflow [1.549E-01, 2.493E-02, 6.526E-02, 4.500E-02], time 164.097ms
+[INFO   ] DREAMPlaceFPGA - iter:  619, HPWL 5.994539E+06, Overflow [1.526E-01, 2.404E-02, 6.254E-02, 4.448E-02], time 176.565ms
+[INFO   ] DREAMPlaceFPGA - iter:  620, HPWL 5.995150E+06, Overflow [1.501E-01, 2.306E-02, 6.168E-02, 4.398E-02], time 160.363ms
+[INFO   ] DREAMPlaceFPGA - iter:  621, HPWL 5.995648E+06, Overflow [1.479E-01, 2.219E-02, 6.383E-02, 4.350E-02], time 167.788ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 3.731541E+04, area_increment / movable = 0.50684, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.277645, area_increment / filler = 0.613981, area_increment / total_whitespace_area = 0.613981
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.317958, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - route_area_increment_ratio = 0.00324428, route_area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - pin_area_increment_ratio = 0.303923, pin_area_adjust_stop_ratio = 0.05
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - inflation ratio for movable nodes: avg/max 1.61647/8
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - old total movable nodes area 7.362E+04, filler area 6.078E+04, total movable + filler area 1.344E+05, total_place_area 1.344E+05
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - LUT old movable nodes area 5.100E+04, filler area 1.620E+04, total movable + filler area 6.720E+04, total_place_area 6.720E+04
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - FLOP old movable nodes area 2.262E+04, filler area 4.458E+04, total movable + filler area 6.720E+04, total_place_area 6.720E+04
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - new total movable nodes area 1.109E+05, filler area 2.346E+04, total movable + filler area 1.344E+05, total_place_area 1.344E+05
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - LUT new movable nodes area 6.720E+04, filler area 0.000E+00, total movable + filler area 6.720E+04, total_place_area 6.720E+04
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - FLOP new movable nodes area 4.374E+04, filler area 2.346E+04, total movable + filler area 6.720E+04, total_place_area 6.720E+04
+[INFO   ] DREAMPlaceFPGA - routability optimization round 0: adjust area flags = (1, 1, 0, 1)
+[INFO   ] DREAMPlaceFPGA - iter:  622, HPWL 6.019336E+06, Overflow [3.015E-01, 2.498E-01, 6.264E-02, 4.301E-02], time 164.416ms
+[INFO   ] DREAMPlaceFPGA - iter:  623, HPWL 5.923672E+06, Overflow [3.296E-01, 2.500E-01, 3.081E-01, 3.923E-01], time 166.934ms
+[INFO   ] DREAMPlaceFPGA - iter:  624, HPWL 5.885876E+06, Overflow [3.558E-01, 2.613E-01, 5.537E-01, 5.837E-01], time 168.304ms
+[INFO   ] DREAMPlaceFPGA - iter:  625, HPWL 5.883053E+06, Overflow [3.763E-01, 2.725E-01, 7.160E-01, 7.008E-01], time 163.612ms
+[INFO   ] DREAMPlaceFPGA - iter:  626, HPWL 5.856306E+06, Overflow [4.337E-01, 3.119E-01, 8.501E-01, 8.000E-01], time 167.885ms
+[INFO   ] DREAMPlaceFPGA - iter:  627, HPWL 5.758450E+06, Overflow [5.088E-01, 3.811E-01, 9.011E-01, 8.449E-01], time 161.361ms
+[INFO   ] DREAMPlaceFPGA - iter:  628, HPWL 5.827536E+06, Overflow [5.382E-01, 4.149E-01, 9.243E-01, 8.547E-01], time 163.122ms
+[INFO   ] DREAMPlaceFPGA - iter:  629, HPWL 5.793768E+06, Overflow [5.587E-01, 4.441E-01, 9.282E-01, 8.831E-01], time 163.851ms
+[INFO   ] DREAMPlaceFPGA - iter:  630, HPWL 5.732160E+06, Overflow [5.810E-01, 4.634E-01, 9.379E-01, 8.738E-01], time 169.016ms
+[INFO   ] DREAMPlaceFPGA - iter:  631, HPWL 5.735943E+06, Overflow [5.928E-01, 4.765E-01, 9.460E-01, 8.863E-01], time 158.718ms
+[INFO   ] DREAMPlaceFPGA - iter:  632, HPWL 5.817588E+06, Overflow [5.967E-01, 4.872E-01, 9.504E-01, 8.733E-01], time 160.411ms
+[INFO   ] DREAMPlaceFPGA - iter:  633, HPWL 5.860249E+06, Overflow [6.037E-01, 4.974E-01, 9.569E-01, 8.921E-01], time 162.916ms
+[INFO   ] DREAMPlaceFPGA - iter:  634, HPWL 5.829456E+06, Overflow [6.147E-01, 5.064E-01, 9.574E-01, 8.796E-01], time 163.883ms
+[INFO   ] DREAMPlaceFPGA - iter:  635, HPWL 5.789470E+06, Overflow [6.256E-01, 5.165E-01, 9.542E-01, 8.860E-01], time 159.446ms
+[INFO   ] DREAMPlaceFPGA - iter:  636, HPWL 5.747476E+06, Overflow [6.364E-01, 5.259E-01, 9.500E-01, 8.832E-01], time 160.175ms
+[INFO   ] DREAMPlaceFPGA - iter:  637, HPWL 5.729754E+06, Overflow [6.453E-01, 5.354E-01, 9.475E-01, 8.957E-01], time 158.363ms
+[INFO   ] DREAMPlaceFPGA - iter:  638, HPWL 5.716309E+06, Overflow [6.531E-01, 5.439E-01, 9.473E-01, 8.892E-01], time 155.679ms
+[INFO   ] DREAMPlaceFPGA - iter:  639, HPWL 5.718400E+06, Overflow [6.597E-01, 5.510E-01, 9.506E-01, 8.997E-01], time 163.915ms
+[INFO   ] DREAMPlaceFPGA - iter:  640, HPWL 5.714801E+06, Overflow [6.658E-01, 5.575E-01, 9.530E-01, 9.041E-01], time 169.292ms
+[INFO   ] DREAMPlaceFPGA - iter:  641, HPWL 5.720491E+06, Overflow [6.708E-01, 5.627E-01, 9.554E-01, 8.968E-01], time 158.755ms
+[INFO   ] DREAMPlaceFPGA - iter:  642, HPWL 5.717760E+06, Overflow [6.751E-01, 5.675E-01, 9.540E-01, 8.926E-01], time 165.060ms
+[INFO   ] DREAMPlaceFPGA - iter:  643, HPWL 5.721152E+06, Overflow [6.793E-01, 5.718E-01, 9.636E-01, 8.963E-01], time 157.220ms
+[INFO   ] DREAMPlaceFPGA - iter:  644, HPWL 5.716674E+06, Overflow [6.829E-01, 5.757E-01, 9.700E-01, 8.968E-01], time 158.288ms
+[INFO   ] DREAMPlaceFPGA - iter:  645, HPWL 5.717576E+06, Overflow [6.857E-01, 5.795E-01, 9.737E-01, 8.972E-01], time 154.823ms
+[INFO   ] DREAMPlaceFPGA - iter:  646, HPWL 5.707605E+06, Overflow [6.887E-01, 5.825E-01, 9.756E-01, 8.944E-01], time 160.041ms
+[INFO   ] DREAMPlaceFPGA - iter:  647, HPWL 5.700160E+06, Overflow [6.917E-01, 5.858E-01, 9.654E-01, 8.947E-01], time 159.952ms
+[INFO   ] DREAMPlaceFPGA - iter:  648, HPWL 5.683710E+06, Overflow [6.945E-01, 5.887E-01, 9.655E-01, 8.975E-01], time 164.279ms
+[INFO   ] DREAMPlaceFPGA - iter:  649, HPWL 5.669724E+06, Overflow [6.967E-01, 5.912E-01, 9.695E-01, 9.024E-01], time 160.981ms
+[INFO   ] DREAMPlaceFPGA - iter:  650, HPWL 5.644626E+06, Overflow [7.001E-01, 5.949E-01, 9.673E-01, 9.005E-01], time 162.544ms
+[INFO   ] DREAMPlaceFPGA - iter:  651, HPWL 5.621065E+06, Overflow [7.028E-01, 5.983E-01, 9.751E-01, 9.009E-01], time 161.438ms
+[INFO   ] DREAMPlaceFPGA - iter:  652, HPWL 5.589287E+06, Overflow [7.057E-01, 6.016E-01, 9.682E-01, 9.014E-01], time 158.978ms
+[INFO   ] DREAMPlaceFPGA - iter:  653, HPWL 5.561292E+06, Overflow [7.080E-01, 6.041E-01, 9.732E-01, 9.009E-01], time 162.564ms
+[INFO   ] DREAMPlaceFPGA - iter:  654, HPWL 5.527312E+06, Overflow [7.108E-01, 6.065E-01, 9.691E-01, 9.053E-01], time 156.108ms
+[INFO   ] DREAMPlaceFPGA - iter:  655, HPWL 5.499894E+06, Overflow [7.131E-01, 6.089E-01, 9.678E-01, 9.072E-01], time 161.093ms
+[INFO   ] DREAMPlaceFPGA - iter:  656, HPWL 5.467880E+06, Overflow [7.149E-01, 6.113E-01, 9.741E-01, 9.096E-01], time 160.312ms
+[INFO   ] DREAMPlaceFPGA - iter:  657, HPWL 5.441698E+06, Overflow [7.161E-01, 6.121E-01, 9.762E-01, 9.196E-01], time 161.193ms
+[INFO   ] DREAMPlaceFPGA - iter:  658, HPWL 5.414613E+06, Overflow [7.173E-01, 6.128E-01, 9.788E-01, 9.164E-01], time 161.265ms
+[INFO   ] DREAMPlaceFPGA - iter:  659, HPWL 5.398176E+06, Overflow [7.186E-01, 6.141E-01, 9.833E-01, 9.115E-01], time 160.208ms
+[INFO   ] DREAMPlaceFPGA - iter:  660, HPWL 5.383996E+06, Overflow [7.191E-01, 6.142E-01, 9.779E-01, 9.176E-01], time 166.347ms
+[INFO   ] DREAMPlaceFPGA - iter:  661, HPWL 5.380899E+06, Overflow [7.192E-01, 6.139E-01, 9.722E-01, 9.123E-01], time 158.582ms
+[INFO   ] DREAMPlaceFPGA - iter:  662, HPWL 5.381008E+06, Overflow [7.183E-01, 6.123E-01, 9.689E-01, 9.181E-01], time 156.573ms
+[INFO   ] DREAMPlaceFPGA - iter:  663, HPWL 5.393956E+06, Overflow [7.172E-01, 6.109E-01, 9.681E-01, 9.207E-01], time 159.322ms
+[INFO   ] DREAMPlaceFPGA - iter:  664, HPWL 5.411170E+06, Overflow [7.151E-01, 6.080E-01, 9.675E-01, 9.157E-01], time 157.507ms
+[INFO   ] DREAMPlaceFPGA - iter:  665, HPWL 5.438002E+06, Overflow [7.122E-01, 6.046E-01, 9.701E-01, 9.135E-01], time 156.894ms
+[INFO   ] DREAMPlaceFPGA - iter:  666, HPWL 5.466484E+06, Overflow [7.094E-01, 6.010E-01, 9.707E-01, 9.169E-01], time 170.022ms
+[INFO   ] DREAMPlaceFPGA - iter:  667, HPWL 5.503001E+06, Overflow [7.056E-01, 5.968E-01, 9.717E-01, 9.129E-01], time 159.520ms
+[INFO   ] DREAMPlaceFPGA - iter:  668, HPWL 5.538820E+06, Overflow [7.015E-01, 5.925E-01, 9.735E-01, 9.099E-01], time 165.375ms
+[INFO   ] DREAMPlaceFPGA - iter:  669, HPWL 5.579962E+06, Overflow [6.974E-01, 5.875E-01, 9.727E-01, 9.107E-01], time 157.079ms
+[INFO   ] DREAMPlaceFPGA - iter:  670, HPWL 5.617498E+06, Overflow [6.930E-01, 5.820E-01, 9.730E-01, 9.112E-01], time 155.597ms
+[INFO   ] DREAMPlaceFPGA - iter:  671, HPWL 5.658606E+06, Overflow [6.886E-01, 5.766E-01, 9.740E-01, 9.102E-01], time 156.417ms
+[INFO   ] DREAMPlaceFPGA - iter:  672, HPWL 5.693320E+06, Overflow [6.843E-01, 5.709E-01, 9.747E-01, 9.125E-01], time 166.797ms
+[INFO   ] DREAMPlaceFPGA - iter:  673, HPWL 5.729866E+06, Overflow [6.809E-01, 5.659E-01, 9.729E-01, 9.021E-01], time 164.490ms
+[INFO   ] DREAMPlaceFPGA - iter:  674, HPWL 5.759894E+06, Overflow [6.781E-01, 5.607E-01, 9.775E-01, 9.016E-01], time 158.652ms
+[INFO   ] DREAMPlaceFPGA - iter:  675, HPWL 5.790981E+06, Overflow [6.751E-01, 5.563E-01, 9.805E-01, 9.023E-01], time 162.316ms
+[INFO   ] DREAMPlaceFPGA - iter:  676, HPWL 5.815690E+06, Overflow [6.727E-01, 5.508E-01, 9.814E-01, 9.071E-01], time 162.606ms
+[INFO   ] DREAMPlaceFPGA - iter:  677, HPWL 5.843411E+06, Overflow [6.701E-01, 5.453E-01, 9.807E-01, 9.080E-01], time 157.191ms
+[INFO   ] DREAMPlaceFPGA - iter:  678, HPWL 5.867988E+06, Overflow [6.683E-01, 5.397E-01, 9.812E-01, 9.143E-01], time 157.417ms
+[INFO   ] DREAMPlaceFPGA - iter:  679, HPWL 5.896508E+06, Overflow [6.662E-01, 5.341E-01, 9.831E-01, 9.113E-01], time 164.918ms
+[INFO   ] DREAMPlaceFPGA - iter:  680, HPWL 5.920758E+06, Overflow [6.650E-01, 5.288E-01, 9.847E-01, 9.092E-01], time 156.489ms
+[INFO   ] DREAMPlaceFPGA - iter:  681, HPWL 5.947522E+06, Overflow [6.635E-01, 5.245E-01, 9.825E-01, 9.053E-01], time 159.244ms
+[INFO   ] DREAMPlaceFPGA - iter:  682, HPWL 5.969816E+06, Overflow [6.627E-01, 5.203E-01, 9.797E-01, 9.017E-01], time 155.768ms
+[INFO   ] DREAMPlaceFPGA - iter:  683, HPWL 5.993826E+06, Overflow [6.614E-01, 5.169E-01, 9.773E-01, 8.996E-01], time 157.708ms
+[INFO   ] DREAMPlaceFPGA - iter:  684, HPWL 6.011352E+06, Overflow [6.608E-01, 5.143E-01, 9.760E-01, 9.016E-01], time 156.053ms
+[INFO   ] DREAMPlaceFPGA - iter:  685, HPWL 6.028736E+06, Overflow [6.595E-01, 5.125E-01, 9.786E-01, 8.970E-01], time 166.049ms
+[INFO   ] DREAMPlaceFPGA - iter:  686, HPWL 6.038322E+06, Overflow [6.591E-01, 5.119E-01, 9.806E-01, 9.034E-01], time 157.874ms
+[INFO   ] DREAMPlaceFPGA - iter:  687, HPWL 6.046406E+06, Overflow [6.585E-01, 5.125E-01, 9.818E-01, 9.001E-01], time 161.784ms
+[INFO   ] DREAMPlaceFPGA - iter:  688, HPWL 6.046182E+06, Overflow [6.583E-01, 5.127E-01, 9.796E-01, 9.021E-01], time 160.911ms
+[INFO   ] DREAMPlaceFPGA - iter:  689, HPWL 6.045900E+06, Overflow [6.584E-01, 5.154E-01, 9.816E-01, 9.020E-01], time 158.306ms
+[INFO   ] DREAMPlaceFPGA - iter:  690, HPWL 6.039988E+06, Overflow [6.598E-01, 5.173E-01, 9.848E-01, 8.997E-01], time 160.803ms
+[INFO   ] DREAMPlaceFPGA - iter:  691, HPWL 6.035005E+06, Overflow [6.601E-01, 5.192E-01, 9.837E-01, 9.051E-01], time 156.919ms
+[INFO   ] DREAMPlaceFPGA - iter:  692, HPWL 6.026884E+06, Overflow [6.603E-01, 5.201E-01, 9.787E-01, 9.024E-01], time 158.012ms
+[INFO   ] DREAMPlaceFPGA - iter:  693, HPWL 6.022980E+06, Overflow [6.599E-01, 5.219E-01, 9.729E-01, 9.019E-01], time 165.032ms
+[INFO   ] DREAMPlaceFPGA - iter:  694, HPWL 6.021412E+06, Overflow [6.594E-01, 5.218E-01, 9.750E-01, 9.035E-01], time 165.899ms
+[INFO   ] DREAMPlaceFPGA - iter:  695, HPWL 6.025937E+06, Overflow [6.584E-01, 5.224E-01, 9.780E-01, 8.991E-01], time 167.810ms
+[INFO   ] DREAMPlaceFPGA - iter:  696, HPWL 6.030722E+06, Overflow [6.572E-01, 5.220E-01, 9.818E-01, 9.049E-01], time 164.379ms
+[INFO   ] DREAMPlaceFPGA - iter:  697, HPWL 6.042168E+06, Overflow [6.552E-01, 5.199E-01, 9.857E-01, 8.998E-01], time 164.758ms
+[INFO   ] DREAMPlaceFPGA - iter:  698, HPWL 6.056960E+06, Overflow [6.526E-01, 5.173E-01, 9.883E-01, 9.009E-01], time 168.252ms
+[INFO   ] DREAMPlaceFPGA - iter:  699, HPWL 6.080035E+06, Overflow [6.494E-01, 5.138E-01, 9.869E-01, 8.906E-01], time 157.410ms
+[INFO   ] DREAMPlaceFPGA - iter:  700, HPWL 6.105300E+06, Overflow [6.457E-01, 5.089E-01, 9.822E-01, 8.885E-01], time 161.125ms
+[INFO   ] DREAMPlaceFPGA - iter:  701, HPWL 6.137154E+06, Overflow [6.416E-01, 5.033E-01, 9.819E-01, 8.894E-01], time 159.599ms
+[INFO   ] DREAMPlaceFPGA - iter:  702, HPWL 6.167494E+06, Overflow [6.381E-01, 4.987E-01, 9.835E-01, 8.875E-01], time 159.544ms
+[INFO   ] DREAMPlaceFPGA - iter:  703, HPWL 6.201922E+06, Overflow [6.342E-01, 4.931E-01, 9.838E-01, 8.818E-01], time 155.319ms
+[INFO   ] DREAMPlaceFPGA - iter:  704, HPWL 6.233134E+06, Overflow [6.311E-01, 4.877E-01, 9.782E-01, 8.867E-01], time 165.432ms
+[INFO   ] DREAMPlaceFPGA - iter:  705, HPWL 6.268178E+06, Overflow [6.270E-01, 4.827E-01, 9.749E-01, 8.872E-01], time 154.947ms
+[INFO   ] DREAMPlaceFPGA - iter:  706, HPWL 6.298398E+06, Overflow [6.240E-01, 4.778E-01, 9.761E-01, 8.938E-01], time 158.473ms
+[INFO   ] DREAMPlaceFPGA - iter:  707, HPWL 6.332255E+06, Overflow [6.213E-01, 4.734E-01, 9.782E-01, 9.002E-01], time 161.739ms
+[INFO   ] DREAMPlaceFPGA - iter:  708, HPWL 6.359000E+06, Overflow [6.195E-01, 4.691E-01, 9.748E-01, 8.940E-01], time 163.509ms
+[INFO   ] DREAMPlaceFPGA - iter:  709, HPWL 6.388610E+06, Overflow [6.177E-01, 4.655E-01, 9.690E-01, 8.967E-01], time 160.337ms
+[INFO   ] DREAMPlaceFPGA - iter:  710, HPWL 6.411268E+06, Overflow [6.163E-01, 4.611E-01, 9.685E-01, 8.949E-01], time 155.289ms
+[INFO   ] DREAMPlaceFPGA - iter:  711, HPWL 6.435224E+06, Overflow [6.153E-01, 4.584E-01, 9.700E-01, 8.975E-01], time 157.610ms
+[INFO   ] DREAMPlaceFPGA - iter:  712, HPWL 6.452278E+06, Overflow [6.144E-01, 4.553E-01, 9.746E-01, 8.935E-01], time 160.085ms
+[INFO   ] DREAMPlaceFPGA - iter:  713, HPWL 6.470020E+06, Overflow [6.139E-01, 4.534E-01, 9.776E-01, 8.935E-01], time 152.714ms
+[INFO   ] DREAMPlaceFPGA - iter:  714, HPWL 6.480924E+06, Overflow [6.137E-01, 4.521E-01, 9.794E-01, 8.921E-01], time 156.491ms
+[INFO   ] DREAMPlaceFPGA - iter:  715, HPWL 6.491388E+06, Overflow [6.135E-01, 4.514E-01, 9.787E-01, 8.948E-01], time 153.769ms
+[INFO   ] DREAMPlaceFPGA - iter:  716, HPWL 6.496164E+06, Overflow [6.137E-01, 4.516E-01, 9.788E-01, 8.948E-01], time 156.874ms
+[INFO   ] DREAMPlaceFPGA - iter:  717, HPWL 6.501054E+06, Overflow [6.139E-01, 4.536E-01, 9.799E-01, 8.918E-01], time 163.075ms
+[INFO   ] DREAMPlaceFPGA - iter:  718, HPWL 6.501574E+06, Overflow [6.145E-01, 4.555E-01, 9.821E-01, 8.936E-01], time 159.237ms
+[INFO   ] DREAMPlaceFPGA - iter:  719, HPWL 6.503026E+06, Overflow [6.148E-01, 4.576E-01, 9.855E-01, 8.915E-01], time 157.710ms
+[INFO   ] DREAMPlaceFPGA - iter:  720, HPWL 6.501344E+06, Overflow [6.149E-01, 4.584E-01, 9.862E-01, 8.959E-01], time 157.995ms
+[INFO   ] DREAMPlaceFPGA - iter:  721, HPWL 6.503852E+06, Overflow [6.143E-01, 4.594E-01, 9.860E-01, 8.925E-01], time 154.721ms
+[INFO   ] DREAMPlaceFPGA - iter:  722, HPWL 6.506738E+06, Overflow [6.142E-01, 4.598E-01, 9.873E-01, 8.963E-01], time 160.113ms
+[INFO   ] DREAMPlaceFPGA - iter:  723, HPWL 6.514448E+06, Overflow [6.127E-01, 4.591E-01, 9.877E-01, 8.963E-01], time 162.489ms
+[INFO   ] DREAMPlaceFPGA - iter:  724, HPWL 6.522256E+06, Overflow [6.107E-01, 4.569E-01, 9.855E-01, 8.997E-01], time 160.179ms
+[INFO   ] DREAMPlaceFPGA - iter:  725, HPWL 6.535050E+06, Overflow [6.082E-01, 4.538E-01, 9.813E-01, 8.973E-01], time 158.903ms
+[INFO   ] DREAMPlaceFPGA - iter:  726, HPWL 6.548068E+06, Overflow [6.055E-01, 4.509E-01, 9.798E-01, 9.048E-01], time 156.255ms
+[INFO   ] DREAMPlaceFPGA - iter:  727, HPWL 6.566098E+06, Overflow [6.026E-01, 4.483E-01, 9.806E-01, 8.991E-01], time 159.571ms
+[INFO   ] DREAMPlaceFPGA - iter:  728, HPWL 6.582530E+06, Overflow [6.001E-01, 4.449E-01, 9.800E-01, 9.054E-01], time 158.401ms
+[INFO   ] DREAMPlaceFPGA - iter:  729, HPWL 6.602468E+06, Overflow [5.970E-01, 4.415E-01, 9.795E-01, 9.032E-01], time 155.055ms
+[INFO   ] DREAMPlaceFPGA - iter:  730, HPWL 6.620740E+06, Overflow [5.944E-01, 4.375E-01, 9.750E-01, 9.007E-01], time 159.573ms
+[INFO   ] DREAMPlaceFPGA - iter:  731, HPWL 6.642482E+06, Overflow [5.915E-01, 4.336E-01, 9.710E-01, 8.988E-01], time 155.831ms
+[INFO   ] DREAMPlaceFPGA - iter:  732, HPWL 6.662568E+06, Overflow [5.894E-01, 4.294E-01, 9.751E-01, 8.962E-01], time 155.162ms
+[INFO   ] DREAMPlaceFPGA - iter:  733, HPWL 6.685098E+06, Overflow [5.875E-01, 4.257E-01, 9.783E-01, 8.956E-01], time 155.066ms
+[INFO   ] DREAMPlaceFPGA - iter:  734, HPWL 6.703502E+06, Overflow [5.860E-01, 4.216E-01, 9.782E-01, 8.917E-01], time 160.117ms
+[INFO   ] DREAMPlaceFPGA - iter:  735, HPWL 6.723058E+06, Overflow [5.838E-01, 4.180E-01, 9.816E-01, 8.901E-01], time 162.060ms
+[INFO   ] DREAMPlaceFPGA - iter:  736, HPWL 6.738486E+06, Overflow [5.823E-01, 4.145E-01, 9.804E-01, 8.920E-01], time 156.143ms
+[INFO   ] DREAMPlaceFPGA - iter:  737, HPWL 6.756286E+06, Overflow [5.800E-01, 4.108E-01, 9.786E-01, 8.926E-01], time 151.837ms
+[INFO   ] DREAMPlaceFPGA - iter:  738, HPWL 6.769524E+06, Overflow [5.788E-01, 4.076E-01, 9.790E-01, 8.913E-01], time 157.849ms
+[INFO   ] DREAMPlaceFPGA - iter:  739, HPWL 6.781902E+06, Overflow [5.777E-01, 4.060E-01, 9.812E-01, 8.947E-01], time 158.551ms
+[INFO   ] DREAMPlaceFPGA - iter:  740, HPWL 6.788708E+06, Overflow [5.770E-01, 4.051E-01, 9.814E-01, 8.935E-01], time 162.739ms
+[INFO   ] DREAMPlaceFPGA - iter:  741, HPWL 6.795452E+06, Overflow [5.768E-01, 4.051E-01, 9.812E-01, 8.954E-01], time 162.142ms
+[INFO   ] DREAMPlaceFPGA - iter:  742, HPWL 6.797240E+06, Overflow [5.763E-01, 4.046E-01, 9.806E-01, 8.933E-01], time 158.110ms
+[INFO   ] DREAMPlaceFPGA - iter:  743, HPWL 6.801336E+06, Overflow [5.759E-01, 4.047E-01, 9.802E-01, 8.930E-01], time 159.365ms
+[INFO   ] DREAMPlaceFPGA - iter:  744, HPWL 6.803350E+06, Overflow [5.756E-01, 4.053E-01, 9.842E-01, 8.912E-01], time 162.978ms
+[INFO   ] DREAMPlaceFPGA - iter:  745, HPWL 6.807920E+06, Overflow [5.750E-01, 4.054E-01, 9.831E-01, 8.894E-01], time 166.790ms
+[INFO   ] DREAMPlaceFPGA - iter:  746, HPWL 6.810824E+06, Overflow [5.743E-01, 4.056E-01, 9.796E-01, 8.864E-01], time 154.742ms
+[INFO   ] DREAMPlaceFPGA - iter:  747, HPWL 6.815913E+06, Overflow [5.732E-01, 4.049E-01, 9.746E-01, 8.904E-01], time 163.980ms
+[INFO   ] DREAMPlaceFPGA - iter:  748, HPWL 6.820782E+06, Overflow [5.721E-01, 4.041E-01, 9.703E-01, 8.890E-01], time 154.520ms
+[INFO   ] DREAMPlaceFPGA - iter:  749, HPWL 6.829738E+06, Overflow [5.705E-01, 4.020E-01, 9.675E-01, 8.887E-01], time 157.955ms
+[INFO   ] DREAMPlaceFPGA - iter:  750, HPWL 6.836352E+06, Overflow [5.691E-01, 4.003E-01, 9.691E-01, 8.922E-01], time 163.469ms
+[INFO   ] DREAMPlaceFPGA - iter:  751, HPWL 6.845984E+06, Overflow [5.670E-01, 3.981E-01, 9.736E-01, 8.934E-01], time 153.531ms
+[INFO   ] DREAMPlaceFPGA - iter:  752, HPWL 6.853202E+06, Overflow [5.648E-01, 3.961E-01, 9.772E-01, 8.934E-01], time 159.139ms
+[INFO   ] DREAMPlaceFPGA - iter:  753, HPWL 6.863414E+06, Overflow [5.623E-01, 3.937E-01, 9.778E-01, 8.914E-01], time 162.363ms
+[INFO   ] DREAMPlaceFPGA - iter:  754, HPWL 6.871016E+06, Overflow [5.608E-01, 3.906E-01, 9.784E-01, 8.871E-01], time 155.470ms
+[INFO   ] DREAMPlaceFPGA - iter:  755, HPWL 6.882204E+06, Overflow [5.590E-01, 3.878E-01, 9.769E-01, 8.857E-01], time 157.804ms
+[INFO   ] DREAMPlaceFPGA - iter:  756, HPWL 6.889749E+06, Overflow [5.582E-01, 3.858E-01, 9.708E-01, 8.831E-01], time 158.178ms
+[INFO   ] DREAMPlaceFPGA - iter:  757, HPWL 6.898432E+06, Overflow [5.570E-01, 3.839E-01, 9.640E-01, 8.832E-01], time 157.406ms
+[INFO   ] DREAMPlaceFPGA - iter:  758, HPWL 6.903058E+06, Overflow [5.560E-01, 3.814E-01, 9.645E-01, 8.825E-01], time 157.717ms
+[INFO   ] DREAMPlaceFPGA - iter:  759, HPWL 6.910190E+06, Overflow [5.542E-01, 3.791E-01, 9.647E-01, 8.798E-01], time 160.088ms
+[INFO   ] DREAMPlaceFPGA - iter:  760, HPWL 6.913823E+06, Overflow [5.529E-01, 3.775E-01, 9.623E-01, 8.797E-01], time 162.786ms
+[INFO   ] DREAMPlaceFPGA - iter:  761, HPWL 6.919485E+06, Overflow [5.521E-01, 3.761E-01, 9.586E-01, 8.810E-01], time 157.717ms
+[INFO   ] DREAMPlaceFPGA - iter:  762, HPWL 6.921790E+06, Overflow [5.514E-01, 3.753E-01, 9.608E-01, 8.844E-01], time 154.608ms
+[INFO   ] DREAMPlaceFPGA - iter:  763, HPWL 6.925836E+06, Overflow [5.504E-01, 3.739E-01, 9.646E-01, 8.789E-01], time 156.164ms
+[INFO   ] DREAMPlaceFPGA - iter:  764, HPWL 6.925429E+06, Overflow [5.496E-01, 3.727E-01, 9.643E-01, 8.838E-01], time 156.124ms
+[INFO   ] DREAMPlaceFPGA - iter:  765, HPWL 6.927387E+06, Overflow [5.488E-01, 3.718E-01, 9.651E-01, 8.829E-01], time 158.412ms
+[INFO   ] DREAMPlaceFPGA - iter:  766, HPWL 6.927896E+06, Overflow [5.480E-01, 3.709E-01, 9.645E-01, 8.866E-01], time 163.352ms
+[INFO   ] DREAMPlaceFPGA - iter:  767, HPWL 6.930797E+06, Overflow [5.470E-01, 3.702E-01, 9.651E-01, 8.804E-01], time 158.304ms
+[INFO   ] DREAMPlaceFPGA - iter:  768, HPWL 6.930980E+06, Overflow [5.463E-01, 3.703E-01, 9.633E-01, 8.809E-01], time 159.116ms
+[INFO   ] DREAMPlaceFPGA - iter:  769, HPWL 6.932992E+06, Overflow [5.455E-01, 3.693E-01, 9.609E-01, 8.763E-01], time 172.287ms
+[INFO   ] DREAMPlaceFPGA - iter:  770, HPWL 6.933668E+06, Overflow [5.440E-01, 3.682E-01, 9.619E-01, 8.761E-01], time 157.335ms
+[INFO   ] DREAMPlaceFPGA - iter:  771, HPWL 6.936393E+06, Overflow [5.429E-01, 3.667E-01, 9.622E-01, 8.747E-01], time 159.943ms
+[INFO   ] DREAMPlaceFPGA - iter:  772, HPWL 6.937486E+06, Overflow [5.412E-01, 3.654E-01, 9.613E-01, 8.726E-01], time 158.643ms
+[INFO   ] DREAMPlaceFPGA - iter:  773, HPWL 6.941388E+06, Overflow [5.405E-01, 3.643E-01, 9.593E-01, 8.780E-01], time 160.513ms
+[INFO   ] DREAMPlaceFPGA - iter:  774, HPWL 6.942793E+06, Overflow [5.392E-01, 3.630E-01, 9.575E-01, 8.771E-01], time 157.512ms
+[INFO   ] DREAMPlaceFPGA - iter:  775, HPWL 6.946506E+06, Overflow [5.383E-01, 3.618E-01, 9.579E-01, 8.809E-01], time 165.119ms
+[INFO   ] DREAMPlaceFPGA - iter:  776, HPWL 6.947850E+06, Overflow [5.374E-01, 3.603E-01, 9.582E-01, 8.790E-01], time 161.549ms
+[INFO   ] DREAMPlaceFPGA - iter:  777, HPWL 6.951466E+06, Overflow [5.368E-01, 3.595E-01, 9.573E-01, 8.838E-01], time 156.179ms
+[INFO   ] DREAMPlaceFPGA - iter:  778, HPWL 6.953874E+06, Overflow [5.361E-01, 3.583E-01, 9.575E-01, 8.821E-01], time 159.588ms
+[INFO   ] DREAMPlaceFPGA - iter:  779, HPWL 6.957798E+06, Overflow [5.348E-01, 3.567E-01, 9.571E-01, 8.820E-01], time 154.078ms
+[INFO   ] DREAMPlaceFPGA - iter:  780, HPWL 6.960372E+06, Overflow [5.333E-01, 3.545E-01, 9.547E-01, 8.822E-01], time 162.546ms
+[INFO   ] DREAMPlaceFPGA - iter:  781, HPWL 6.965230E+06, Overflow [5.315E-01, 3.529E-01, 9.531E-01, 8.813E-01], time 157.786ms
+[INFO   ] DREAMPlaceFPGA - iter:  782, HPWL 6.968541E+06, Overflow [5.300E-01, 3.507E-01, 9.504E-01, 8.788E-01], time 156.843ms
+[INFO   ] DREAMPlaceFPGA - iter:  783, HPWL 6.972779E+06, Overflow [5.285E-01, 3.486E-01, 9.491E-01, 8.771E-01], time 156.820ms
+[INFO   ] DREAMPlaceFPGA - iter:  784, HPWL 6.973790E+06, Overflow [5.272E-01, 3.471E-01, 9.461E-01, 8.704E-01], time 159.956ms
+[INFO   ] DREAMPlaceFPGA - iter:  785, HPWL 6.976215E+06, Overflow [5.261E-01, 3.458E-01, 9.418E-01, 8.688E-01], time 171.105ms
+[INFO   ] DREAMPlaceFPGA - iter:  786, HPWL 6.976019E+06, Overflow [5.251E-01, 3.444E-01, 9.400E-01, 8.674E-01], time 164.704ms
+[INFO   ] DREAMPlaceFPGA - iter:  787, HPWL 6.978113E+06, Overflow [5.242E-01, 3.433E-01, 9.386E-01, 8.647E-01], time 163.695ms
+[INFO   ] DREAMPlaceFPGA - iter:  788, HPWL 6.978236E+06, Overflow [5.235E-01, 3.422E-01, 9.346E-01, 8.656E-01], time 159.160ms
+[INFO   ] DREAMPlaceFPGA - iter:  789, HPWL 6.981222E+06, Overflow [5.219E-01, 3.408E-01, 9.342E-01, 8.622E-01], time 160.079ms
+[INFO   ] DREAMPlaceFPGA - iter:  790, HPWL 6.982686E+06, Overflow [5.206E-01, 3.388E-01, 9.300E-01, 8.590E-01], time 157.820ms
+[INFO   ] DREAMPlaceFPGA - iter:  791, HPWL 6.986428E+06, Overflow [5.189E-01, 3.368E-01, 9.276E-01, 8.528E-01], time 154.213ms
+[INFO   ] DREAMPlaceFPGA - iter:  792, HPWL 6.988790E+06, Overflow [5.174E-01, 3.348E-01, 9.251E-01, 8.505E-01], time 162.551ms
+[INFO   ] DREAMPlaceFPGA - iter:  793, HPWL 6.993598E+06, Overflow [5.157E-01, 3.335E-01, 9.248E-01, 8.488E-01], time 158.208ms
+[INFO   ] DREAMPlaceFPGA - iter:  794, HPWL 6.995993E+06, Overflow [5.141E-01, 3.314E-01, 9.247E-01, 8.434E-01], time 153.752ms
+[INFO   ] DREAMPlaceFPGA - iter:  795, HPWL 7.000458E+06, Overflow [5.121E-01, 3.296E-01, 9.223E-01, 8.457E-01], time 156.685ms
+[INFO   ] DREAMPlaceFPGA - iter:  796, HPWL 7.003470E+06, Overflow [5.104E-01, 3.278E-01, 9.180E-01, 8.448E-01], time 154.072ms
+[INFO   ] DREAMPlaceFPGA - iter:  797, HPWL 7.009421E+06, Overflow [5.086E-01, 3.259E-01, 9.177E-01, 8.480E-01], time 162.127ms
+[INFO   ] DREAMPlaceFPGA - iter:  798, HPWL 7.013330E+06, Overflow [5.071E-01, 3.237E-01, 9.123E-01, 8.468E-01], time 157.105ms
+[INFO   ] DREAMPlaceFPGA - iter:  799, HPWL 7.019424E+06, Overflow [5.051E-01, 3.212E-01, 9.124E-01, 8.466E-01], time 156.612ms
+[INFO   ] DREAMPlaceFPGA - iter:  800, HPWL 7.023316E+06, Overflow [5.032E-01, 3.198E-01, 9.076E-01, 8.503E-01], time 164.718ms
+[INFO   ] DREAMPlaceFPGA - iter:  801, HPWL 7.029745E+06, Overflow [5.012E-01, 3.179E-01, 9.074E-01, 8.474E-01], time 155.930ms
+[INFO   ] DREAMPlaceFPGA - iter:  802, HPWL 7.034226E+06, Overflow [4.995E-01, 3.157E-01, 9.034E-01, 8.484E-01], time 159.637ms
+[INFO   ] DREAMPlaceFPGA - iter:  803, HPWL 7.040558E+06, Overflow [4.975E-01, 3.131E-01, 9.003E-01, 8.426E-01], time 159.020ms
+[INFO   ] DREAMPlaceFPGA - iter:  804, HPWL 7.045076E+06, Overflow [4.958E-01, 3.113E-01, 8.928E-01, 8.383E-01], time 156.159ms
+[INFO   ] DREAMPlaceFPGA - iter:  805, HPWL 7.051432E+06, Overflow [4.936E-01, 3.087E-01, 8.926E-01, 8.395E-01], time 159.823ms
+[INFO   ] DREAMPlaceFPGA - iter:  806, HPWL 7.055470E+06, Overflow [4.922E-01, 3.066E-01, 8.864E-01, 8.384E-01], time 158.370ms
+[INFO   ] DREAMPlaceFPGA - iter:  807, HPWL 7.061178E+06, Overflow [4.906E-01, 3.045E-01, 8.808E-01, 8.363E-01], time 163.828ms
+[INFO   ] DREAMPlaceFPGA - iter:  808, HPWL 7.064930E+06, Overflow [4.892E-01, 3.029E-01, 8.803E-01, 8.318E-01], time 166.572ms
+[INFO   ] DREAMPlaceFPGA - iter:  809, HPWL 7.070491E+06, Overflow [4.874E-01, 3.009E-01, 8.756E-01, 8.249E-01], time 161.334ms
+[INFO   ] DREAMPlaceFPGA - iter:  810, HPWL 7.074230E+06, Overflow [4.860E-01, 2.983E-01, 8.727E-01, 8.236E-01], time 163.768ms
+[INFO   ] DREAMPlaceFPGA - iter:  811, HPWL 7.080194E+06, Overflow [4.841E-01, 2.962E-01, 8.662E-01, 8.124E-01], time 170.187ms
+[INFO   ] DREAMPlaceFPGA - iter:  812, HPWL 7.084904E+06, Overflow [4.822E-01, 2.938E-01, 8.621E-01, 8.148E-01], time 165.812ms
+[INFO   ] DREAMPlaceFPGA - iter:  813, HPWL 7.091930E+06, Overflow [4.800E-01, 2.912E-01, 8.539E-01, 8.074E-01], time 159.770ms
+[INFO   ] DREAMPlaceFPGA - iter:  814, HPWL 7.096715E+06, Overflow [4.778E-01, 2.883E-01, 8.573E-01, 8.100E-01], time 202.140ms
+[INFO   ] DREAMPlaceFPGA - iter:  815, HPWL 7.103461E+06, Overflow [4.752E-01, 2.858E-01, 8.482E-01, 8.003E-01], time 175.903ms
+[INFO   ] DREAMPlaceFPGA - iter:  816, HPWL 7.108201E+06, Overflow [4.727E-01, 2.832E-01, 8.472E-01, 8.098E-01], time 162.838ms
+[INFO   ] DREAMPlaceFPGA - iter:  817, HPWL 7.115114E+06, Overflow [4.709E-01, 2.806E-01, 8.385E-01, 8.012E-01], time 162.121ms
+[INFO   ] DREAMPlaceFPGA - iter:  818, HPWL 7.120124E+06, Overflow [4.686E-01, 2.786E-01, 8.362E-01, 8.065E-01], time 158.812ms
+[INFO   ] DREAMPlaceFPGA - iter:  819, HPWL 7.127054E+06, Overflow [4.667E-01, 2.763E-01, 8.245E-01, 7.922E-01], time 159.917ms
+[INFO   ] DREAMPlaceFPGA - iter:  820, HPWL 7.131784E+06, Overflow [4.646E-01, 2.740E-01, 8.229E-01, 7.964E-01], time 159.164ms
+[INFO   ] DREAMPlaceFPGA - iter:  821, HPWL 7.139650E+06, Overflow [4.628E-01, 2.717E-01, 8.138E-01, 7.831E-01], time 162.269ms
+[INFO   ] DREAMPlaceFPGA - iter:  822, HPWL 7.145729E+06, Overflow [4.612E-01, 2.698E-01, 8.165E-01, 7.842E-01], time 162.979ms
+[INFO   ] DREAMPlaceFPGA - iter:  823, HPWL 7.153830E+06, Overflow [4.587E-01, 2.673E-01, 8.042E-01, 7.728E-01], time 160.580ms
+[INFO   ] DREAMPlaceFPGA - iter:  824, HPWL 7.160338E+06, Overflow [4.562E-01, 2.644E-01, 8.039E-01, 7.730E-01], time 169.796ms
+[INFO   ] DREAMPlaceFPGA - iter:  825, HPWL 7.169725E+06, Overflow [4.530E-01, 2.614E-01, 7.900E-01, 7.645E-01], time 162.196ms
+[INFO   ] DREAMPlaceFPGA - iter:  826, HPWL 7.177180E+06, Overflow [4.501E-01, 2.584E-01, 7.951E-01, 7.605E-01], time 163.787ms
+[INFO   ] DREAMPlaceFPGA - iter:  827, HPWL 7.186381E+06, Overflow [4.470E-01, 2.556E-01, 7.780E-01, 7.535E-01], time 159.233ms
+[INFO   ] DREAMPlaceFPGA - iter:  828, HPWL 7.192688E+06, Overflow [4.444E-01, 2.531E-01, 7.844E-01, 7.466E-01], time 164.854ms
+[INFO   ] DREAMPlaceFPGA - iter:  829, HPWL 7.201434E+06, Overflow [4.415E-01, 2.508E-01, 7.677E-01, 7.412E-01], time 163.898ms
+[INFO   ] DREAMPlaceFPGA - iter:  830, HPWL 7.207032E+06, Overflow [4.396E-01, 2.487E-01, 7.681E-01, 7.323E-01], time 171.850ms
+[INFO   ] DREAMPlaceFPGA - iter:  831, HPWL 7.215438E+06, Overflow [4.373E-01, 2.467E-01, 7.512E-01, 7.244E-01], time 161.026ms
+[INFO   ] DREAMPlaceFPGA - iter:  832, HPWL 7.221178E+06, Overflow [4.355E-01, 2.445E-01, 7.549E-01, 7.127E-01], time 163.056ms
+[INFO   ] DREAMPlaceFPGA - iter:  833, HPWL 7.230328E+06, Overflow [4.333E-01, 2.426E-01, 7.365E-01, 7.000E-01], time 157.964ms
+[INFO   ] DREAMPlaceFPGA - iter:  834, HPWL 7.236540E+06, Overflow [4.313E-01, 2.401E-01, 7.362E-01, 6.934E-01], time 158.350ms
+[INFO   ] DREAMPlaceFPGA - iter:  835, HPWL 7.246136E+06, Overflow [4.290E-01, 2.381E-01, 7.221E-01, 6.786E-01], time 163.944ms
+[INFO   ] DREAMPlaceFPGA - iter:  836, HPWL 7.253078E+06, Overflow [4.268E-01, 2.361E-01, 7.138E-01, 6.695E-01], time 161.837ms
+[INFO   ] DREAMPlaceFPGA - iter:  837, HPWL 7.263135E+06, Overflow [4.241E-01, 2.333E-01, 7.077E-01, 6.604E-01], time 162.472ms
+[INFO   ] DREAMPlaceFPGA - iter:  838, HPWL 7.269818E+06, Overflow [4.212E-01, 2.311E-01, 6.982E-01, 6.514E-01], time 158.905ms
+[INFO   ] DREAMPlaceFPGA - iter:  839, HPWL 7.279062E+06, Overflow [4.184E-01, 2.286E-01, 6.889E-01, 6.376E-01], time 165.481ms
+[INFO   ] DREAMPlaceFPGA - iter:  840, HPWL 7.285812E+06, Overflow [4.157E-01, 2.264E-01, 6.799E-01, 6.291E-01], time 177.201ms
+[INFO   ] DREAMPlaceFPGA - iter:  841, HPWL 7.294460E+06, Overflow [4.131E-01, 2.245E-01, 6.782E-01, 6.113E-01], time 159.464ms
+[INFO   ] DREAMPlaceFPGA - iter:  842, HPWL 7.300228E+06, Overflow [4.108E-01, 2.225E-01, 6.680E-01, 6.042E-01], time 166.767ms
+[INFO   ] DREAMPlaceFPGA - iter:  843, HPWL 7.307914E+06, Overflow [4.084E-01, 2.206E-01, 6.690E-01, 5.905E-01], time 162.333ms
+[INFO   ] DREAMPlaceFPGA - iter:  844, HPWL 7.313700E+06, Overflow [4.057E-01, 2.184E-01, 6.526E-01, 5.830E-01], time 174.263ms
+[INFO   ] DREAMPlaceFPGA - iter:  845, HPWL 7.321468E+06, Overflow [4.031E-01, 2.159E-01, 6.515E-01, 5.739E-01], time 171.102ms
+[INFO   ] DREAMPlaceFPGA - iter:  846, HPWL 7.327191E+06, Overflow [4.006E-01, 2.128E-01, 6.375E-01, 5.654E-01], time 160.781ms
+[INFO   ] DREAMPlaceFPGA - iter:  847, HPWL 7.335294E+06, Overflow [3.980E-01, 2.105E-01, 6.396E-01, 5.528E-01], time 168.185ms
+[INFO   ] DREAMPlaceFPGA - iter:  848, HPWL 7.341216E+06, Overflow [3.953E-01, 2.082E-01, 6.243E-01, 5.452E-01], time 163.209ms
+[INFO   ] DREAMPlaceFPGA - iter:  849, HPWL 7.348412E+06, Overflow [3.922E-01, 2.060E-01, 6.170E-01, 5.310E-01], time 165.473ms
+[INFO   ] DREAMPlaceFPGA - iter:  850, HPWL 7.353926E+06, Overflow [3.899E-01, 2.034E-01, 6.057E-01, 5.269E-01], time 163.761ms
+[INFO   ] DREAMPlaceFPGA - iter:  851, HPWL 7.361143E+06, Overflow [3.872E-01, 2.013E-01, 5.996E-01, 5.125E-01], time 171.779ms
+[INFO   ] DREAMPlaceFPGA - iter:  852, HPWL 7.367125E+06, Overflow [3.850E-01, 1.992E-01, 5.775E-01, 5.047E-01], time 163.706ms
+[INFO   ] DREAMPlaceFPGA - iter:  853, HPWL 7.374068E+06, Overflow [3.822E-01, 1.973E-01, 5.682E-01, 4.883E-01], time 167.976ms
+[INFO   ] DREAMPlaceFPGA - iter:  854, HPWL 7.379876E+06, Overflow [3.796E-01, 1.949E-01, 5.606E-01, 4.763E-01], time 163.682ms
+[INFO   ] DREAMPlaceFPGA - iter:  855, HPWL 7.387689E+06, Overflow [3.765E-01, 1.931E-01, 5.572E-01, 4.635E-01], time 159.006ms
+[INFO   ] DREAMPlaceFPGA - iter:  856, HPWL 7.393496E+06, Overflow [3.738E-01, 1.910E-01, 5.407E-01, 4.515E-01], time 163.858ms
+[INFO   ] DREAMPlaceFPGA - iter:  857, HPWL 7.400487E+06, Overflow [3.709E-01, 1.892E-01, 5.321E-01, 4.399E-01], time 160.990ms
+[INFO   ] DREAMPlaceFPGA - iter:  858, HPWL 7.406127E+06, Overflow [3.685E-01, 1.869E-01, 5.277E-01, 4.303E-01], time 166.658ms
+[INFO   ] DREAMPlaceFPGA - iter:  859, HPWL 7.413311E+06, Overflow [3.656E-01, 1.855E-01, 5.136E-01, 4.172E-01], time 166.737ms
+[INFO   ] DREAMPlaceFPGA - iter:  860, HPWL 7.418602E+06, Overflow [3.630E-01, 1.829E-01, 5.069E-01, 4.038E-01], time 162.362ms
+[INFO   ] DREAMPlaceFPGA - iter:  861, HPWL 7.425167E+06, Overflow [3.597E-01, 1.811E-01, 4.910E-01, 3.915E-01], time 159.284ms
+[INFO   ] DREAMPlaceFPGA - iter:  862, HPWL 7.430385E+06, Overflow [3.567E-01, 1.784E-01, 4.897E-01, 3.788E-01], time 166.459ms
+[INFO   ] DREAMPlaceFPGA - iter:  863, HPWL 7.437092E+06, Overflow [3.538E-01, 1.769E-01, 4.786E-01, 3.668E-01], time 155.789ms
+[INFO   ] DREAMPlaceFPGA - iter:  864, HPWL 7.441404E+06, Overflow [3.516E-01, 1.748E-01, 4.776E-01, 3.533E-01], time 163.392ms
+[INFO   ] DREAMPlaceFPGA - iter:  865, HPWL 7.447464E+06, Overflow [3.487E-01, 1.733E-01, 4.678E-01, 3.460E-01], time 160.551ms
+[INFO   ] DREAMPlaceFPGA - iter:  866, HPWL 7.451284E+06, Overflow [3.461E-01, 1.708E-01, 4.619E-01, 3.358E-01], time 161.017ms
+[INFO   ] DREAMPlaceFPGA - iter:  867, HPWL 7.457506E+06, Overflow [3.428E-01, 1.694E-01, 4.523E-01, 3.247E-01], time 162.295ms
+[INFO   ] DREAMPlaceFPGA - iter:  868, HPWL 7.461565E+06, Overflow [3.400E-01, 1.668E-01, 4.453E-01, 3.130E-01], time 161.371ms
+[INFO   ] DREAMPlaceFPGA - iter:  869, HPWL 7.468196E+06, Overflow [3.371E-01, 1.651E-01, 4.347E-01, 3.035E-01], time 159.346ms
+[INFO   ] DREAMPlaceFPGA - iter:  870, HPWL 7.471717E+06, Overflow [3.345E-01, 1.629E-01, 4.253E-01, 2.914E-01], time 166.947ms
+[INFO   ] DREAMPlaceFPGA - iter:  871, HPWL 7.477699E+06, Overflow [3.321E-01, 1.615E-01, 4.231E-01, 2.807E-01], time 161.565ms
+[INFO   ] DREAMPlaceFPGA - iter:  872, HPWL 7.480436E+06, Overflow [3.298E-01, 1.600E-01, 4.061E-01, 2.706E-01], time 161.283ms
+[INFO   ] DREAMPlaceFPGA - iter:  873, HPWL 7.486424E+06, Overflow [3.272E-01, 1.585E-01, 4.024E-01, 2.596E-01], time 166.476ms
+[INFO   ] DREAMPlaceFPGA - iter:  874, HPWL 7.489569E+06, Overflow [3.247E-01, 1.566E-01, 3.949E-01, 2.499E-01], time 161.582ms
+[INFO   ] DREAMPlaceFPGA - iter:  875, HPWL 7.496098E+06, Overflow [3.216E-01, 1.546E-01, 3.894E-01, 2.392E-01], time 159.906ms
+[INFO   ] DREAMPlaceFPGA - iter:  876, HPWL 7.499143E+06, Overflow [3.187E-01, 1.526E-01, 3.816E-01, 2.340E-01], time 156.367ms
+[INFO   ] DREAMPlaceFPGA - iter:  877, HPWL 7.505665E+06, Overflow [3.153E-01, 1.508E-01, 3.806E-01, 2.242E-01], time 164.818ms
+[INFO   ] DREAMPlaceFPGA - iter:  878, HPWL 7.508120E+06, Overflow [3.127E-01, 1.490E-01, 3.756E-01, 2.141E-01], time 161.345ms
+[INFO   ] DREAMPlaceFPGA - iter:  879, HPWL 7.514394E+06, Overflow [3.096E-01, 1.477E-01, 3.697E-01, 2.069E-01], time 156.405ms
+[INFO   ] DREAMPlaceFPGA - iter:  880, HPWL 7.515706E+06, Overflow [3.075E-01, 1.458E-01, 3.656E-01, 2.022E-01], time 166.783ms
+[INFO   ] DREAMPlaceFPGA - iter:  881, HPWL 7.521838E+06, Overflow [3.044E-01, 1.447E-01, 3.520E-01, 1.929E-01], time 166.075ms
+[INFO   ] DREAMPlaceFPGA - iter:  882, HPWL 7.522767E+06, Overflow [3.024E-01, 1.431E-01, 3.520E-01, 1.875E-01], time 164.866ms
+[INFO   ] DREAMPlaceFPGA - iter:  883, HPWL 7.528728E+06, Overflow [2.991E-01, 1.417E-01, 3.505E-01, 1.801E-01], time 161.661ms
+[INFO   ] DREAMPlaceFPGA - iter:  884, HPWL 7.529019E+06, Overflow [2.969E-01, 1.399E-01, 3.392E-01, 1.739E-01], time 161.001ms
+[INFO   ] DREAMPlaceFPGA - iter:  885, HPWL 7.534871E+06, Overflow [2.937E-01, 1.383E-01, 3.361E-01, 1.690E-01], time 157.527ms
+[INFO   ] DREAMPlaceFPGA - iter:  886, HPWL 7.535078E+06, Overflow [2.913E-01, 1.367E-01, 3.311E-01, 1.641E-01], time 161.591ms
+[INFO   ] DREAMPlaceFPGA - iter:  887, HPWL 7.540858E+06, Overflow [2.883E-01, 1.353E-01, 3.248E-01, 1.607E-01], time 161.598ms
+[INFO   ] DREAMPlaceFPGA - iter:  888, HPWL 7.540420E+06, Overflow [2.859E-01, 1.334E-01, 3.127E-01, 1.559E-01], time 162.530ms
+[INFO   ] DREAMPlaceFPGA - iter:  889, HPWL 7.546004E+06, Overflow [2.831E-01, 1.320E-01, 3.065E-01, 1.514E-01], time 166.293ms
+[INFO   ] DREAMPlaceFPGA - iter:  890, HPWL 7.545431E+06, Overflow [2.807E-01, 1.304E-01, 3.016E-01, 1.474E-01], time 155.349ms
+[INFO   ] DREAMPlaceFPGA - iter:  891, HPWL 7.550864E+06, Overflow [2.777E-01, 1.293E-01, 2.953E-01, 1.448E-01], time 157.415ms
+[INFO   ] DREAMPlaceFPGA - iter:  892, HPWL 7.550127E+06, Overflow [2.754E-01, 1.272E-01, 2.899E-01, 1.414E-01], time 155.491ms
+[INFO   ] DREAMPlaceFPGA - iter:  893, HPWL 7.555738E+06, Overflow [2.725E-01, 1.259E-01, 2.786E-01, 1.373E-01], time 158.995ms
+[INFO   ] DREAMPlaceFPGA - iter:  894, HPWL 7.554959E+06, Overflow [2.702E-01, 1.240E-01, 2.704E-01, 1.340E-01], time 157.195ms
+[INFO   ] DREAMPlaceFPGA - iter:  895, HPWL 7.560413E+06, Overflow [2.673E-01, 1.230E-01, 2.736E-01, 1.287E-01], time 158.447ms
+[INFO   ] DREAMPlaceFPGA - iter:  896, HPWL 7.558586E+06, Overflow [2.650E-01, 1.204E-01, 2.666E-01, 1.244E-01], time 154.829ms
+[INFO   ] DREAMPlaceFPGA - iter:  897, HPWL 7.564172E+06, Overflow [2.619E-01, 1.193E-01, 2.542E-01, 1.197E-01], time 152.002ms
+[INFO   ] DREAMPlaceFPGA - iter:  898, HPWL 7.562383E+06, Overflow [2.597E-01, 1.173E-01, 2.488E-01, 1.164E-01], time 159.497ms
+[INFO   ] DREAMPlaceFPGA - iter:  899, HPWL 7.567836E+06, Overflow [2.567E-01, 1.162E-01, 2.420E-01, 1.130E-01], time 163.873ms
+[INFO   ] DREAMPlaceFPGA - iter:  900, HPWL 7.565812E+06, Overflow [2.544E-01, 1.143E-01, 2.386E-01, 1.097E-01], time 162.053ms
+[INFO   ] DREAMPlaceFPGA - iter:  901, HPWL 7.571099E+06, Overflow [2.517E-01, 1.130E-01, 2.317E-01, 1.073E-01], time 154.035ms
+[INFO   ] DREAMPlaceFPGA - iter:  902, HPWL 7.568893E+06, Overflow [2.494E-01, 1.113E-01, 2.285E-01, 1.044E-01], time 158.823ms
+[INFO   ] DREAMPlaceFPGA - iter:  903, HPWL 7.574468E+06, Overflow [2.468E-01, 1.100E-01, 2.220E-01, 1.017E-01], time 155.751ms
+[INFO   ] DREAMPlaceFPGA - iter:  904, HPWL 7.571875E+06, Overflow [2.444E-01, 1.087E-01, 2.207E-01, 9.840E-02], time 160.434ms
+[INFO   ] DREAMPlaceFPGA - iter:  905, HPWL 7.577294E+06, Overflow [2.416E-01, 1.070E-01, 2.155E-01, 9.435E-02], time 156.348ms
+[INFO   ] DREAMPlaceFPGA - iter:  906, HPWL 7.574522E+06, Overflow [2.392E-01, 1.054E-01, 2.067E-01, 9.312E-02], time 162.031ms
+[INFO   ] DREAMPlaceFPGA - iter:  907, HPWL 7.579896E+06, Overflow [2.365E-01, 1.038E-01, 2.033E-01, 9.146E-02], time 163.781ms
+[INFO   ] DREAMPlaceFPGA - iter:  908, HPWL 7.576836E+06, Overflow [2.342E-01, 1.022E-01, 2.004E-01, 8.875E-02], time 155.468ms
+[INFO   ] DREAMPlaceFPGA - iter:  909, HPWL 7.582061E+06, Overflow [2.317E-01, 1.007E-01, 2.025E-01, 8.626E-02], time 158.883ms
+[INFO   ] DREAMPlaceFPGA - iter:  910, HPWL 7.578770E+06, Overflow [2.292E-01, 9.894E-02, 1.968E-01, 8.515E-02], time 153.633ms
+[INFO   ] DREAMPlaceFPGA - iter:  911, HPWL 7.584064E+06, Overflow [2.263E-01, 9.706E-02, 1.865E-01, 8.352E-02], time 160.352ms
+[INFO   ] DREAMPlaceFPGA - iter:  912, HPWL 7.581009E+06, Overflow [2.237E-01, 9.573E-02, 1.863E-01, 8.152E-02], time 154.208ms
+[INFO   ] DREAMPlaceFPGA - iter:  913, HPWL 7.585998E+06, Overflow [2.208E-01, 9.392E-02, 1.785E-01, 7.925E-02], time 161.246ms
+[INFO   ] DREAMPlaceFPGA - iter:  914, HPWL 7.583114E+06, Overflow [2.186E-01, 9.260E-02, 1.795E-01, 7.694E-02], time 160.118ms
+[INFO   ] DREAMPlaceFPGA - iter:  915, HPWL 7.587591E+06, Overflow [2.159E-01, 9.093E-02, 1.801E-01, 7.557E-02], time 157.727ms
+[INFO   ] DREAMPlaceFPGA - iter:  916, HPWL 7.584525E+06, Overflow [2.137E-01, 8.951E-02, 1.752E-01, 7.499E-02], time 157.452ms
+[INFO   ] DREAMPlaceFPGA - iter:  917, HPWL 7.588844E+06, Overflow [2.109E-01, 8.792E-02, 1.732E-01, 7.379E-02], time 155.710ms
+[INFO   ] DREAMPlaceFPGA - iter:  918, HPWL 7.586051E+06, Overflow [2.087E-01, 8.650E-02, 1.708E-01, 7.258E-02], time 153.128ms
+[INFO   ] DREAMPlaceFPGA - iter:  919, HPWL 7.590578E+06, Overflow [2.061E-01, 8.532E-02, 1.614E-01, 7.163E-02], time 154.986ms
+[INFO   ] DREAMPlaceFPGA - iter:  920, HPWL 7.587782E+06, Overflow [2.039E-01, 8.365E-02, 1.604E-01, 7.064E-02], time 153.181ms
+[INFO   ] DREAMPlaceFPGA - iter:  921, HPWL 7.592288E+06, Overflow [2.013E-01, 8.284E-02, 1.558E-01, 6.987E-02], time 159.387ms
+[INFO   ] DREAMPlaceFPGA - iter:  922, HPWL 7.589500E+06, Overflow [1.989E-01, 8.136E-02, 1.596E-01, 6.924E-02], time 158.688ms
+[INFO   ] DREAMPlaceFPGA - iter:  923, HPWL 7.594118E+06, Overflow [1.962E-01, 8.030E-02, 1.578E-01, 6.855E-02], time 160.832ms
+[INFO   ] DREAMPlaceFPGA - iter:  924, HPWL 7.591440E+06, Overflow [1.937E-01, 7.873E-02, 1.532E-01, 6.784E-02], time 155.217ms
+[INFO   ] DREAMPlaceFPGA - iter:  925, HPWL 7.595523E+06, Overflow [1.910E-01, 7.756E-02, 1.417E-01, 6.713E-02], time 156.463ms
+[INFO   ] DREAMPlaceFPGA - iter:  926, HPWL 7.593039E+06, Overflow [1.885E-01, 7.624E-02, 1.341E-01, 6.614E-02], time 162.895ms
+[INFO   ] DREAMPlaceFPGA - iter:  927, HPWL 7.596520E+06, Overflow [1.859E-01, 7.494E-02, 1.358E-01, 6.547E-02], time 154.461ms
+[INFO   ] DREAMPlaceFPGA - iter:  928, HPWL 7.594104E+06, Overflow [1.835E-01, 7.364E-02, 1.312E-01, 6.508E-02], time 158.132ms
+[INFO   ] DREAMPlaceFPGA - iter:  929, HPWL 7.597101E+06, Overflow [1.810E-01, 7.196E-02, 1.225E-01, 6.441E-02], time 156.978ms
+[INFO   ] DREAMPlaceFPGA - iter:  930, HPWL 7.595126E+06, Overflow [1.785E-01, 7.095E-02, 1.182E-01, 6.375E-02], time 162.450ms
+[INFO   ] DREAMPlaceFPGA - iter:  931, HPWL 7.597506E+06, Overflow [1.760E-01, 6.939E-02, 1.187E-01, 6.324E-02], time 168.783ms
+[INFO   ] DREAMPlaceFPGA - iter:  932, HPWL 7.595700E+06, Overflow [1.736E-01, 6.826E-02, 1.095E-01, 6.284E-02], time 162.863ms
+[INFO   ] DREAMPlaceFPGA - iter:  933, HPWL 7.597538E+06, Overflow [1.712E-01, 6.688E-02, 1.109E-01, 6.242E-02], time 168.073ms
+[INFO   ] DREAMPlaceFPGA - iter:  934, HPWL 7.595352E+06, Overflow [1.689E-01, 6.565E-02, 1.087E-01, 6.198E-02], time 161.419ms
+[INFO   ] DREAMPlaceFPGA - iter:  935, HPWL 7.596610E+06, Overflow [1.664E-01, 6.412E-02, 1.022E-01, 6.154E-02], time 168.399ms
+[INFO   ] DREAMPlaceFPGA - iter:  936, HPWL 7.594296E+06, Overflow [1.641E-01, 6.262E-02, 9.672E-02, 6.114E-02], time 157.177ms
+[INFO   ] DREAMPlaceFPGA - iter:  937, HPWL 7.596020E+06, Overflow [1.616E-01, 6.150E-02, 9.732E-02, 6.078E-02], time 158.080ms
+[INFO   ] DREAMPlaceFPGA - iter:  938, HPWL 7.595388E+06, Overflow [1.593E-01, 6.028E-02, 9.397E-02, 6.047E-02], time 158.895ms
+[INFO   ] DREAMPlaceFPGA - iter:  939, HPWL 7.597808E+06, Overflow [1.568E-01, 5.926E-02, 9.237E-02, 6.018E-02], time 159.299ms
+[INFO   ] DREAMPlaceFPGA - iter:  940, HPWL 7.597794E+06, Overflow [1.543E-01, 5.805E-02, 8.714E-02, 5.993E-02], time 166.012ms
+[INFO   ] DREAMPlaceFPGA - iter:  941, HPWL 7.599088E+06, Overflow [1.521E-01, 5.686E-02, 8.627E-02, 5.968E-02], time 158.603ms
+[INFO   ] DREAMPlaceFPGA - iter:  942, HPWL 7.599370E+06, Overflow [1.497E-01, 5.579E-02, 8.702E-02, 5.946E-02], time 160.471ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 1.930258E+03, area_increment / movable = 0.0173993, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.0143621, area_increment / filler = 0.0822762, area_increment / total_whitespace_area = 0.0317601
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.0206101, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - pin_area_increment_ratio = 0.00918023, pin_area_adjust_stop_ratio = 0.05
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - inflation ratio for movable nodes: avg/max 1.01676/7.74654
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - old total movable nodes area 1.109E+05, filler area 2.346E+04, total movable + filler area 1.344E+05, total_place_area 1.344E+05
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - LUT old movable nodes area 6.720E+04, filler area 0.000E+00, total movable + filler area 6.720E+04, total_place_area 6.720E+04
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - FLOP old movable nodes area 4.374E+04, filler area 2.346E+04, total movable + filler area 6.720E+04, total_place_area 6.720E+04
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - new total movable nodes area 1.129E+05, filler area 2.153E+04, total movable + filler area 1.344E+05, total_place_area 1.344E+05
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - LUT new movable nodes area 6.720E+04, filler area 0.000E+00, total movable + filler area 6.720E+04, total_place_area 6.720E+04
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - FLOP new movable nodes area 4.567E+04, filler area 2.153E+04, total movable + filler area 6.720E+04, total_place_area 6.720E+04
+[INFO   ] DREAMPlaceFPGA - routability optimization round 1: adjust area flags = (1, 1, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter:  943, HPWL 7.600583E+06, Overflow [1.476E-01, 7.482E-02, 8.304E-02, 5.923E-02], time 164.135ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter:  944, HPWL 7.512857E+06, Overflow [1.927E-01, 1.034E-01, 3.509E-01, 4.419E-01], time 168.890ms
+[INFO   ] DREAMPlaceFPGA - iter:  945, HPWL 7.464274E+06, Overflow [2.313E-01, 1.323E-01, 6.028E-01, 5.993E-01], time 157.866ms
+[INFO   ] DREAMPlaceFPGA - iter:  946, HPWL 7.432217E+06, Overflow [2.864E-01, 1.683E-01, 7.582E-01, 7.482E-01], time 161.549ms
+[INFO   ] DREAMPlaceFPGA - iter:  947, HPWL 7.421887E+06, Overflow [3.231E-01, 2.009E-01, 8.241E-01, 7.415E-01], time 162.048ms
+[INFO   ] DREAMPlaceFPGA - iter:  948, HPWL 7.376262E+06, Overflow [3.628E-01, 2.284E-01, 8.582E-01, 8.197E-01], time 173.213ms
+[INFO   ] DREAMPlaceFPGA - iter:  949, HPWL 7.322653E+06, Overflow [3.907E-01, 2.544E-01, 8.797E-01, 8.095E-01], time 163.987ms
+[INFO   ] DREAMPlaceFPGA - iter:  950, HPWL 7.294182E+06, Overflow [4.216E-01, 2.799E-01, 9.030E-01, 8.510E-01], time 161.782ms
+[INFO   ] DREAMPlaceFPGA - iter:  951, HPWL 7.325990E+06, Overflow [4.439E-01, 3.087E-01, 9.289E-01, 8.389E-01], time 164.006ms
+[INFO   ] DREAMPlaceFPGA - iter:  952, HPWL 7.335076E+06, Overflow [4.675E-01, 3.326E-01, 9.444E-01, 8.780E-01], time 157.803ms
+[INFO   ] DREAMPlaceFPGA - iter:  953, HPWL 7.287715E+06, Overflow [4.893E-01, 3.551E-01, 9.526E-01, 8.607E-01], time 159.943ms
+[INFO   ] DREAMPlaceFPGA - iter:  954, HPWL 7.205002E+06, Overflow [5.144E-01, 3.725E-01, 9.558E-01, 8.935E-01], time 161.824ms
+[INFO   ] DREAMPlaceFPGA - iter:  955, HPWL 7.161118E+06, Overflow [5.320E-01, 3.876E-01, 9.568E-01, 8.804E-01], time 166.959ms
+[INFO   ] DREAMPlaceFPGA - iter:  956, HPWL 7.148131E+06, Overflow [5.450E-01, 3.983E-01, 9.600E-01, 9.026E-01], time 160.249ms
+[INFO   ] DREAMPlaceFPGA - iter:  957, HPWL 7.144999E+06, Overflow [5.544E-01, 4.063E-01, 9.605E-01, 8.908E-01], time 164.806ms
+[INFO   ] DREAMPlaceFPGA - iter:  958, HPWL 7.109648E+06, Overflow [5.651E-01, 4.130E-01, 9.618E-01, 9.019E-01], time 158.870ms
+[INFO   ] DREAMPlaceFPGA - iter:  959, HPWL 7.068586E+06, Overflow [5.747E-01, 4.187E-01, 9.630E-01, 8.942E-01], time 158.736ms
+[INFO   ] DREAMPlaceFPGA - iter:  960, HPWL 7.025343E+06, Overflow [5.834E-01, 4.246E-01, 9.641E-01, 8.955E-01], time 163.080ms
+[INFO   ] DREAMPlaceFPGA - iter:  961, HPWL 6.991098E+06, Overflow [5.911E-01, 4.298E-01, 9.616E-01, 8.879E-01], time 162.056ms
+[INFO   ] DREAMPlaceFPGA - iter:  962, HPWL 6.952673E+06, Overflow [5.984E-01, 4.339E-01, 9.589E-01, 8.878E-01], time 162.662ms
+[INFO   ] DREAMPlaceFPGA - iter:  963, HPWL 6.919064E+06, Overflow [6.046E-01, 4.373E-01, 9.636E-01, 8.907E-01], time 159.960ms
+[INFO   ] DREAMPlaceFPGA - iter:  964, HPWL 6.883469E+06, Overflow [6.096E-01, 4.394E-01, 9.624E-01, 8.918E-01], time 160.282ms
+[INFO   ] DREAMPlaceFPGA - iter:  965, HPWL 6.853411E+06, Overflow [6.142E-01, 4.405E-01, 9.642E-01, 8.888E-01], time 161.563ms
+[INFO   ] DREAMPlaceFPGA - iter:  966, HPWL 6.823187E+06, Overflow [6.174E-01, 4.396E-01, 9.665E-01, 8.900E-01], time 157.136ms
+[INFO   ] DREAMPlaceFPGA - iter:  967, HPWL 6.797338E+06, Overflow [6.194E-01, 4.376E-01, 9.665E-01, 8.869E-01], time 156.112ms
+[INFO   ] DREAMPlaceFPGA - iter:  968, HPWL 6.770518E+06, Overflow [6.199E-01, 4.347E-01, 9.692E-01, 8.873E-01], time 162.313ms
+[INFO   ] DREAMPlaceFPGA - iter:  969, HPWL 6.746022E+06, Overflow [6.194E-01, 4.306E-01, 9.697E-01, 8.894E-01], time 159.547ms
+[INFO   ] DREAMPlaceFPGA - iter:  970, HPWL 6.719674E+06, Overflow [6.184E-01, 4.258E-01, 9.699E-01, 8.981E-01], time 156.884ms
+[INFO   ] DREAMPlaceFPGA - iter:  971, HPWL 6.696319E+06, Overflow [6.155E-01, 4.208E-01, 9.675E-01, 8.928E-01], time 162.381ms
+[INFO   ] DREAMPlaceFPGA - iter:  972, HPWL 6.672374E+06, Overflow [6.118E-01, 4.152E-01, 9.650E-01, 8.925E-01], time 161.650ms
+[INFO   ] DREAMPlaceFPGA - iter:  973, HPWL 6.654605E+06, Overflow [6.071E-01, 4.096E-01, 9.678E-01, 8.886E-01], time 161.751ms
+[INFO   ] DREAMPlaceFPGA - iter:  974, HPWL 6.639228E+06, Overflow [6.017E-01, 4.042E-01, 9.683E-01, 8.872E-01], time 157.963ms
+[INFO   ] DREAMPlaceFPGA - iter:  975, HPWL 6.631339E+06, Overflow [5.954E-01, 3.983E-01, 9.651E-01, 8.850E-01], time 160.210ms
+[INFO   ] DREAMPlaceFPGA - iter:  976, HPWL 6.627110E+06, Overflow [5.890E-01, 3.933E-01, 9.626E-01, 8.837E-01], time 159.630ms
+[INFO   ] DREAMPlaceFPGA - iter:  977, HPWL 6.629620E+06, Overflow [5.824E-01, 3.891E-01, 9.614E-01, 8.839E-01], time 164.633ms
+[INFO   ] DREAMPlaceFPGA - iter:  978, HPWL 6.633962E+06, Overflow [5.764E-01, 3.859E-01, 9.617E-01, 8.867E-01], time 157.954ms
+[INFO   ] DREAMPlaceFPGA - iter:  979, HPWL 6.641899E+06, Overflow [5.711E-01, 3.827E-01, 9.605E-01, 8.774E-01], time 159.381ms
+[INFO   ] DREAMPlaceFPGA - iter:  980, HPWL 6.648899E+06, Overflow [5.663E-01, 3.800E-01, 9.644E-01, 8.795E-01], time 155.023ms
+[INFO   ] DREAMPlaceFPGA - iter:  981, HPWL 6.658166E+06, Overflow [5.625E-01, 3.779E-01, 9.685E-01, 8.741E-01], time 160.775ms
+[INFO   ] DREAMPlaceFPGA - iter:  982, HPWL 6.665377E+06, Overflow [5.595E-01, 3.761E-01, 9.704E-01, 8.746E-01], time 163.531ms
+[INFO   ] DREAMPlaceFPGA - iter:  983, HPWL 6.673755E+06, Overflow [5.577E-01, 3.748E-01, 9.718E-01, 8.703E-01], time 158.621ms
+[INFO   ] DREAMPlaceFPGA - iter:  984, HPWL 6.680104E+06, Overflow [5.560E-01, 3.723E-01, 9.720E-01, 8.785E-01], time 157.166ms
+[INFO   ] DREAMPlaceFPGA - iter:  985, HPWL 6.688034E+06, Overflow [5.545E-01, 3.702E-01, 9.750E-01, 8.750E-01], time 157.905ms
+[INFO   ] DREAMPlaceFPGA - iter:  986, HPWL 6.694700E+06, Overflow [5.536E-01, 3.680E-01, 9.726E-01, 8.805E-01], time 162.978ms
+[INFO   ] DREAMPlaceFPGA - iter:  987, HPWL 6.701588E+06, Overflow [5.526E-01, 3.664E-01, 9.731E-01, 8.826E-01], time 166.026ms
+[INFO   ] DREAMPlaceFPGA - iter:  988, HPWL 6.706570E+06, Overflow [5.521E-01, 3.647E-01, 9.715E-01, 8.837E-01], time 160.871ms
+[INFO   ] DREAMPlaceFPGA - iter:  989, HPWL 6.711808E+06, Overflow [5.513E-01, 3.630E-01, 9.699E-01, 8.823E-01], time 170.505ms
+[INFO   ] DREAMPlaceFPGA - iter:  990, HPWL 6.715105E+06, Overflow [5.502E-01, 3.612E-01, 9.704E-01, 8.831E-01], time 159.195ms
+[INFO   ] DREAMPlaceFPGA - iter:  991, HPWL 6.718665E+06, Overflow [5.489E-01, 3.586E-01, 9.704E-01, 8.842E-01], time 158.767ms
+[INFO   ] DREAMPlaceFPGA - iter:  992, HPWL 6.720582E+06, Overflow [5.474E-01, 3.568E-01, 9.703E-01, 8.831E-01], time 156.252ms
+[INFO   ] DREAMPlaceFPGA - iter:  993, HPWL 6.723056E+06, Overflow [5.460E-01, 3.553E-01, 9.703E-01, 8.813E-01], time 155.735ms
+[INFO   ] DREAMPlaceFPGA - iter:  994, HPWL 6.724204E+06, Overflow [5.445E-01, 3.544E-01, 9.712E-01, 8.806E-01], time 159.494ms
+[INFO   ] DREAMPlaceFPGA - iter:  995, HPWL 6.725849E+06, Overflow [5.429E-01, 3.527E-01, 9.714E-01, 8.814E-01], time 158.360ms
+[INFO   ] DREAMPlaceFPGA - iter:  996, HPWL 6.727386E+06, Overflow [5.412E-01, 3.514E-01, 9.707E-01, 8.838E-01], time 162.743ms
+[INFO   ] DREAMPlaceFPGA - iter:  997, HPWL 6.730656E+06, Overflow [5.393E-01, 3.495E-01, 9.706E-01, 8.846E-01], time 159.998ms
+[INFO   ] DREAMPlaceFPGA - iter:  998, HPWL 6.734197E+06, Overflow [5.372E-01, 3.476E-01, 9.694E-01, 8.820E-01], time 158.955ms
+[INFO   ] DREAMPlaceFPGA - iter:  999, HPWL 6.739534E+06, Overflow [5.346E-01, 3.449E-01, 9.682E-01, 8.803E-01], time 156.205ms
+[INFO   ] DREAMPlaceFPGA - iter: 1000, HPWL 6.745064E+06, Overflow [5.319E-01, 3.425E-01, 9.676E-01, 8.768E-01], time 162.566ms
+[INFO   ] DREAMPlaceFPGA - iter: 1001, HPWL 6.751951E+06, Overflow [5.294E-01, 3.395E-01, 9.660E-01, 8.754E-01], time 164.521ms
+[INFO   ] DREAMPlaceFPGA - iter: 1002, HPWL 6.758506E+06, Overflow [5.270E-01, 3.368E-01, 9.653E-01, 8.718E-01], time 161.915ms
+[INFO   ] DREAMPlaceFPGA - iter: 1003, HPWL 6.766403E+06, Overflow [5.246E-01, 3.338E-01, 9.638E-01, 8.702E-01], time 167.600ms
+[INFO   ] DREAMPlaceFPGA - iter: 1004, HPWL 6.774258E+06, Overflow [5.223E-01, 3.307E-01, 9.620E-01, 8.692E-01], time 155.888ms
+[INFO   ] DREAMPlaceFPGA - iter: 1005, HPWL 6.783444E+06, Overflow [5.201E-01, 3.282E-01, 9.590E-01, 8.697E-01], time 161.132ms
+[INFO   ] DREAMPlaceFPGA - iter: 1006, HPWL 6.792516E+06, Overflow [5.180E-01, 3.257E-01, 9.569E-01, 8.678E-01], time 158.063ms
+[INFO   ] DREAMPlaceFPGA - iter: 1007, HPWL 6.802536E+06, Overflow [5.162E-01, 3.235E-01, 9.557E-01, 8.675E-01], time 163.858ms
+[INFO   ] DREAMPlaceFPGA - iter: 1008, HPWL 6.812192E+06, Overflow [5.142E-01, 3.216E-01, 9.557E-01, 8.652E-01], time 164.634ms
+[INFO   ] DREAMPlaceFPGA - iter: 1009, HPWL 6.822682E+06, Overflow [5.123E-01, 3.194E-01, 9.557E-01, 8.640E-01], time 161.275ms
+[INFO   ] DREAMPlaceFPGA - iter: 1010, HPWL 6.833108E+06, Overflow [5.103E-01, 3.172E-01, 9.548E-01, 8.606E-01], time 161.358ms
+[INFO   ] DREAMPlaceFPGA - iter: 1011, HPWL 6.843798E+06, Overflow [5.086E-01, 3.148E-01, 9.538E-01, 8.603E-01], time 163.328ms
+[INFO   ] DREAMPlaceFPGA - iter: 1012, HPWL 6.854068E+06, Overflow [5.069E-01, 3.132E-01, 9.520E-01, 8.585E-01], time 156.450ms
+[INFO   ] DREAMPlaceFPGA - iter: 1013, HPWL 6.864332E+06, Overflow [5.055E-01, 3.115E-01, 9.497E-01, 8.565E-01], time 165.360ms
+[INFO   ] DREAMPlaceFPGA - iter: 1014, HPWL 6.874242E+06, Overflow [5.041E-01, 3.100E-01, 9.451E-01, 8.537E-01], time 160.642ms
+[INFO   ] DREAMPlaceFPGA - iter: 1015, HPWL 6.884654E+06, Overflow [5.026E-01, 3.085E-01, 9.439E-01, 8.496E-01], time 158.638ms
+[INFO   ] DREAMPlaceFPGA - iter: 1016, HPWL 6.894971E+06, Overflow [5.007E-01, 3.065E-01, 9.388E-01, 8.468E-01], time 160.682ms
+[INFO   ] DREAMPlaceFPGA - iter: 1017, HPWL 6.905634E+06, Overflow [4.990E-01, 3.043E-01, 9.357E-01, 8.452E-01], time 158.190ms
+[INFO   ] DREAMPlaceFPGA - iter: 1018, HPWL 6.916348E+06, Overflow [4.968E-01, 3.018E-01, 9.307E-01, 8.459E-01], time 160.455ms
+[INFO   ] DREAMPlaceFPGA - iter: 1019, HPWL 6.926856E+06, Overflow [4.948E-01, 2.998E-01, 9.249E-01, 8.432E-01], time 159.971ms
+[INFO   ] DREAMPlaceFPGA - iter: 1020, HPWL 6.937314E+06, Overflow [4.929E-01, 2.980E-01, 9.208E-01, 8.435E-01], time 164.616ms
+[INFO   ] DREAMPlaceFPGA - iter: 1021, HPWL 6.947476E+06, Overflow [4.912E-01, 2.964E-01, 9.114E-01, 8.412E-01], time 160.512ms
+[INFO   ] DREAMPlaceFPGA - iter: 1022, HPWL 6.957514E+06, Overflow [4.894E-01, 2.947E-01, 9.060E-01, 8.419E-01], time 163.579ms
+[INFO   ] DREAMPlaceFPGA - iter: 1023, HPWL 6.968477E+06, Overflow [4.874E-01, 2.926E-01, 9.008E-01, 8.404E-01], time 162.024ms
+[INFO   ] DREAMPlaceFPGA - iter: 1024, HPWL 6.978670E+06, Overflow [4.854E-01, 2.909E-01, 8.968E-01, 8.384E-01], time 157.222ms
+[INFO   ] DREAMPlaceFPGA - iter: 1025, HPWL 6.989934E+06, Overflow [4.832E-01, 2.890E-01, 8.880E-01, 8.362E-01], time 160.275ms
+[INFO   ] DREAMPlaceFPGA - iter: 1026, HPWL 7.000386E+06, Overflow [4.813E-01, 2.871E-01, 8.885E-01, 8.331E-01], time 162.708ms
+[INFO   ] DREAMPlaceFPGA - iter: 1027, HPWL 7.011488E+06, Overflow [4.795E-01, 2.851E-01, 8.855E-01, 8.301E-01], time 160.759ms
+[INFO   ] DREAMPlaceFPGA - iter: 1028, HPWL 7.021390E+06, Overflow [4.779E-01, 2.836E-01, 8.814E-01, 8.247E-01], time 161.387ms
+[INFO   ] DREAMPlaceFPGA - iter: 1029, HPWL 7.032844E+06, Overflow [4.763E-01, 2.814E-01, 8.776E-01, 8.201E-01], time 162.653ms
+[INFO   ] DREAMPlaceFPGA - iter: 1030, HPWL 7.043488E+06, Overflow [4.744E-01, 2.796E-01, 8.756E-01, 8.155E-01], time 160.592ms
+[INFO   ] DREAMPlaceFPGA - iter: 1031, HPWL 7.054968E+06, Overflow [4.722E-01, 2.779E-01, 8.697E-01, 8.118E-01], time 165.601ms
+[INFO   ] DREAMPlaceFPGA - iter: 1032, HPWL 7.065680E+06, Overflow [4.702E-01, 2.756E-01, 8.683E-01, 8.092E-01], time 163.061ms
+[INFO   ] DREAMPlaceFPGA - iter: 1033, HPWL 7.076778E+06, Overflow [4.682E-01, 2.734E-01, 8.626E-01, 8.046E-01], time 161.202ms
+[INFO   ] DREAMPlaceFPGA - iter: 1034, HPWL 7.086538E+06, Overflow [4.663E-01, 2.715E-01, 8.589E-01, 8.028E-01], time 160.666ms
+[INFO   ] DREAMPlaceFPGA - iter: 1035, HPWL 7.097280E+06, Overflow [4.642E-01, 2.693E-01, 8.577E-01, 7.979E-01], time 160.597ms
+[INFO   ] DREAMPlaceFPGA - iter: 1036, HPWL 7.106898E+06, Overflow [4.623E-01, 2.672E-01, 8.514E-01, 7.971E-01], time 158.380ms
+[INFO   ] DREAMPlaceFPGA - iter: 1037, HPWL 7.117703E+06, Overflow [4.604E-01, 2.652E-01, 8.384E-01, 7.905E-01], time 162.112ms
+[INFO   ] DREAMPlaceFPGA - iter: 1038, HPWL 7.127656E+06, Overflow [4.586E-01, 2.636E-01, 8.328E-01, 7.911E-01], time 163.104ms
+[INFO   ] DREAMPlaceFPGA - iter: 1039, HPWL 7.138226E+06, Overflow [4.563E-01, 2.615E-01, 8.258E-01, 7.829E-01], time 157.232ms
+[INFO   ] DREAMPlaceFPGA - iter: 1040, HPWL 7.147587E+06, Overflow [4.538E-01, 2.596E-01, 8.189E-01, 7.824E-01], time 158.737ms
+[INFO   ] DREAMPlaceFPGA - iter: 1041, HPWL 7.158432E+06, Overflow [4.516E-01, 2.573E-01, 8.125E-01, 7.729E-01], time 161.670ms
+[INFO   ] DREAMPlaceFPGA - iter: 1042, HPWL 7.167810E+06, Overflow [4.497E-01, 2.558E-01, 8.009E-01, 7.698E-01], time 167.680ms
+[INFO   ] DREAMPlaceFPGA - iter: 1043, HPWL 7.177956E+06, Overflow [4.475E-01, 2.542E-01, 7.958E-01, 7.611E-01], time 160.450ms
+[INFO   ] DREAMPlaceFPGA - iter: 1044, HPWL 7.187435E+06, Overflow [4.459E-01, 2.527E-01, 7.841E-01, 7.550E-01], time 159.044ms
+[INFO   ] DREAMPlaceFPGA - iter: 1045, HPWL 7.197972E+06, Overflow [4.438E-01, 2.512E-01, 7.826E-01, 7.461E-01], time 163.208ms
+[INFO   ] DREAMPlaceFPGA - iter: 1046, HPWL 7.207668E+06, Overflow [4.420E-01, 2.499E-01, 7.677E-01, 7.381E-01], time 162.042ms
+[INFO   ] DREAMPlaceFPGA - iter: 1047, HPWL 7.218317E+06, Overflow [4.398E-01, 2.475E-01, 7.642E-01, 7.288E-01], time 160.249ms
+[INFO   ] DREAMPlaceFPGA - iter: 1048, HPWL 7.228438E+06, Overflow [4.374E-01, 2.457E-01, 7.515E-01, 7.201E-01], time 159.801ms
+[INFO   ] DREAMPlaceFPGA - iter: 1049, HPWL 7.239150E+06, Overflow [4.349E-01, 2.435E-01, 7.480E-01, 7.103E-01], time 172.118ms
+[INFO   ] DREAMPlaceFPGA - iter: 1050, HPWL 7.249090E+06, Overflow [4.329E-01, 2.418E-01, 7.351E-01, 7.030E-01], time 159.950ms
+[INFO   ] DREAMPlaceFPGA - iter: 1051, HPWL 7.258962E+06, Overflow [4.310E-01, 2.398E-01, 7.380E-01, 6.924E-01], time 163.699ms
+[INFO   ] DREAMPlaceFPGA - iter: 1052, HPWL 7.268280E+06, Overflow [4.286E-01, 2.381E-01, 7.220E-01, 6.863E-01], time 176.422ms
+[INFO   ] DREAMPlaceFPGA - iter: 1053, HPWL 7.278228E+06, Overflow [4.261E-01, 2.360E-01, 7.240E-01, 6.767E-01], time 163.662ms
+[INFO   ] DREAMPlaceFPGA - iter: 1054, HPWL 7.288380E+06, Overflow [4.236E-01, 2.338E-01, 7.108E-01, 6.669E-01], time 156.309ms
+[INFO   ] DREAMPlaceFPGA - iter: 1055, HPWL 7.297840E+06, Overflow [4.215E-01, 2.317E-01, 7.093E-01, 6.573E-01], time 157.728ms
+[INFO   ] DREAMPlaceFPGA - iter: 1056, HPWL 7.307493E+06, Overflow [4.188E-01, 2.303E-01, 6.958E-01, 6.456E-01], time 163.183ms
+[INFO   ] DREAMPlaceFPGA - iter: 1057, HPWL 7.316609E+06, Overflow [4.165E-01, 2.283E-01, 6.884E-01, 6.376E-01], time 157.383ms
+[INFO   ] DREAMPlaceFPGA - iter: 1058, HPWL 7.325882E+06, Overflow [4.139E-01, 2.262E-01, 6.826E-01, 6.266E-01], time 165.524ms
+[INFO   ] DREAMPlaceFPGA - iter: 1059, HPWL 7.334680E+06, Overflow [4.116E-01, 2.242E-01, 6.757E-01, 6.227E-01], time 162.859ms
+[INFO   ] DREAMPlaceFPGA - iter: 1060, HPWL 7.343839E+06, Overflow [4.093E-01, 2.223E-01, 6.733E-01, 6.107E-01], time 157.160ms
+[INFO   ] DREAMPlaceFPGA - iter: 1061, HPWL 7.352828E+06, Overflow [4.069E-01, 2.207E-01, 6.603E-01, 6.033E-01], time 161.012ms
+[INFO   ] DREAMPlaceFPGA - iter: 1062, HPWL 7.361572E+06, Overflow [4.044E-01, 2.187E-01, 6.532E-01, 5.908E-01], time 158.772ms
+[INFO   ] DREAMPlaceFPGA - iter: 1063, HPWL 7.370878E+06, Overflow [4.021E-01, 2.165E-01, 6.416E-01, 5.847E-01], time 165.621ms
+[INFO   ] DREAMPlaceFPGA - iter: 1064, HPWL 7.379277E+06, Overflow [3.998E-01, 2.147E-01, 6.387E-01, 5.744E-01], time 158.859ms
+[INFO   ] DREAMPlaceFPGA - iter: 1065, HPWL 7.388137E+06, Overflow [3.974E-01, 2.128E-01, 6.213E-01, 5.661E-01], time 158.054ms
+[INFO   ] DREAMPlaceFPGA - iter: 1066, HPWL 7.396385E+06, Overflow [3.949E-01, 2.102E-01, 6.162E-01, 5.561E-01], time 160.477ms
+[INFO   ] DREAMPlaceFPGA - iter: 1067, HPWL 7.405318E+06, Overflow [3.923E-01, 2.079E-01, 6.014E-01, 5.405E-01], time 161.246ms
+[INFO   ] DREAMPlaceFPGA - iter: 1068, HPWL 7.413468E+06, Overflow [3.897E-01, 2.060E-01, 6.001E-01, 5.277E-01], time 160.468ms
+[INFO   ] DREAMPlaceFPGA - iter: 1069, HPWL 7.422134E+06, Overflow [3.872E-01, 2.042E-01, 5.846E-01, 5.149E-01], time 159.742ms
+[INFO   ] DREAMPlaceFPGA - iter: 1070, HPWL 7.429806E+06, Overflow [3.845E-01, 2.028E-01, 5.814E-01, 5.054E-01], time 161.206ms
+[INFO   ] DREAMPlaceFPGA - iter: 1071, HPWL 7.438518E+06, Overflow [3.814E-01, 2.006E-01, 5.704E-01, 4.936E-01], time 157.265ms
+[INFO   ] DREAMPlaceFPGA - iter: 1072, HPWL 7.446052E+06, Overflow [3.784E-01, 1.986E-01, 5.675E-01, 4.842E-01], time 183.134ms
+[INFO   ] DREAMPlaceFPGA - iter: 1073, HPWL 7.454704E+06, Overflow [3.754E-01, 1.965E-01, 5.544E-01, 4.693E-01], time 368.412ms
+[INFO   ] DREAMPlaceFPGA - iter: 1074, HPWL 7.461784E+06, Overflow [3.730E-01, 1.944E-01, 5.504E-01, 4.643E-01], time 197.899ms
+[INFO   ] DREAMPlaceFPGA - iter: 1075, HPWL 7.470206E+06, Overflow [3.705E-01, 1.926E-01, 5.333E-01, 4.459E-01], time 186.030ms
+[INFO   ] DREAMPlaceFPGA - iter: 1076, HPWL 7.476866E+06, Overflow [3.681E-01, 1.907E-01, 5.271E-01, 4.393E-01], time 166.596ms
+[INFO   ] DREAMPlaceFPGA - iter: 1077, HPWL 7.485104E+06, Overflow [3.657E-01, 1.890E-01, 5.171E-01, 4.210E-01], time 180.012ms
+[INFO   ] DREAMPlaceFPGA - iter: 1078, HPWL 7.491914E+06, Overflow [3.633E-01, 1.871E-01, 5.163E-01, 4.150E-01], time 165.617ms
+[INFO   ] DREAMPlaceFPGA - iter: 1079, HPWL 7.500481E+06, Overflow [3.608E-01, 1.855E-01, 5.025E-01, 3.963E-01], time 163.265ms
+[INFO   ] DREAMPlaceFPGA - iter: 1080, HPWL 7.507507E+06, Overflow [3.579E-01, 1.831E-01, 4.996E-01, 3.865E-01], time 163.974ms
+[INFO   ] DREAMPlaceFPGA - iter: 1081, HPWL 7.515922E+06, Overflow [3.547E-01, 1.811E-01, 4.821E-01, 3.693E-01], time 172.644ms
+[INFO   ] DREAMPlaceFPGA - iter: 1082, HPWL 7.522709E+06, Overflow [3.518E-01, 1.789E-01, 4.808E-01, 3.613E-01], time 163.548ms
+[INFO   ] DREAMPlaceFPGA - iter: 1083, HPWL 7.530624E+06, Overflow [3.489E-01, 1.770E-01, 4.703E-01, 3.494E-01], time 164.841ms
+[INFO   ] DREAMPlaceFPGA - iter: 1084, HPWL 7.536676E+06, Overflow [3.461E-01, 1.756E-01, 4.615E-01, 3.385E-01], time 161.759ms
+[INFO   ] DREAMPlaceFPGA - iter: 1085, HPWL 7.544023E+06, Overflow [3.431E-01, 1.732E-01, 4.520E-01, 3.256E-01], time 158.690ms
+[INFO   ] DREAMPlaceFPGA - iter: 1086, HPWL 7.549628E+06, Overflow [3.402E-01, 1.717E-01, 4.464E-01, 3.155E-01], time 167.027ms
+[INFO   ] DREAMPlaceFPGA - iter: 1087, HPWL 7.556998E+06, Overflow [3.378E-01, 1.698E-01, 4.364E-01, 3.034E-01], time 161.658ms
+[INFO   ] DREAMPlaceFPGA - iter: 1088, HPWL 7.562476E+06, Overflow [3.351E-01, 1.681E-01, 4.324E-01, 2.941E-01], time 157.546ms
+[INFO   ] DREAMPlaceFPGA - iter: 1089, HPWL 7.569386E+06, Overflow [3.324E-01, 1.664E-01, 4.256E-01, 2.839E-01], time 163.440ms
+[INFO   ] DREAMPlaceFPGA - iter: 1090, HPWL 7.574838E+06, Overflow [3.298E-01, 1.647E-01, 4.142E-01, 2.740E-01], time 161.669ms
+[INFO   ] DREAMPlaceFPGA - iter: 1091, HPWL 7.581738E+06, Overflow [3.271E-01, 1.626E-01, 4.071E-01, 2.640E-01], time 156.011ms
+[INFO   ] DREAMPlaceFPGA - iter: 1092, HPWL 7.587092E+06, Overflow [3.243E-01, 1.611E-01, 4.042E-01, 2.532E-01], time 160.098ms
+[INFO   ] DREAMPlaceFPGA - iter: 1093, HPWL 7.593682E+06, Overflow [3.216E-01, 1.591E-01, 4.017E-01, 2.424E-01], time 168.320ms
+[INFO   ] DREAMPlaceFPGA - iter: 1094, HPWL 7.598657E+06, Overflow [3.190E-01, 1.580E-01, 3.873E-01, 2.339E-01], time 163.166ms
+[INFO   ] DREAMPlaceFPGA - iter: 1095, HPWL 7.604765E+06, Overflow [3.165E-01, 1.560E-01, 3.803E-01, 2.231E-01], time 162.424ms
+[INFO   ] DREAMPlaceFPGA - iter: 1096, HPWL 7.609343E+06, Overflow [3.138E-01, 1.548E-01, 3.805E-01, 2.159E-01], time 158.329ms
+[INFO   ] DREAMPlaceFPGA - iter: 1097, HPWL 7.614985E+06, Overflow [3.109E-01, 1.526E-01, 3.758E-01, 2.088E-01], time 157.368ms
+[INFO   ] DREAMPlaceFPGA - iter: 1098, HPWL 7.619157E+06, Overflow [3.080E-01, 1.510E-01, 3.690E-01, 2.008E-01], time 156.650ms
+[INFO   ] DREAMPlaceFPGA - iter: 1099, HPWL 7.624528E+06, Overflow [3.052E-01, 1.491E-01, 3.603E-01, 1.942E-01], time 163.648ms
+[INFO   ] DREAMPlaceFPGA - iter: 1100, HPWL 7.628658E+06, Overflow [3.028E-01, 1.479E-01, 3.576E-01, 1.888E-01], time 162.607ms
+[INFO   ] DREAMPlaceFPGA - iter: 1101, HPWL 7.633832E+06, Overflow [3.000E-01, 1.462E-01, 3.534E-01, 1.824E-01], time 161.834ms
+[INFO   ] DREAMPlaceFPGA - iter: 1102, HPWL 7.637694E+06, Overflow [2.973E-01, 1.451E-01, 3.464E-01, 1.779E-01], time 158.919ms
+[INFO   ] DREAMPlaceFPGA - iter: 1103, HPWL 7.642827E+06, Overflow [2.946E-01, 1.431E-01, 3.384E-01, 1.716E-01], time 165.259ms
+[INFO   ] DREAMPlaceFPGA - iter: 1104, HPWL 7.646678E+06, Overflow [2.917E-01, 1.414E-01, 3.325E-01, 1.666E-01], time 158.128ms
+[INFO   ] DREAMPlaceFPGA - iter: 1105, HPWL 7.651688E+06, Overflow [2.890E-01, 1.393E-01, 3.250E-01, 1.616E-01], time 160.183ms
+[INFO   ] DREAMPlaceFPGA - iter: 1106, HPWL 7.655103E+06, Overflow [2.864E-01, 1.379E-01, 3.128E-01, 1.562E-01], time 156.219ms
+[INFO   ] DREAMPlaceFPGA - iter: 1107, HPWL 7.659356E+06, Overflow [2.837E-01, 1.359E-01, 3.062E-01, 1.503E-01], time 159.930ms
+[INFO   ] DREAMPlaceFPGA - iter: 1108, HPWL 7.662734E+06, Overflow [2.809E-01, 1.346E-01, 3.044E-01, 1.443E-01], time 156.886ms
+[INFO   ] DREAMPlaceFPGA - iter: 1109, HPWL 7.667050E+06, Overflow [2.781E-01, 1.327E-01, 2.978E-01, 1.397E-01], time 161.528ms
+[INFO   ] DREAMPlaceFPGA - iter: 1110, HPWL 7.670443E+06, Overflow [2.752E-01, 1.312E-01, 2.860E-01, 1.366E-01], time 162.154ms
+[INFO   ] DREAMPlaceFPGA - iter: 1111, HPWL 7.674656E+06, Overflow [2.725E-01, 1.294E-01, 2.833E-01, 1.324E-01], time 164.044ms
+[INFO   ] DREAMPlaceFPGA - iter: 1112, HPWL 7.677858E+06, Overflow [2.699E-01, 1.276E-01, 2.750E-01, 1.289E-01], time 159.891ms
+[INFO   ] DREAMPlaceFPGA - iter: 1113, HPWL 7.681698E+06, Overflow [2.673E-01, 1.257E-01, 2.719E-01, 1.247E-01], time 160.364ms
+[INFO   ] DREAMPlaceFPGA - iter: 1114, HPWL 7.684638E+06, Overflow [2.648E-01, 1.239E-01, 2.692E-01, 1.205E-01], time 156.897ms
+[INFO   ] DREAMPlaceFPGA - iter: 1115, HPWL 7.688356E+06, Overflow [2.619E-01, 1.226E-01, 2.591E-01, 1.167E-01], time 165.597ms
+[INFO   ] DREAMPlaceFPGA - iter: 1116, HPWL 7.691390E+06, Overflow [2.593E-01, 1.208E-01, 2.504E-01, 1.136E-01], time 161.354ms
+[INFO   ] DREAMPlaceFPGA - iter: 1117, HPWL 7.695082E+06, Overflow [2.562E-01, 1.192E-01, 2.402E-01, 1.091E-01], time 159.976ms
+[INFO   ] DREAMPlaceFPGA - iter: 1118, HPWL 7.697830E+06, Overflow [2.538E-01, 1.175E-01, 2.368E-01, 1.053E-01], time 163.146ms
+[INFO   ] DREAMPlaceFPGA - iter: 1119, HPWL 7.701424E+06, Overflow [2.506E-01, 1.159E-01, 2.286E-01, 1.019E-01], time 164.140ms
+[INFO   ] DREAMPlaceFPGA - iter: 1120, HPWL 7.703914E+06, Overflow [2.481E-01, 1.147E-01, 2.296E-01, 9.840E-02], time 161.350ms
+[INFO   ] DREAMPlaceFPGA - iter: 1121, HPWL 7.707362E+06, Overflow [2.451E-01, 1.131E-01, 2.228E-01, 9.604E-02], time 162.362ms
+[INFO   ] DREAMPlaceFPGA - iter: 1122, HPWL 7.709684E+06, Overflow [2.426E-01, 1.116E-01, 2.173E-01, 9.375E-02], time 163.028ms
+[INFO   ] DREAMPlaceFPGA - iter: 1123, HPWL 7.712854E+06, Overflow [2.399E-01, 1.099E-01, 2.132E-01, 9.119E-02], time 159.811ms
+[INFO   ] DREAMPlaceFPGA - iter: 1124, HPWL 7.714958E+06, Overflow [2.375E-01, 1.086E-01, 2.024E-01, 8.891E-02], time 161.119ms
+[INFO   ] DREAMPlaceFPGA - iter: 1125, HPWL 7.718014E+06, Overflow [2.348E-01, 1.070E-01, 1.960E-01, 8.636E-02], time 166.228ms
+[INFO   ] DREAMPlaceFPGA - iter: 1126, HPWL 7.720149E+06, Overflow [2.322E-01, 1.056E-01, 1.935E-01, 8.391E-02], time 161.434ms
+[INFO   ] DREAMPlaceFPGA - iter: 1127, HPWL 7.723212E+06, Overflow [2.296E-01, 1.036E-01, 1.902E-01, 8.148E-02], time 157.880ms
+[INFO   ] DREAMPlaceFPGA - iter: 1128, HPWL 7.725140E+06, Overflow [2.270E-01, 1.022E-01, 1.859E-01, 7.929E-02], time 157.907ms
+[INFO   ] DREAMPlaceFPGA - iter: 1129, HPWL 7.728129E+06, Overflow [2.242E-01, 1.008E-01, 1.794E-01, 7.793E-02], time 160.872ms
+[INFO   ] DREAMPlaceFPGA - iter: 1130, HPWL 7.729836E+06, Overflow [2.216E-01, 9.945E-02, 1.793E-01, 7.609E-02], time 159.116ms
+[INFO   ] DREAMPlaceFPGA - iter: 1131, HPWL 7.732455E+06, Overflow [2.191E-01, 9.782E-02, 1.751E-01, 7.391E-02], time 156.644ms
+[INFO   ] DREAMPlaceFPGA - iter: 1132, HPWL 7.734137E+06, Overflow [2.166E-01, 9.630E-02, 1.679E-01, 7.233E-02], time 162.758ms
+[INFO   ] DREAMPlaceFPGA - iter: 1133, HPWL 7.736926E+06, Overflow [2.140E-01, 9.490E-02, 1.678E-01, 7.144E-02], time 164.958ms
+[INFO   ] DREAMPlaceFPGA - iter: 1134, HPWL 7.738599E+06, Overflow [2.115E-01, 9.363E-02, 1.630E-01, 7.068E-02], time 159.969ms
+[INFO   ] DREAMPlaceFPGA - iter: 1135, HPWL 7.741146E+06, Overflow [2.089E-01, 9.228E-02, 1.612E-01, 6.938E-02], time 157.429ms
+[INFO   ] DREAMPlaceFPGA - iter: 1136, HPWL 7.742788E+06, Overflow [2.063E-01, 9.097E-02, 1.585E-01, 6.788E-02], time 159.604ms
+[INFO   ] DREAMPlaceFPGA - iter: 1137, HPWL 7.745069E+06, Overflow [2.037E-01, 8.976E-02, 1.532E-01, 6.703E-02], time 160.519ms
+[INFO   ] DREAMPlaceFPGA - iter: 1138, HPWL 7.746787E+06, Overflow [2.011E-01, 8.833E-02, 1.481E-01, 6.625E-02], time 167.578ms
+[INFO   ] DREAMPlaceFPGA - iter: 1139, HPWL 7.748734E+06, Overflow [1.985E-01, 8.727E-02, 1.398E-01, 6.547E-02], time 160.565ms
+[INFO   ] DREAMPlaceFPGA - iter: 1140, HPWL 7.750420E+06, Overflow [1.958E-01, 8.574E-02, 1.329E-01, 6.472E-02], time 163.358ms
+[INFO   ] DREAMPlaceFPGA - iter: 1141, HPWL 7.752207E+06, Overflow [1.932E-01, 8.459E-02, 1.327E-01, 6.397E-02], time 162.832ms
+[INFO   ] DREAMPlaceFPGA - iter: 1142, HPWL 7.754236E+06, Overflow [1.909E-01, 8.330E-02, 1.331E-01, 6.326E-02], time 166.360ms
+[INFO   ] DREAMPlaceFPGA - iter: 1143, HPWL 7.755904E+06, Overflow [1.885E-01, 8.238E-02, 1.255E-01, 6.261E-02], time 166.401ms
+[INFO   ] DREAMPlaceFPGA - iter: 1144, HPWL 7.757791E+06, Overflow [1.861E-01, 8.109E-02, 1.198E-01, 6.201E-02], time 162.586ms
+[INFO   ] DREAMPlaceFPGA - iter: 1145, HPWL 7.759157E+06, Overflow [1.836E-01, 8.005E-02, 1.197E-01, 6.142E-02], time 160.419ms
+[INFO   ] DREAMPlaceFPGA - iter: 1146, HPWL 7.761359E+06, Overflow [1.811E-01, 7.878E-02, 1.223E-01, 6.085E-02], time 169.820ms
+[INFO   ] DREAMPlaceFPGA - iter: 1147, HPWL 7.762616E+06, Overflow [1.787E-01, 7.762E-02, 1.195E-01, 6.032E-02], time 163.353ms
+[INFO   ] DREAMPlaceFPGA - iter: 1148, HPWL 7.764699E+06, Overflow [1.762E-01, 7.667E-02, 1.149E-01, 5.983E-02], time 158.947ms
+[INFO   ] DREAMPlaceFPGA - iter: 1149, HPWL 7.765539E+06, Overflow [1.740E-01, 7.546E-02, 1.103E-01, 5.937E-02], time 157.188ms
+[INFO   ] DREAMPlaceFPGA - iter: 1150, HPWL 7.767684E+06, Overflow [1.715E-01, 7.429E-02, 1.038E-01, 5.894E-02], time 171.442ms
+[INFO   ] DREAMPlaceFPGA - iter: 1151, HPWL 7.768586E+06, Overflow [1.692E-01, 7.340E-02, 1.038E-01, 5.854E-02], time 162.633ms
+[INFO   ] DREAMPlaceFPGA - iter: 1152, HPWL 7.770755E+06, Overflow [1.667E-01, 7.215E-02, 1.031E-01, 5.817E-02], time 158.815ms
+[INFO   ] DREAMPlaceFPGA - iter: 1153, HPWL 7.771537E+06, Overflow [1.646E-01, 7.115E-02, 1.023E-01, 5.784E-02], time 159.269ms
+[INFO   ] DREAMPlaceFPGA - iter: 1154, HPWL 7.773526E+06, Overflow [1.622E-01, 6.994E-02, 9.948E-02, 5.752E-02], time 164.317ms
+[INFO   ] DREAMPlaceFPGA - iter: 1155, HPWL 7.774166E+06, Overflow [1.601E-01, 6.894E-02, 9.535E-02, 5.722E-02], time 161.731ms
+[INFO   ] DREAMPlaceFPGA - iter: 1156, HPWL 7.776020E+06, Overflow [1.579E-01, 6.767E-02, 9.407E-02, 5.693E-02], time 162.065ms
+[INFO   ] DREAMPlaceFPGA - iter: 1157, HPWL 7.776538E+06, Overflow [1.558E-01, 6.685E-02, 9.043E-02, 5.667E-02], time 157.235ms
+[INFO   ] DREAMPlaceFPGA - iter: 1158, HPWL 7.778432E+06, Overflow [1.535E-01, 6.551E-02, 8.464E-02, 5.645E-02], time 166.661ms
+[INFO   ] DREAMPlaceFPGA - iter: 1159, HPWL 7.778747E+06, Overflow [1.514E-01, 6.498E-02, 8.418E-02, 5.625E-02], time 159.604ms
+[INFO   ] DREAMPlaceFPGA - iter: 1160, HPWL 7.780651E+06, Overflow [1.493E-01, 6.367E-02, 8.350E-02, 5.604E-02], time 163.301ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1161, HPWL 7.780659E+06, Overflow [1.473E-01, 6.278E-02, 8.145E-02, 5.585E-02], time 157.928ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1162, HPWL 7.782596E+06, Overflow [1.451E-01, 6.158E-02, 7.873E-02, 5.565E-02], time 177.488ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1163, HPWL 7.783080E+06, Overflow [1.432E-01, 6.074E-02, 7.476E-02, 5.545E-02], time 155.630ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1164, HPWL 7.785442E+06, Overflow [1.411E-01, 5.970E-02, 7.201E-02, 5.526E-02], time 157.465ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1165, HPWL 7.786454E+06, Overflow [1.392E-01, 5.898E-02, 6.951E-02, 5.509E-02], time 157.315ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1166, HPWL 7.788729E+06, Overflow [1.371E-01, 5.810E-02, 7.056E-02, 5.491E-02], time 168.274ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1167, HPWL 7.789656E+06, Overflow [1.353E-01, 5.734E-02, 6.699E-02, 5.475E-02], time 158.189ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1168, HPWL 7.791915E+06, Overflow [1.332E-01, 5.636E-02, 6.583E-02, 5.457E-02], time 157.252ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1169, HPWL 7.793036E+06, Overflow [1.314E-01, 5.558E-02, 6.290E-02, 5.439E-02], time 159.134ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1170, HPWL 7.795335E+06, Overflow [1.294E-01, 5.495E-02, 5.901E-02, 5.421E-02], time 166.958ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1171, HPWL 7.796556E+06, Overflow [1.275E-01, 5.428E-02, 5.531E-02, 5.402E-02], time 156.275ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1172, HPWL 7.798499E+06, Overflow [1.256E-01, 5.358E-02, 5.585E-02, 5.382E-02], time 158.657ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1173, HPWL 7.799744E+06, Overflow [1.237E-01, 5.305E-02, 5.660E-02, 5.361E-02], time 160.848ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1174, HPWL 7.801618E+06, Overflow [1.221E-01, 5.246E-02, 5.499E-02, 5.341E-02], time 160.096ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1175, HPWL 7.803020E+06, Overflow [1.203E-01, 5.194E-02, 5.241E-02, 5.323E-02], time 159.518ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1176, HPWL 7.804833E+06, Overflow [1.186E-01, 5.118E-02, 4.882E-02, 5.306E-02], time 160.093ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1177, HPWL 7.806564E+06, Overflow [1.170E-01, 5.061E-02, 4.500E-02, 5.292E-02], time 162.261ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1178, HPWL 7.808710E+06, Overflow [1.154E-01, 4.973E-02, 4.634E-02, 5.279E-02], time 167.033ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1179, HPWL 7.810587E+06, Overflow [1.138E-01, 4.919E-02, 4.635E-02, 5.265E-02], time 163.134ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1180, HPWL 7.813170E+06, Overflow [1.121E-01, 4.868E-02, 4.338E-02, 5.253E-02], time 158.556ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1181, HPWL 7.815137E+06, Overflow [1.106E-01, 4.811E-02, 3.928E-02, 5.242E-02], time 155.621ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1182, HPWL 7.817830E+06, Overflow [1.090E-01, 4.771E-02, 3.885E-02, 5.232E-02], time 162.823ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1183, HPWL 7.819878E+06, Overflow [1.076E-01, 4.724E-02, 3.961E-02, 5.222E-02], time 157.741ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1184, HPWL 7.822983E+06, Overflow [1.061E-01, 4.698E-02, 3.799E-02, 5.215E-02], time 164.302ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1185, HPWL 7.825380E+06, Overflow [1.046E-01, 4.642E-02, 3.629E-02, 5.209E-02], time 157.598ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1186, HPWL 7.828721E+06, Overflow [1.033E-01, 4.622E-02, 3.708E-02, 5.202E-02], time 163.165ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1187, HPWL 7.831180E+06, Overflow [1.016E-01, 4.583E-02, 3.672E-02, 5.195E-02], time 159.251ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1188, HPWL 7.834274E+06, Overflow [1.003E-01, 4.554E-02, 3.703E-02, 5.188E-02], time 159.955ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1189, HPWL 7.837066E+06, Overflow [9.884E-02, 4.505E-02, 3.695E-02, 5.181E-02], time 160.488ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - Legalized DSPs with maxMov = 15.9513 and avgMov = 0.788116
+[INFO   ] DREAMPlaceFPGA - Legalized RAMs with maxMov = 9.96373 and avgMov = 1.25123
+[INFO   ] DREAMPlaceFPGA - iter: 1190, HPWL 7.851463E+06, Overflow [9.777E-02, 4.479E-02, 0.000E+00, 0.000E+00], time 149.212ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1191, HPWL 7.813564E+06, Overflow [1.126E-01, 3.969E-02, 0.000E+00, 0.000E+00], time 147.185ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1192, HPWL 7.797758E+06, Overflow [1.247E-01, 3.896E-02, 0.000E+00, 0.000E+00], time 147.827ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1193, HPWL 7.785316E+06, Overflow [1.348E-01, 3.856E-02, 0.000E+00, 0.000E+00], time 149.343ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1194, HPWL 7.790661E+06, Overflow [1.286E-01, 3.823E-02, 0.000E+00, 0.000E+00], time 151.165ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1195, HPWL 7.792938E+06, Overflow [1.231E-01, 3.760E-02, 0.000E+00, 0.000E+00], time 149.533ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1196, HPWL 7.798648E+06, Overflow [1.157E-01, 3.712E-02, 0.000E+00, 0.000E+00], time 148.246ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1197, HPWL 7.800870E+06, Overflow [1.103E-01, 3.648E-02, 0.000E+00, 0.000E+00], time 150.051ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1198, HPWL 7.802918E+06, Overflow [1.057E-01, 3.613E-02, 0.000E+00, 0.000E+00], time 150.295ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1199, HPWL 7.804172E+06, Overflow [1.018E-01, 3.579E-02, 0.000E+00, 0.000E+00], time 151.118ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - iter: 1200, HPWL 7.805411E+06, Overflow [9.821E-02, 3.557E-02, 0.000E+00, 0.000E+00], time 151.905ms
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment = 9.921998E+01, area_increment / movable = 0.00087907, area_adjust_stop_ratio = 0.01
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - area_increment / total_place_area = 0.000738245, area_increment / filler = 0.00460836, area_increment / total_whitespace_area = 0.00163255
+[INFO   ] dreamplacefpga.ops.adjust_node_area.adjust_node_area - resource_area_increment_ratio = 0.00704711, resource_area_adjust_stop_ratio = 0.01
+[INFO   ] DREAMPlaceFPGA - routability optimization round 2: adjust area flags = (0, 0, 0, 0)
+[INFO   ] DREAMPlaceFPGA - Lgamma stopping criteria: 1200 > 100 and (( OVFL: 0.0982061 < 0.1; 0.0355655 < 0.1; 0 < 0.2; 0 < 0.2 and HPWL 7.80541e+06 > 7.80417e+06 ) or 2.19573 < 1.0) and DSP/RAM block legal iter 11 >= 5
+Preclusters: 188515 (166650 + 21865) Initialization completed in 6.828 seconds
+RipUP & Greedy LG on 12553 insts (4642 LUTs + 7911 FFs) takes 12.186 seconds
+[INFO   ] DREAMPlaceFPGA - legalization takes 513.197 seconds
+[INFO   ] DREAMPlaceFPGA - iter: 1201, HPWL 8.200062E+06, time 32.915ms
+[INFO   ] DREAMPlaceFPGA - Placement completed in 1318.58 seconds
+[INFO   ] DREAMPlaceFPGA - writing to results/design/design.final.pl
+[INFO   ] DREAMPlaceFPGA - write placement solution takes 0.672 seconds
+[INFO   ] DREAMPlaceFPGA - resource constraint validation: 0 violations, report written to results/design/design.final.pl.resource.rpt
+[INFO   ] DREAMPlaceFPGA - Detailed Placement not run
+[INFO   ] DREAMPlaceFPGA - Completed Placement in 1323.415 seconds
+/opt/conda/lib/python3.8/site-packages/torch/autograd/__init__.py:130: UserWarning: CUDA initialization: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx (Triggered internally at  /opt/conda/conda-bld/pytorch_1607370172916/work/c10/cuda/CUDAFunctions.cpp:100.)
+  Variable._execution_engine.run_backward(
+/dreamplacefpga/dreamplacefpga/ops/dct/dct2_fft2.py:51: UserWarning: The function torch.rfft is deprecated and will be removed in a future PyTorch release. Use the new torch.fft module functions, instead, by importing torch.fft and calling torch.fft.fft or torch.fft.rfft. (Triggered internally at  /opt/conda/conda-bld/pytorch_1607370172916/work/aten/src/ATen/native/SpectralOps.cpp:590.)
+  return DCT2Function.apply(x, self.expkM, self.expkN, self.out, self.buf)
+/dreamplacefpga/dreamplacefpga/ops/dct/dct2_fft2.py:150: UserWarning: The function torch.irfft is deprecated and will be removed in a future PyTorch release. Use the new torch.fft module functions, instead, by importing torch.fft and calling torch.fft.ifft or torch.fft.irfft. (Triggered internally at  /opt/conda/conda-bld/pytorch_1607370172916/work/aten/src/ATen/native/SpectralOps.cpp:602.)
+  return IDXST_IDCTFunction.apply(x, self.expkM, self.expkN, self.out, self.buf)
